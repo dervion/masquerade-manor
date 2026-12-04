@@ -440,3 +440,21 @@ Role: Primary implementation. No Kiroween repository contributions recorded yet.
 - **Failed, blocked or unrun checks:** the first build found three steering links that the public steering copies bring in after the rename step (fixed at source). A second Python cache, under `tests/`, was also removed.
 - **Remaining risks/limitations:** the removed files remain in the public repository's two earlier commits until the history is squashed.
 - **Handoff and next action:** maintainer: squash the public history. Stop.
+
+## 2026-12-04 — Final public repository cleanup and single-commit squash
+- **Agent and model/version (only if known):** Kiro (IDE); model selected dynamically, version unknown.
+- **Role, authorization and scope:** The maintainer approved a final cleanup of `dervion/masquerade-manor` and one final squash. The private repository's history must never be rewritten. No features or gameplay were changed.
+- **Branch, starting commit, resulting commit/PR or subject:** private main at `60fadbe`, normal commit and push. Public main went from `5480845` to the single commit `d2aa664`.
+- **Actual work and changed paths:**
+  - `scripts/build-publication-candidate.mjs`: private-only exclusions, public-copy renames of references, package scripts that only work privately removed from the candidate.
+  - Living documents corrected at source: `DEPLOYMENT.md`, `INTENT_RECOGNITION_REQUIREMENTS.md`, `PROVENANCE.md`, public steering, `PUBLIC_README.md`.
+  - `scripts/fakes/fake-providers.mjs`: accepts every valid thinking level.
+  - Records.
+- **Commands/tests executed and observed outcomes:** see `VERIFICATION.md`, "Final public repository cleanup and squash".
+- **Failed, blocked or unrun checks:**
+  - The first builder run failed on two empty array slots left by the list edit (fixed).
+  - Two evidence documents named excluded proof-of-concept scripts; the public copies now describe them in words.
+  - The fake provider rejected `minimal` thinking (fixed).
+  - A redundant local `git branch -f` failed after `git reset --soft` had already moved `main`; nothing was pushed until the state was verified.
+- **Remaining risks/limitations:** removed commits may stay reachable by full SHA on GitHub for a while; they held only release content. The live model's fixture accuracy and latency are unmeasured.
+- **Handoff and next action:** demo video, then Devpost. Stop.

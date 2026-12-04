@@ -296,3 +296,17 @@ A first test order masked two cases: the quota case opened the circuit, so the t
 | Origin check | POST from another origin: 403 |
 
 Not measured: response times, fixture accuracy on the live model, a phone session.
+
+## Final public repository cleanup and squash (2026-12-04, Kiro)
+| Check | Observed |
+|---|---|
+| Excluded from the public pipeline (13 files) | internal checklists (`MANUAL_ACCEPTANCE`, `RELEASE_CHECKLIST`); superseded drafts (`DEMO_SCRIPT`, concept selection); internal plans (demo capture, playtest protocol); asset handoff; date-corrections record; proof-of-concept scripts and their browser driver; the private publication pipeline. Private-only package scripts removed. Earlier: the licensing review, the Devpost draft, the disclosure draft and Python caches |
+| Outdated statements fixed at source | `DEPLOYMENT.md` (live status, Gemini in production, Vercel assumptions confirmed, custom-provider section); `INTENT_RECOGNITION_REQUIREMENTS.md` status; `PROVENANCE.md` final counts and approvals; public steering links; README production model |
+| Links | all relative Markdown links resolve; builder: no references to missing files |
+| Placeholders | none (one dated steering line records its own resolution) |
+| Provider disclosure | README, disclosure, `DEPLOYMENT.md` and the requirements all state Gemini `gemini-3.5-flash-lite` (minimal) in production; the live `/readyz` agrees |
+| Scans | asset gate 0 errors; 0 restricted (37 hashes); no private references, secrets or env files; licence AGPL-3.0 verified |
+| In a copy of the final candidate | typecheck clean; 271 tests; `npm run build` (no credentials) and `vercel-build.mjs` (candidate mode) pass |
+| Built output, `vercel-local.mjs` and fakes | without a key: `verify:browser` 58/58, `verify:audio` 28/28; with credentials, both the production settings (Flash-Lite, minimal) and the code defaults: `vercel-verify` 11/11 each. A first run failed 4 checks because the fake provider only accepted `low` thinking (fixed in the fake) |
+| Squash and force-push | lease on `5480845`; one commit `d2aa664`; tree = the verified candidate; no forks, no other branches or tags |
+| Vercel | GitHub status "Vercel: Deployment has completed" for `d2aa664`. Live: page 200, bundle 200, `/healthz` fresh instance, `/readyz` configured (flash-lite, minimal, redis), video 200, archived effect 404, cross-origin 403 |

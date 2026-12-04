@@ -2,7 +2,13 @@
 
 **Play it: https://masquerade-manor.vercel.app**: no account or key needed. Typed questions are answered by a live interpreter when available; the nine preset moves always work.
 
-A haunted masquerade where **you are the doorkeeper**. Masked guests knock at the door carrying messages. Hold your lantern to the clues, question each guest with preset moves, then **Admit**, **Bar** or **Unmask**. A night of ten guests builds from dusk to the last knock and ends in one of three endings. The Manor remembers which tells slipped past you. A missed trick can return that night through a different message channel.
+*Every scam wears a mask.*
+
+**Masquerade Manor: The Manor Remembers** is an adaptive cybersecurity awareness game set in a fictional gothic fantasy world, where modern scams and social engineering techniques take on historical disguises.
+
+You are the doorkeeper of a haunted masquerade. Inspect suspicious messages, question masked guests and decide whom to **Admit**, **Bar** or **Unmask**. Every mistake has consequences: candles go out, the Manor darkens, and a deception technique you missed may return through a different communication channel. The costumes stand for deceptive identities, and the Manor's memory gives you another chance to recognise the same manipulation in a new form.
+
+*Technology changes. Deception does not. The Manor remembers.*
 
 Built for the Kiroween 2026 hackathon, **Costume Contest** category.
 
