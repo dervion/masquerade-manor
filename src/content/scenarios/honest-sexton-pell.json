@@ -1,0 +1,141 @@
+{
+  "id": "honest-sexton-pell",
+  "theme": "honest",
+  "truth": "genuine",
+  "channel": "sms",
+  "difficulty": 1,
+  "guest": {
+    "voice": "hurried",
+    "name": "Sexton Pell",
+    "title": "of the Black Raven Post",
+    "maskStyle": "plague",
+    "primary": "#2f2f3a",
+    "accent": "#c0a062",
+    "arrival": "A prompt, polite knock. \"Sexton Pell, Black Raven Post. Nothing dreadful, doorkeeper, only a delay.\""
+  },
+  "message": {
+    "from": {
+      "t": "Black Raven Post (delivery update)",
+      "clue": "c_from"
+    },
+    "body": [
+      {
+        "t": "Black Raven Post: Hello Alder, "
+      },
+      {
+        "t": "your parcel (order 7712, nightshade seeds) is delayed by one day. ",
+        "clue": "c_order"
+      },
+      {
+        "t": "Nothing to pay. ",
+        "clue": "c_nopay"
+      },
+      {
+        "t": "Track it at blackraven.example with your tracking code.",
+        "clue": "c_site"
+      },
+      {
+        "t": " Reply STOP to opt out."
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_from",
+      "kind": "sender",
+      "label": "A delivery text",
+      "note": "Delivery texts are a favourite scam disguise, so be careful. This alone proves nothing.",
+      "ambiguous": true
+    },
+    {
+      "id": "c_order",
+      "kind": "body",
+      "label": "Your order details",
+      "note": "It names your order number and what you ordered. A scammer rarely has both.",
+      "reassuring": true
+    },
+    {
+      "id": "c_nopay",
+      "kind": "body",
+      "label": "Nothing to pay",
+      "note": "No fee, no card details, no clock.",
+      "reassuring": true
+    },
+    {
+      "id": "c_site",
+      "kind": "channel",
+      "label": "The site, not a link",
+      "note": "It names the address to type yourself, instead of pushing a link.",
+      "reassuring": true
+    }
+  ],
+  "tells": [],
+  "responses": {
+    "verify_identity": {
+      "mood": "calm",
+      "lines": [
+        "Sexton Pell, Black Raven Post. Your order is 7712, nightshade seeds. I am only telling you about a delay."
+      ],
+      "reveals": "c_order"
+    },
+    "callback_official": {
+      "mood": "warm",
+      "lines": [
+        "By all means. The number is on your order confirmation."
+      ],
+      "reveals": "c_site"
+    },
+    "question_urgency": {
+      "mood": "calm",
+      "lines": [
+        "No urgency at all. It is simply a day late."
+      ],
+      "reveals": "c_nopay"
+    },
+    "ask_link_destination": {
+      "mood": "calm",
+      "lines": [
+        "No link. Type blackraven.example yourself with your tracking code."
+      ],
+      "reveals": "c_site"
+    },
+    "ask_purpose": {
+      "mood": "calm",
+      "lines": [
+        "To say your parcel is a day late."
+      ],
+      "reveals": "c_order"
+    },
+    "ask_payment_method": {
+      "mood": "calm",
+      "lines": [
+        "Nothing to pay. It was paid when you ordered."
+      ],
+      "reveals": "c_nopay"
+    },
+    "refuse_and_report": {
+      "mood": "calm",
+      "lines": [
+        "Fair enough, I would only check the order on the site."
+      ],
+      "reveals": "c_site"
+    },
+    "comply": {
+      "mood": "calm",
+      "lines": [
+        "There is nothing for you to do. It will come tomorrow."
+      ]
+    },
+    "smalltalk_other": {
+      "mood": "warm",
+      "lines": [
+        "Kind of you. The van breaks down, you see."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Honest Face",
+    "text": "Compare this delivery text with the last courier you saw: no fee, no clock, your real order details and a site to type yourself. Same topic, opposite evidence."
+  },
+  "closing": "The plague mask lifts. A tired courier, rain on his shoulders, glad to be believed."
+}

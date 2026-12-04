@@ -1,0 +1,38 @@
+# Fly.io configuration (template, not deployed). Copy to the repository root as fly.toml when approved.
+# Secrets are set with: fly secrets set INTENT_API_URL=... INTENT_API_KEY=... CLIENT_ID_SALT=...
+app = "masquerade-manor"            # placeholder: choose the real app name
+primary_region = "iad"              # cheapest region in Fly's price list; "arn" or "ams" are closer to Finland
+
+[build]
+
+[env]
+  PORT = "8080"
+  RATE_LIMIT_DB = "/data/limits.sqlite"
+  TRUST_PROXY_HEADER = "fly-client-ip"
+  ALLOWED_ORIGIN = "https://masquerade-manor.fly.dev"   # placeholder: set to the public URL
+
+[[mounts]]
+  source = "mm_data"                # 1 GB volume holds the durable rate-limit counters
+  destination = "/data"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "off"        # always on through judging: no cold starts for judges
+  auto_start_machines = true
+  min_machines_running = 1
+  [http_service.concurrency]
+    type = "requests"
+    soft_limit = 100
+    hard_limit = 200
+
+[[http_service.checks]]
+  grace_period = "10s"
+  interval = "30s"
+  method = "GET"
+  path = "/healthz"
+  timeout = "3s"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"

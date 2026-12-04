@@ -1,0 +1,2475 @@
+{
+ "version": 1,
+ "graphics": [
+  {
+   "id": "stage_warm",
+   "file": "public/assets/img/stage_warm.webp",
+   "width": 1600,
+   "height": 1200,
+   "transparent": false,
+   "priority": 1
+  },
+  {
+   "id": "stage_uneasy",
+   "file": "public/assets/img/stage_uneasy.webp",
+   "width": 1600,
+   "height": 1200,
+   "transparent": false,
+   "priority": 1
+  },
+  {
+   "id": "stage_corrupt",
+   "file": "public/assets/img/stage_corrupt.webp",
+   "width": 1600,
+   "height": 1200,
+   "transparent": false,
+   "priority": 1
+  },
+  {
+   "id": "stage_dark",
+   "file": "public/assets/img/stage_dark.webp",
+   "width": 1600,
+   "height": 1200,
+   "transparent": false,
+   "priority": 1
+  },
+  {
+   "id": "fx_cracks",
+   "file": "public/assets/img/fx_cracks.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 1
+  },
+  {
+   "id": "face_ghoul_1",
+   "file": "public/assets/img/face_ghoul_1.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 1
+  },
+  {
+   "id": "face_ghoul_2",
+   "file": "public/assets/img/face_ghoul_2.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 1
+  },
+  {
+   "id": "face_ghoul_3",
+   "file": "public/assets/img/face_ghoul_3.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 1
+  },
+  {
+   "id": "face_human_1",
+   "file": "public/assets/img/face_human_1.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 1
+  },
+  {
+   "id": "face_human_2",
+   "file": "public/assets/img/face_human_2.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 1
+  },
+  {
+   "id": "portrait_style_colombina",
+   "file": "public/assets/img/portrait_style_colombina.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 1
+  },
+  {
+   "id": "portrait_style_plague",
+   "file": "public/assets/img/portrait_style_plague.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 1
+  },
+  {
+   "id": "portrait_style_gilded",
+   "file": "public/assets/img/portrait_style_gilded.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 1
+  },
+  {
+   "id": "portrait_style_porcelain",
+   "file": "public/assets/img/portrait_style_porcelain.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 1
+  },
+  {
+   "id": "portrait_style_mirror",
+   "file": "public/assets/img/portrait_style_mirror.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 1
+  },
+  {
+   "id": "ending_guardian",
+   "file": "public/assets/img/ending_guardian.webp",
+   "width": 1440,
+   "height": 960,
+   "transparent": false,
+   "priority": 1
+  },
+  {
+   "id": "ending_survivor",
+   "file": "public/assets/img/ending_survivor.webp",
+   "width": 1440,
+   "height": 960,
+   "transparent": false,
+   "priority": 1
+  },
+  {
+   "id": "ending_fallen",
+   "file": "public/assets/img/ending_fallen.webp",
+   "width": 1440,
+   "height": 960,
+   "transparent": false,
+   "priority": 1
+  },
+  {
+   "id": "portrait_authority-agent-raven",
+   "file": "public/assets/img/portrait_authority-agent-raven.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_authority-inspector-morrow",
+   "file": "public/assets/img/portrait_authority-inspector-morrow.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_authority-magister-lumen",
+   "file": "public/assets/img/portrait_authority-magister-lumen.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_credentials-archivist-quill",
+   "file": "public/assets/img/portrait_credentials-archivist-quill.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_emotional-odette",
+   "file": "public/assets/img/portrait_emotional-odette.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_familiar-cousin-pip",
+   "file": "public/assets/img/portrait_familiar-cousin-pip.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_familiar-lord-valmont",
+   "file": "public/assets/img/portrait_familiar-lord-valmont.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_honest-archivist-thistle",
+   "file": "public/assets/img/portrait_honest-archivist-thistle.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_honest-clerk-marrow",
+   "file": "public/assets/img/portrait_honest-clerk-marrow.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_honest-friend-barnaby",
+   "file": "public/assets/img/portrait_honest-friend-barnaby.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_honest-madam-hollis",
+   "file": "public/assets/img/portrait_honest-madam-hollis.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_honest-mistress-wren",
+   "file": "public/assets/img/portrait_honest-mistress-wren.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_honest-mrs-gable",
+   "file": "public/assets/img/portrait_honest-mrs-gable.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_honest-neighbour-orla",
+   "file": "public/assets/img/portrait_honest-neighbour-orla.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_honest-registrar-finch",
+   "file": "public/assets/img/portrait_honest-registrar-finch.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_honest-sexton-pell",
+   "file": "public/assets/img/portrait_honest-sexton-pell.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_job-headhunter-sable",
+   "file": "public/assets/img/portrait_job-headhunter-sable.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_refund-doctor",
+   "file": "public/assets/img/portrait_refund-doctor.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_reward-lady-fortuna",
+   "file": "public/assets/img/portrait_reward-lady-fortuna.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_reward-madame-coupon",
+   "file": "public/assets/img/portrait_reward-madame-coupon.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_spoof-lord-ashworth",
+   "file": "public/assets/img/portrait_spoof-lord-ashworth.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_spoof-mr-ledger",
+   "file": "public/assets/img/portrait_spoof-mr-ledger.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_spoof-phantom-playhouse",
+   "file": "public/assets/img/portrait_spoof-phantom-playhouse.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_urgency-sexton-graves",
+   "file": "public/assets/img/portrait_urgency-sexton-graves.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "portrait_urgency-warden-veyra",
+   "file": "public/assets/img/portrait_urgency-warden-veyra.webp",
+   "width": 900,
+   "height": 1200,
+   "transparent": true,
+   "priority": 2
+  },
+  {
+   "id": "title_key_art",
+   "file": "public/assets/img/title_key_art.webp",
+   "width": 1920,
+   "height": 1080,
+   "transparent": false,
+   "priority": 2
+  },
+  {
+   "id": "logo_wordmark",
+   "file": "public/assets/img/logo_wordmark.webp",
+   "width": 1600,
+   "height": 400,
+   "transparent": true,
+   "priority": 3
+  },
+  {
+   "id": "grimoire_cover_0",
+   "file": "public/assets/img/grimoire_cover_0.webp",
+   "width": 1200,
+   "height": 1600,
+   "transparent": false,
+   "priority": 3
+  },
+  {
+   "id": "grimoire_cover_1",
+   "file": "public/assets/img/grimoire_cover_1.webp",
+   "width": 1200,
+   "height": 1600,
+   "transparent": false,
+   "priority": 3
+  },
+  {
+   "id": "grimoire_cover_2",
+   "file": "public/assets/img/grimoire_cover_2.webp",
+   "width": 1200,
+   "height": 1600,
+   "transparent": false,
+   "priority": 3
+  },
+  {
+   "id": "grimoire_cover_3",
+   "file": "public/assets/img/grimoire_cover_3.webp",
+   "width": 1200,
+   "height": 1600,
+   "transparent": false,
+   "priority": 3
+  },
+  {
+   "id": "grimoire_page",
+   "file": "public/assets/img/grimoire_page.webp",
+   "width": 1024,
+   "height": 1024,
+   "transparent": false,
+   "priority": 3
+  },
+  {
+   "id": "ui_seal_admit",
+   "file": "public/assets/img/ui_seal_admit.webp",
+   "width": 256,
+   "height": 256,
+   "transparent": true,
+   "priority": 3
+  },
+  {
+   "id": "ui_seal_bar",
+   "file": "public/assets/img/ui_seal_bar.webp",
+   "width": 256,
+   "height": 256,
+   "transparent": true,
+   "priority": 3
+  },
+  {
+   "id": "ui_seal_unmask",
+   "file": "public/assets/img/ui_seal_unmask.webp",
+   "width": 256,
+   "height": 256,
+   "transparent": true,
+   "priority": 3
+  }
+ ],
+ "voice": [
+  {
+   "lineId": "narrator.act.dusk",
+   "file": "public/assets/voice/narrator/act.dusk.mp3",
+   "text": "Dusk. The candles are lit and the first guests arrive, still polite.",
+   "priority": 1
+  },
+  {
+   "lineId": "narrator.act.midnight",
+   "file": "public/assets/voice/narrator/act.midnight.mp3",
+   "text": "Midnight. The clock strikes twelve and the knocking grows bolder.",
+   "priority": 1
+  },
+  {
+   "lineId": "narrator.act.witching",
+   "file": "public/assets/voice/narrator/act.witching.mp3",
+   "text": "The witching hour. The masks fit tighter now, and the lies are better made.",
+   "priority": 1
+  },
+  {
+   "lineId": "narrator.act.lastknock",
+   "file": "public/assets/voice/narrator/act.lastknock.mp3",
+   "text": "The last knock. Something has waited all night for this door.",
+   "priority": 1
+  },
+  {
+   "lineId": "narrator.ending.guardian",
+   "file": "public/assets/voice/narrator/ending.guardian.mp3",
+   "text": "Dawn finds the Manor whole. Every candle burns, every window glows, and the last mask is a mask and nothing more. The doors stay closed against the dark, and open for the people who deserved it.",
+   "priority": 1
+  },
+  {
+   "lineId": "narrator.ending.survivor",
+   "file": "public/assets/voice/narrator/ending.survivor.mp3",
+   "text": "The Manor stands, scarred. Some candles are guttering and a cold draught lingers in the halls. It is still yours, and it will remember where the dark slipped in.",
+   "priority": 1
+  },
+  {
+   "lineId": "narrator.ending.fallen",
+   "file": "public/assets/voice/narrator/ending.fallen.mp3",
+   "text": "The last candle dies. The windows go black and the doors swing open on their own. Dawn will find the Manor empty of everything it was. Tomorrow night the knocking begins again.",
+   "priority": 1
+  },
+  {
+   "lineId": "authority-agent-raven.arrival",
+   "file": "public/assets/voice/authority-agent-raven/arrival.mp3",
+   "text": "Agent Raven, Security Vault. Stay calm, doorkeeper. Someone is inside your account at this very moment.",
+   "priority": 1
+  },
+  {
+   "lineId": "authority-agent-raven.verify_identity-1",
+   "file": "public/assets/voice/authority-agent-raven/verify_identity-1.mp3",
+   "text": "Agent Raven, Security Vault. The caller ID shows the bank, as you can see.",
+   "priority": 2
+  },
+  {
+   "lineId": "authority-agent-raven.callback_official-1",
+   "file": "public/assets/voice/authority-agent-raven/callback_official-1.mp3",
+   "text": "If you hang up you will lose the line to the fraud team. Stay on the call.",
+   "priority": 2
+  },
+  {
+   "lineId": "authority-agent-raven.question_urgency-1",
+   "file": "public/assets/voice/authority-agent-raven/question_urgency-1.mp3",
+   "text": "They are moving your money as we speak. Every second counts.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-agent-raven.ask_link_destination-1",
+   "file": "public/assets/voice/authority-agent-raven/ask_link_destination-1.mp3",
+   "text": "No link. Just the new account number, which I will read to you.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-agent-raven.ask_purpose-1",
+   "file": "public/assets/voice/authority-agent-raven/ask_purpose-1.mp3",
+   "text": "To protect your savings by moving them to a safe account.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-agent-raven.ask_payment_method-1",
+   "file": "public/assets/voice/authority-agent-raven/ask_payment_method-1.mp3",
+   "text": "A transfer to the safe account. Make it before they do.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-agent-raven.refuse_and_report-1",
+   "file": "public/assets/voice/authority-agent-raven/refuse_and_report-1.mp3",
+   "text": "Then you are on your own, and your savings with you.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-agent-raven.comply-1",
+   "file": "public/assets/voice/authority-agent-raven/comply-1.mp3",
+   "text": "Good. Tell no one at the branch. Their staff may be involved.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-agent-raven.smalltalk_other-1",
+   "file": "public/assets/voice/authority-agent-raven/smalltalk_other-1.mp3",
+   "text": "There is no time. The account, doorkeeper!",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-agent-raven.closing",
+   "file": "public/assets/voice/authority-agent-raven/closing.mp3",
+   "text": "The beak lifts. Behind it, a quiet room and a list of forged caller IDs.",
+   "priority": 2
+  },
+  {
+   "lineId": "authority-inspector-morrow.arrival",
+   "file": "public/assets/voice/authority-inspector-morrow/arrival.mp3",
+   "text": "Inspector Morrow, Crown Revenue. There is a warrant in your name, doorkeeper. We should speak privately.",
+   "priority": 1
+  },
+  {
+   "lineId": "authority-inspector-morrow.verify_identity-1",
+   "file": "public/assets/voice/authority-inspector-morrow/verify_identity-1.mp3",
+   "text": "Inspector Morrow. Badge forty-one. You will find it recorded, once we have settled this matter.",
+   "priority": 2
+  },
+  {
+   "lineId": "authority-inspector-morrow.verify_identity-2",
+   "file": "public/assets/voice/authority-inspector-morrow/verify_identity-2.mp3",
+   "text": "Your questions are noted. They will not help your case.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-inspector-morrow.callback_official-1",
+   "file": "public/assets/voice/authority-inspector-morrow/callback_official-1.mp3",
+   "text": "Ringing the office will alert the court and make this a criminal matter. I am trying to spare you.",
+   "priority": 2
+  },
+  {
+   "lineId": "authority-inspector-morrow.question_urgency-1",
+   "file": "public/assets/voice/authority-inspector-morrow/question_urgency-1.mp3",
+   "text": "The warrant is signed at the close of today. After that I cannot help you.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-inspector-morrow.ask_link_destination-1",
+   "file": "public/assets/voice/authority-inspector-morrow/ask_link_destination-1.mp3",
+   "text": "There is no link. A transfer is simpler. I will text you the account.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-inspector-morrow.ask_purpose-1",
+   "file": "public/assets/voice/authority-inspector-morrow/ask_purpose-1.mp3",
+   "text": "To resolve your arrears with the minimum of fuss. I take no pleasure in this.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-inspector-morrow.ask_payment_method-1",
+   "file": "public/assets/voice/authority-inspector-morrow/ask_payment_method-1.mp3",
+   "text": "Cryptocurrency is fastest. The court cannot wait for a bank to clear.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-inspector-morrow.ask_payment_method-2",
+   "file": "public/assets/voice/authority-inspector-morrow/ask_payment_method-2.mp3",
+   "text": "I will send the account after you agree.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-inspector-morrow.refuse_and_report-1",
+   "file": "public/assets/voice/authority-inspector-morrow/refuse_and_report-1.mp3",
+   "text": "Report an officer of the Crown? Be very careful, doorkeeper.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-inspector-morrow.comply-1",
+   "file": "public/assets/voice/authority-inspector-morrow/comply-1.mp3",
+   "text": "Sensible. Say nothing to anyone. I will text the account at once.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-inspector-morrow.smalltalk_other-1",
+   "file": "public/assets/voice/authority-inspector-morrow/smalltalk_other-1.mp3",
+   "text": "I have no time for pleasantries. The warrant has a deadline.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-inspector-morrow.closing",
+   "file": "public/assets/voice/authority-inspector-morrow/closing.mp3",
+   "text": "The pewter beak splits. Under it, a clerk with a script and nothing else.",
+   "priority": 2
+  },
+  {
+   "lineId": "authority-magister-lumen.arrival",
+   "file": "public/assets/voice/authority-magister-lumen/arrival.mp3",
+   "text": "Magister Lumen, Arcane Network Helpdesk! Wonderful news, doorkeeper: I have found your problem before it found you.",
+   "priority": 1
+  },
+  {
+   "lineId": "authority-magister-lumen.verify_identity-1",
+   "file": "public/assets/voice/authority-magister-lumen/verify_identity-1.mp3",
+   "text": "Magister Lumen, Arcane Network Helpdesk! Your computer introduced me, so to speak.",
+   "priority": 2
+  },
+  {
+   "lineId": "authority-magister-lumen.verify_identity-2",
+   "file": "public/assets/voice/authority-magister-lumen/verify_identity-2.mp3",
+   "text": "I am here to help, so there is no need for the fuss.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-magister-lumen.callback_official-1",
+   "file": "public/assets/voice/authority-magister-lumen/callback_official-1.mp3",
+   "text": "Oh, by the time you find the number the daemons will have spread. Just let me in.",
+   "priority": 2
+  },
+  {
+   "lineId": "authority-magister-lumen.question_urgency-1",
+   "file": "public/assets/voice/authority-magister-lumen/question_urgency-1.mp3",
+   "text": "Ten minutes, I am afraid. After that the daemons eat your files.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-magister-lumen.ask_link_destination-1",
+   "file": "public/assets/voice/authority-magister-lumen/ask_link_destination-1.mp3",
+   "text": "It is a small tool, very friendly. I will send the address when you are ready.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-magister-lumen.ask_purpose-1",
+   "file": "public/assets/voice/authority-magister-lumen/ask_purpose-1.mp3",
+   "text": "Only to peek inside your machine and send the daemons packing.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-magister-lumen.ask_payment_method-1",
+   "file": "public/assets/voice/authority-magister-lumen/ask_payment_method-1.mp3",
+   "text": "The removal is free! Of course there may be a small protection plan later.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-magister-lumen.refuse_and_report-1",
+   "file": "public/assets/voice/authority-magister-lumen/refuse_and_report-1.mp3",
+   "text": "Ungrateful! Your machine will burn, and it will be on your head.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-magister-lumen.comply-1",
+   "file": "public/assets/voice/authority-magister-lumen/comply-1.mp3",
+   "text": "Splendid. Open your browser and I will guide you, step by step.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-magister-lumen.smalltalk_other-1",
+   "file": "public/assets/voice/authority-magister-lumen/smalltalk_other-1.mp3",
+   "text": "Charming. But the daemons are chewing on your files as we speak.",
+   "priority": 3
+  },
+  {
+   "lineId": "authority-magister-lumen.closing",
+   "file": "public/assets/voice/authority-magister-lumen/closing.mp3",
+   "text": "The mirror clouds and shows nothing at all, because there was never anything behind it.",
+   "priority": 2
+  },
+  {
+   "lineId": "credentials-archivist-quill.arrival",
+   "file": "public/assets/voice/credentials-archivist-quill/arrival.mp3",
+   "text": "Archivist Quill, Records Office. A small matter of your password, doorkeeper. It will not take a moment.",
+   "priority": 1
+  },
+  {
+   "lineId": "credentials-archivist-quill.verify_identity-1",
+   "file": "public/assets/voice/credentials-archivist-quill/verify_identity-1.mp3",
+   "text": "Archivist Quill, Records Office. I have been here for thirty years.",
+   "priority": 2
+  },
+  {
+   "lineId": "credentials-archivist-quill.verify_identity-2",
+   "file": "public/assets/voice/credentials-archivist-quill/verify_identity-2.mp3",
+   "text": "Verifying me will only delay your access.",
+   "priority": 3
+  },
+  {
+   "lineId": "credentials-archivist-quill.callback_official-1",
+   "file": "public/assets/voice/credentials-archivist-quill/callback_official-1.mp3",
+   "text": "The office phones are down for maintenance. Use the portal.",
+   "priority": 2
+  },
+  {
+   "lineId": "credentials-archivist-quill.question_urgency-1",
+   "file": "public/assets/voice/credentials-archivist-quill/question_urgency-1.mp3",
+   "text": "Passwords lapse at midnight. After that, a very long process to get back in.",
+   "priority": 3
+  },
+  {
+   "lineId": "credentials-archivist-quill.ask_link_destination-1",
+   "file": "public/assets/voice/credentials-archivist-quill/ask_link_destination-1.mp3",
+   "text": "To the secure portal. The address is right there.",
+   "priority": 3
+  },
+  {
+   "lineId": "credentials-archivist-quill.ask_purpose-1",
+   "file": "public/assets/voice/credentials-archivist-quill/ask_purpose-1.mp3",
+   "text": "To renew your password. I need your current one to confirm it is you.",
+   "priority": 3
+  },
+  {
+   "lineId": "credentials-archivist-quill.ask_payment_method-1",
+   "file": "public/assets/voice/credentials-archivist-quill/ask_payment_method-1.mp3",
+   "text": "No payment. Only the password.",
+   "priority": 3
+  },
+  {
+   "lineId": "credentials-archivist-quill.refuse_and_report-1",
+   "file": "public/assets/voice/credentials-archivist-quill/refuse_and_report-1.mp3",
+   "text": "As you wish. When you are locked out, remember this moment.",
+   "priority": 3
+  },
+  {
+   "lineId": "credentials-archivist-quill.comply-1",
+   "file": "public/assets/voice/credentials-archivist-quill/comply-1.mp3",
+   "text": "Excellent. Enter the current password at the portal, and quickly.",
+   "priority": 3
+  },
+  {
+   "lineId": "credentials-archivist-quill.smalltalk_other-1",
+   "file": "public/assets/voice/credentials-archivist-quill/smalltalk_other-1.mp3",
+   "text": "How kind. The password, if you would.",
+   "priority": 3
+  },
+  {
+   "lineId": "credentials-archivist-quill.closing",
+   "file": "public/assets/voice/credentials-archivist-quill/closing.mp3",
+   "text": "The colombina mask unpicks itself. Behind it, a thousand copied login pages.",
+   "priority": 2
+  },
+  {
+   "lineId": "emotional-odette.arrival",
+   "file": "public/assets/voice/emotional-odette/arrival.mp3",
+   "text": "Doorkeeper... it is me. Odette. Please, please do not be angry. I did not know who else to call.",
+   "priority": 1
+  },
+  {
+   "lineId": "emotional-odette.verify_identity-1",
+   "file": "public/assets/voice/emotional-odette/verify_identity-1.mp3",
+   "text": "Auntie, it is me, please. I... I cannot do this right now.",
+   "priority": 2
+  },
+  {
+   "lineId": "emotional-odette.callback_official-1",
+   "file": "public/assets/voice/emotional-odette/callback_official-1.mp3",
+   "text": "There is no time! My phone is nearly dead. Please, just do it.",
+   "priority": 2
+  },
+  {
+   "lineId": "emotional-odette.question_urgency-1",
+   "file": "public/assets/voice/emotional-odette/question_urgency-1.mp3",
+   "text": "They said I would spend the night in the cells if it is not paid by closing.",
+   "priority": 3
+  },
+  {
+   "lineId": "emotional-odette.ask_link_destination-1",
+   "file": "public/assets/voice/emotional-odette/ask_link_destination-1.mp3",
+   "text": "There is no link. Just the cards. A lawyer will take the numbers.",
+   "priority": 3
+  },
+  {
+   "lineId": "emotional-odette.ask_purpose-1",
+   "file": "public/assets/voice/emotional-odette/ask_purpose-1.mp3",
+   "text": "Just bail, Auntie. Two thousand. Please.",
+   "priority": 3
+  },
+  {
+   "lineId": "emotional-odette.ask_payment_method-1",
+   "file": "public/assets/voice/emotional-odette/ask_payment_method-1.mp3",
+   "text": "Gift cards from the shop by the station. The lawyer said it is quickest.",
+   "priority": 3
+  },
+  {
+   "lineId": "emotional-odette.refuse_and_report-1",
+   "file": "public/assets/voice/emotional-odette/refuse_and_report-1.mp3",
+   "text": "You would let me rot in here? I will never forgive you.",
+   "priority": 3
+  },
+  {
+   "lineId": "emotional-odette.comply-1",
+   "file": "public/assets/voice/emotional-odette/comply-1.mp3",
+   "text": "Thank you, thank you. Do not tell Mum or anyone. I could not bear it.",
+   "priority": 3
+  },
+  {
+   "lineId": "emotional-odette.smalltalk_other-1",
+   "file": "public/assets/voice/emotional-odette/smalltalk_other-1.mp3",
+   "text": "Please, Auntie, there is no time for this.",
+   "priority": 3
+  },
+  {
+   "lineId": "emotional-odette.closing",
+   "file": "public/assets/voice/emotional-odette/closing.mp3",
+   "text": "The voice thins and falls apart. Behind the mask: a recording, looping.",
+   "priority": 2
+  },
+  {
+   "lineId": "familiar-cousin-pip.arrival",
+   "file": "public/assets/voice/familiar-cousin-pip/arrival.mp3",
+   "text": "It is me, Pip! Doorkeeper, my phone is gone and I need a hand. You remember me, surely?",
+   "priority": 1
+  },
+  {
+   "lineId": "familiar-cousin-pip.verify_identity-1",
+   "file": "public/assets/voice/familiar-cousin-pip/verify_identity-1.mp3",
+   "text": "It is ME, Pip! Who else would it be? Ugh, my phone, my phone.",
+   "priority": 2
+  },
+  {
+   "lineId": "familiar-cousin-pip.callback_official-1",
+   "file": "public/assets/voice/familiar-cousin-pip/callback_official-1.mp3",
+   "text": "I cannot talk, the signal is awful. Just text me here.",
+   "priority": 2
+  },
+  {
+   "lineId": "familiar-cousin-pip.question_urgency-1",
+   "file": "public/assets/voice/familiar-cousin-pip/question_urgency-1.mp3",
+   "text": "The last train is soon, and I am stuck with no way to pay. Please.",
+   "priority": 3
+  },
+  {
+   "lineId": "familiar-cousin-pip.ask_link_destination-1",
+   "file": "public/assets/voice/familiar-cousin-pip/ask_link_destination-1.mp3",
+   "text": "No link, just the account number. I will paste it here.",
+   "priority": 3
+  },
+  {
+   "lineId": "familiar-cousin-pip.ask_purpose-1",
+   "file": "public/assets/voice/familiar-cousin-pip/ask_purpose-1.mp3",
+   "text": "Just 300 to get home. You know I would do the same for you.",
+   "priority": 3
+  },
+  {
+   "lineId": "familiar-cousin-pip.ask_payment_method-1",
+   "file": "public/assets/voice/familiar-cousin-pip/ask_payment_method-1.mp3",
+   "text": "A transfer to this account. It is a friend's, since mine is locked.",
+   "priority": 3
+  },
+  {
+   "lineId": "familiar-cousin-pip.refuse_and_report-1",
+   "file": "public/assets/voice/familiar-cousin-pip/refuse_and_report-1.mp3",
+   "text": "Wow. Fine. Some family you are.",
+   "priority": 3
+  },
+  {
+   "lineId": "familiar-cousin-pip.comply-1",
+   "file": "public/assets/voice/familiar-cousin-pip/comply-1.mp3",
+   "text": "You are a lifesaver! Remember, not a word to Mum.",
+   "priority": 3
+  },
+  {
+   "lineId": "familiar-cousin-pip.smalltalk_other-1",
+   "file": "public/assets/voice/familiar-cousin-pip/smalltalk_other-1.mp3",
+   "text": "Yeah yeah, lovely. Can we do this? The station is freezing.",
+   "priority": 3
+  },
+  {
+   "lineId": "familiar-cousin-pip.closing",
+   "file": "public/assets/voice/familiar-cousin-pip/closing.mp3",
+   "text": "The porcelain face splits along its seam. Underneath, a face you have never seen, still smiling.",
+   "priority": 2
+  },
+  {
+   "lineId": "familiar-lord-valmont.arrival",
+   "file": "public/assets/voice/familiar-lord-valmont/arrival.mp3",
+   "text": "Doorkeeper. I come in friendship, and perhaps something more. Forgive the hour, but the heart keeps strange hours.",
+   "priority": 1
+  },
+  {
+   "lineId": "familiar-lord-valmont.verify_identity-1",
+   "file": "public/assets/voice/familiar-lord-valmont/verify_identity-1.mp3",
+   "text": "My dearest doorkeeper, I am exactly who I have always said I am.",
+   "priority": 2
+  },
+  {
+   "lineId": "familiar-lord-valmont.verify_identity-2",
+   "file": "public/assets/voice/familiar-lord-valmont/verify_identity-2.mp3",
+   "text": "Have I not shown you my heart? What more do you need?",
+   "priority": 3
+  },
+  {
+   "lineId": "familiar-lord-valmont.callback_official-1",
+   "file": "public/assets/voice/familiar-lord-valmont/callback_official-1.mp3",
+   "text": "A call? The signal, my dear. Impossible. Ask me anything else.",
+   "priority": 2
+  },
+  {
+   "lineId": "familiar-lord-valmont.question_urgency-1",
+   "file": "public/assets/voice/familiar-lord-valmont/question_urgency-1.mp3",
+   "text": "The ship sails soon. If I miss it, I shall never see you.",
+   "priority": 3
+  },
+  {
+   "lineId": "familiar-lord-valmont.ask_link_destination-1",
+   "file": "public/assets/voice/familiar-lord-valmont/ask_link_destination-1.mp3",
+   "text": "No link, my dearest. Only your kindness.",
+   "priority": 3
+  },
+  {
+   "lineId": "familiar-lord-valmont.ask_purpose-1",
+   "file": "public/assets/voice/familiar-lord-valmont/ask_purpose-1.mp3",
+   "text": "Only to see you. I need nine hundred crowns for the passage.",
+   "priority": 3
+  },
+  {
+   "lineId": "familiar-lord-valmont.ask_payment_method-1",
+   "file": "public/assets/voice/familiar-lord-valmont/ask_payment_method-1.mp3",
+   "text": "A transfer would be quickest. I will send you the details.",
+   "priority": 3
+  },
+  {
+   "lineId": "familiar-lord-valmont.refuse_and_report-1",
+   "file": "public/assets/voice/familiar-lord-valmont/refuse_and_report-1.mp3",
+   "text": "After everything I told you. I thought you were different.",
+   "priority": 3
+  },
+  {
+   "lineId": "familiar-lord-valmont.comply-1",
+   "file": "public/assets/voice/familiar-lord-valmont/comply-1.mp3",
+   "text": "You have made me the happiest man alive. Send it, and I am on my way.",
+   "priority": 3
+  },
+  {
+   "lineId": "familiar-lord-valmont.smalltalk_other-1",
+   "file": "public/assets/voice/familiar-lord-valmont/smalltalk_other-1.mp3",
+   "text": "You make every word sound like music. But the ship, dearest. The ship.",
+   "priority": 3
+  },
+  {
+   "lineId": "familiar-lord-valmont.closing",
+   "file": "public/assets/voice/familiar-lord-valmont/closing.mp3",
+   "text": "The velvet mask peels. Behind it: a script, patiently used on many other doors.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-archivist-thistle.arrival",
+   "file": "public/assets/voice/honest-archivist-thistle/arrival.mp3",
+   "text": "Archivist Thistle, Parish Library. A bit of good news, doorkeeper, which I am happy to say is perfectly ordinary.",
+   "priority": 1
+  },
+  {
+   "lineId": "honest-archivist-thistle.verify_identity-1",
+   "file": "public/assets/voice/honest-archivist-thistle/verify_identity-1.mp3",
+   "text": "Archivist Thistle. You will find me behind the library desk most afternoons.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-archivist-thistle.callback_official-1",
+   "file": "public/assets/voice/honest-archivist-thistle/callback_official-1.mp3",
+   "text": "Do ring the library, dear. We are in the phone book.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-archivist-thistle.question_urgency-1",
+   "file": "public/assets/voice/honest-archivist-thistle/question_urgency-1.mp3",
+   "text": "No hurry. The token can be collected until the end of November.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-archivist-thistle.ask_link_destination-1",
+   "file": "public/assets/voice/honest-archivist-thistle/ask_link_destination-1.mp3",
+   "text": "It is a printed letter, dear. There is no link.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-archivist-thistle.ask_purpose-1",
+   "file": "public/assets/voice/honest-archivist-thistle/ask_purpose-1.mp3",
+   "text": "To tell you that you won the summer raffle you entered in July.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-archivist-thistle.ask_payment_method-1",
+   "file": "public/assets/voice/honest-archivist-thistle/ask_payment_method-1.mp3",
+   "text": "There is nothing to pay. Just bring your library card.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-archivist-thistle.refuse_and_report-1",
+   "file": "public/assets/voice/honest-archivist-thistle/refuse_and_report-1.mp3",
+   "text": "Oh, certainly, do ask at the library desk. I quite understand.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-archivist-thistle.comply-1",
+   "file": "public/assets/voice/honest-archivist-thistle/comply-1.mp3",
+   "text": "Splendid. Bring your library card to the desk and the token is yours.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-archivist-thistle.smalltalk_other-1",
+   "file": "public/assets/voice/honest-archivist-thistle/smalltalk_other-1.mp3",
+   "text": "How pleasant. The library is quiet tonight, I am afraid.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-archivist-thistle.closing",
+   "file": "public/assets/voice/honest-archivist-thistle/closing.mp3",
+   "text": "The colombina mask slips. Thistle smiles, a book token pinched between two fingers.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-clerk-marrow.arrival",
+   "file": "public/assets/voice/honest-clerk-marrow/arrival.mp3",
+   "text": "Clerk Marrow, Crypt Savings. Forgive the late hour, doorkeeper. Your card was used somewhere odd and I need a moment.",
+   "priority": 1
+  },
+  {
+   "lineId": "honest-clerk-marrow.verify_identity-1",
+   "file": "public/assets/voice/honest-clerk-marrow/verify_identity-1.mp3",
+   "text": "Clerk Marrow, card team. I cannot prove it down a phone line, so I would rather you did not take my word. Hang up and call the number on your card.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-clerk-marrow.callback_official-1",
+   "file": "public/assets/voice/honest-clerk-marrow/callback_official-1.mp3",
+   "text": "Yes, please do. Ask for the card team and mention the 400 crown hold.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-clerk-marrow.question_urgency-1",
+   "file": "public/assets/voice/honest-clerk-marrow/question_urgency-1.mp3",
+   "text": "There is no rush. The hold lasts three days. I called now because it is easier to stop things early.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-clerk-marrow.ask_link_destination-1",
+   "file": "public/assets/voice/honest-clerk-marrow/ask_link_destination-1.mp3",
+   "text": "No link. I am not sending you anywhere.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-clerk-marrow.ask_purpose-1",
+   "file": "public/assets/voice/honest-clerk-marrow/ask_purpose-1.mp3",
+   "text": "Only to ask whether you recognise the payment. That is all.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-clerk-marrow.ask_payment_method-1",
+   "file": "public/assets/voice/honest-clerk-marrow/ask_payment_method-1.mp3",
+   "text": "You pay nothing. I will not ask for money or a PIN.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-clerk-marrow.refuse_and_report-1",
+   "file": "public/assets/voice/honest-clerk-marrow/refuse_and_report-1.mp3",
+   "text": "That is fair. Do call the bank. I would think less of you if you did not.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-clerk-marrow.comply-1",
+   "file": "public/assets/voice/honest-clerk-marrow/comply-1.mp3",
+   "text": "Just tell me whether you recognise the payment. Please do not read me any codes.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-clerk-marrow.smalltalk_other-1",
+   "file": "public/assets/voice/honest-clerk-marrow/smalltalk_other-1.mp3",
+   "text": "Kind of you. It has been a long night in the card team, I must say.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-clerk-marrow.closing",
+   "file": "public/assets/voice/honest-clerk-marrow/closing.mp3",
+   "text": "The colombina lifts. Underneath, a tired clerk with ink on his cuff, relieved that you checked.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-friend-barnaby.arrival",
+   "file": "public/assets/voice/honest-friend-barnaby/arrival.mp3",
+   "text": "It is Barbara, doorkeeper! New number, old phone drowned in the sea. Still, here I am.",
+   "priority": 1
+  },
+  {
+   "lineId": "honest-friend-barnaby.verify_identity-1",
+   "file": "public/assets/voice/honest-friend-barnaby/verify_identity-1.mp3",
+   "text": "Ha, fair! The goat at the fair. You laughed so hard you dropped your chips. Ping me in the group chat if you want proof.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-friend-barnaby.callback_official-1",
+   "file": "public/assets/voice/honest-friend-barnaby/callback_official-1.mp3",
+   "text": "Sure, ring the old number, it is at the bottom of the sea. Or just ask in the group chat.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-friend-barnaby.question_urgency-1",
+   "file": "public/assets/voice/honest-friend-barnaby/question_urgency-1.mp3",
+   "text": "No urgency at all. Saturday is days away.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-friend-barnaby.ask_link_destination-1",
+   "file": "public/assets/voice/honest-friend-barnaby/ask_link_destination-1.mp3",
+   "text": "No link. It is only a message.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-friend-barnaby.ask_purpose-1",
+   "file": "public/assets/voice/honest-friend-barnaby/ask_purpose-1.mp3",
+   "text": "To say hello from a new number and check Saturday.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-friend-barnaby.ask_payment_method-1",
+   "file": "public/assets/voice/honest-friend-barnaby/ask_payment_method-1.mp3",
+   "text": "Payment? No. I just want to see you on Saturday.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-friend-barnaby.refuse_and_report-1",
+   "file": "public/assets/voice/honest-friend-barnaby/refuse_and_report-1.mp3",
+   "text": "Ha, fair enough. Check with the group chat, I would.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-friend-barnaby.comply-1",
+   "file": "public/assets/voice/honest-friend-barnaby/comply-1.mp3",
+   "text": "Brilliant. See you Saturday.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-friend-barnaby.smalltalk_other-1",
+   "file": "public/assets/voice/honest-friend-barnaby/smalltalk_other-1.mp3",
+   "text": "Ha, good to hear you. Lovely evening for it.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-friend-barnaby.closing",
+   "file": "public/assets/voice/honest-friend-barnaby/closing.mp3",
+   "text": "The mirror clears. Barbara grins, soaked in sea spray, holding up a brand-new phone.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-madam-hollis.arrival",
+   "file": "public/assets/voice/honest-madam-hollis/arrival.mp3",
+   "text": "Mister Hollis, Human Resources. A small seasonal matter about your staff password, doorkeeper.",
+   "priority": 1
+  },
+  {
+   "lineId": "honest-madam-hollis.verify_identity-1",
+   "file": "public/assets/voice/honest-madam-hollis/verify_identity-1.mp3",
+   "text": "Mister Hollis, HR. You will find my name on the staff intranet.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-madam-hollis.callback_official-1",
+   "file": "public/assets/voice/honest-madam-hollis/callback_official-1.mp3",
+   "text": "Please do. The helpdesk number is on the staff intranet.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-madam-hollis.question_urgency-1",
+   "file": "public/assets/voice/honest-madam-hollis/question_urgency-1.mp3",
+   "text": "It is not urgent. You have thirty days.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-madam-hollis.ask_link_destination-1",
+   "file": "public/assets/voice/honest-madam-hollis/ask_link_destination-1.mp3",
+   "text": "There is no link in the email. Use the portal from your own bookmarks.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-madam-hollis.ask_purpose-1",
+   "file": "public/assets/voice/honest-madam-hollis/ask_purpose-1.mp3",
+   "text": "Only to remind you to renew your password within thirty days.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-madam-hollis.ask_payment_method-1",
+   "file": "public/assets/voice/honest-madam-hollis/ask_payment_method-1.mp3",
+   "text": "There is no payment involved.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-madam-hollis.refuse_and_report-1",
+   "file": "public/assets/voice/honest-madam-hollis/refuse_and_report-1.mp3",
+   "text": "That is fine. If you doubt it, ask the helpdesk.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-madam-hollis.comply-1",
+   "file": "public/assets/voice/honest-madam-hollis/comply-1.mp3",
+   "text": "Thank you. Just renew it on the portal in the next thirty days.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-madam-hollis.smalltalk_other-1",
+   "file": "public/assets/voice/honest-madam-hollis/smalltalk_other-1.mp3",
+   "text": "Pleasantries accepted. The renewal is not urgent.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-madam-hollis.closing",
+   "file": "public/assets/voice/honest-madam-hollis/closing.mp3",
+   "text": "The porcelain mask lifts to show a weary face and a staff lanyard.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-mistress-wren.arrival",
+   "file": "public/assets/voice/honest-mistress-wren/arrival.mp3",
+   "text": "Good evening, Doorkeeper. I'm Wren, of Hollow Lane Florals. Only a short message about your flowers, if I may.",
+   "priority": 1
+  },
+  {
+   "lineId": "honest-mistress-wren.verify_identity-1",
+   "file": "public/assets/voice/honest-mistress-wren/verify_identity-1.mp3",
+   "text": "Of course! I'm Wren of Hollow Lane Florals. Your order is number 4821, nightshade posies. You can check it in the shop's own app, if you like.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-mistress-wren.callback_official-1",
+   "file": "public/assets/voice/honest-mistress-wren/callback_official-1.mp3",
+   "text": "Please do! The number is on your receipt. I'd rather you checked.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-mistress-wren.question_urgency-1",
+   "file": "public/assets/voice/honest-mistress-wren/question_urgency-1.mp3",
+   "text": "No rush at all. Tomorrow between two and four, and that is all.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-mistress-wren.ask_link_destination-1",
+   "file": "public/assets/voice/honest-mistress-wren/ask_link_destination-1.mp3",
+   "text": "There is no link. If you want to change the slot, simply call the shop.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-mistress-wren.ask_purpose-1",
+   "file": "public/assets/voice/honest-mistress-wren/ask_purpose-1.mp3",
+   "text": "Only to tell you the delivery slot. Nothing is needed from you.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-mistress-wren.ask_payment_method-1",
+   "file": "public/assets/voice/honest-mistress-wren/ask_payment_method-1.mp3",
+   "text": "Nothing to pay! You settled it when you ordered.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-mistress-wren.refuse_and_report-1",
+   "file": "public/assets/voice/honest-mistress-wren/refuse_and_report-1.mp3",
+   "text": "Oh! I'm sorry if I startled you. Do check with the shop. I understand completely.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-mistress-wren.comply-1",
+   "file": "public/assets/voice/honest-mistress-wren/comply-1.mp3",
+   "text": "Lovely. Just be home tomorrow afternoon. Nothing more is needed.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-mistress-wren.smalltalk_other-1",
+   "file": "public/assets/voice/honest-mistress-wren/smalltalk_other-1.mp3",
+   "text": "Ha! The posies are lovely this season. Deadly, but lovely.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-mistress-wren.closing",
+   "file": "public/assets/voice/honest-mistress-wren/closing.mp3",
+   "text": "The porcelain mask lifts to show a tired, kind face and a smear of soil on one cheek.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-mrs-gable.arrival",
+   "file": "public/assets/voice/honest-mrs-gable/arrival.mp3",
+   "text": "Mr Gable, doorkeeper. I have a new telephone and no idea how to use it. Forgive the strange number.",
+   "priority": 1
+  },
+  {
+   "lineId": "honest-mrs-gable.verify_identity-1",
+   "file": "public/assets/voice/honest-mrs-gable/verify_identity-1.mp3",
+   "text": "Mr Gable, your landlord, number 14. You may check with the letting agency if you like.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-mrs-gable.callback_official-1",
+   "file": "public/assets/voice/honest-mrs-gable/callback_official-1.mp3",
+   "text": "Do ring the agency, dear. The number is on your tenancy agreement.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-mrs-gable.question_urgency-1",
+   "file": "public/assets/voice/honest-mrs-gable/question_urgency-1.mp3",
+   "text": "There is no hurry. Thursday between ten and twelve, that is all.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-mrs-gable.ask_link_destination-1",
+   "file": "public/assets/voice/honest-mrs-gable/ask_link_destination-1.mp3",
+   "text": "There is no link. I would not know how to send one.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-mrs-gable.ask_purpose-1",
+   "file": "public/assets/voice/honest-mrs-gable/ask_purpose-1.mp3",
+   "text": "Only to let the engineer in for the boiler on Thursday.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-mrs-gable.ask_payment_method-1",
+   "file": "public/assets/voice/honest-mrs-gable/ask_payment_method-1.mp3",
+   "text": "There is nothing to pay. The rent stays as it is.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-mrs-gable.refuse_and_report-1",
+   "file": "public/assets/voice/honest-mrs-gable/refuse_and_report-1.mp3",
+   "text": "Oh dear, I did not mean to alarm you. Do check with the agency.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-mrs-gable.comply-1",
+   "file": "public/assets/voice/honest-mrs-gable/comply-1.mp3",
+   "text": "Thank you, dear. Just be home Thursday morning.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-mrs-gable.smalltalk_other-1",
+   "file": "public/assets/voice/honest-mrs-gable/smalltalk_other-1.mp3",
+   "text": "Lovely weather for a boiler, is it not? Well, I try to be cheerful.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-mrs-gable.closing",
+   "file": "public/assets/voice/honest-mrs-gable/closing.mp3",
+   "text": "The porcelain mask lifts. A kind, slightly flustered face, and a boiler engineer's card in his hand.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-neighbour-orla.arrival",
+   "file": "public/assets/voice/honest-neighbour-orla/arrival.mp3",
+   "text": "Orla, doorkeeper, from number nine. I have a slightly peculiar request, but I think you will remember.",
+   "priority": 1
+  },
+  {
+   "lineId": "honest-neighbour-orla.verify_identity-1",
+   "file": "public/assets/voice/honest-neighbour-orla/verify_identity-1.mp3",
+   "text": "Orla, number nine. We talked about it over the fence on Sunday, with Hamish. Ask him.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-neighbour-orla.callback_official-1",
+   "file": "public/assets/voice/honest-neighbour-orla/callback_official-1.mp3",
+   "text": "Do ask Hamish at number eleven. He heard the whole thing.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-neighbour-orla.question_urgency-1",
+   "file": "public/assets/voice/honest-neighbour-orla/question_urgency-1.mp3",
+   "text": "No rush at all. Whenever we next meet.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-neighbour-orla.ask_link_destination-1",
+   "file": "public/assets/voice/honest-neighbour-orla/ask_link_destination-1.mp3",
+   "text": "There is no link. It is just a message between neighbours.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-neighbour-orla.ask_purpose-1",
+   "file": "public/assets/voice/honest-neighbour-orla/ask_purpose-1.mp3",
+   "text": "To water your plants while you are away, as we agreed on Sunday.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-neighbour-orla.ask_payment_method-1",
+   "file": "public/assets/voice/honest-neighbour-orla/ask_payment_method-1.mp3",
+   "text": "No money involved. It is a favour.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-neighbour-orla.refuse_and_report-1",
+   "file": "public/assets/voice/honest-neighbour-orla/refuse_and_report-1.mp3",
+   "text": "Of course, do check with Hamish first. I would, too.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-neighbour-orla.comply-1",
+   "file": "public/assets/voice/honest-neighbour-orla/comply-1.mp3",
+   "text": "Thank you! Hand it over when we meet, and I will water everything.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-neighbour-orla.smalltalk_other-1",
+   "file": "public/assets/voice/honest-neighbour-orla/smalltalk_other-1.mp3",
+   "text": "Lovely to hear from you. How were the holidays?",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-neighbour-orla.closing",
+   "file": "public/assets/voice/honest-neighbour-orla/closing.mp3",
+   "text": "The gilded mask lifts. Orla, laughing, a watering can already in hand.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-registrar-finch.arrival",
+   "file": "public/assets/voice/honest-registrar-finch/arrival.mp3",
+   "text": "Registrar Finch, Crown Revenue. I am the unpopular sort of official, doorkeeper, but today I come with a refund.",
+   "priority": 1
+  },
+  {
+   "lineId": "honest-registrar-finch.verify_identity-1",
+   "file": "public/assets/voice/honest-registrar-finch/verify_identity-1.mp3",
+   "text": "Registrar Finch, Crown Revenue. The reference is on the letter, so please check it against your own records.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-registrar-finch.callback_official-1",
+   "file": "public/assets/voice/honest-registrar-finch/callback_official-1.mp3",
+   "text": "By all means. The number is on your last tax statement.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-registrar-finch.question_urgency-1",
+   "file": "public/assets/voice/honest-registrar-finch/question_urgency-1.mp3",
+   "text": "No urgency. The refund waits until you claim it.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-registrar-finch.ask_link_destination-1",
+   "file": "public/assets/voice/honest-registrar-finch/ask_link_destination-1.mp3",
+   "text": "There is no link. Use the address on your tax statement.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-registrar-finch.ask_purpose-1",
+   "file": "public/assets/voice/honest-registrar-finch/ask_purpose-1.mp3",
+   "text": "To tell you that you are owed a refund of sixty-two crowns.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-registrar-finch.ask_payment_method-1",
+   "file": "public/assets/voice/honest-registrar-finch/ask_payment_method-1.mp3",
+   "text": "You pay nothing to receive a refund. We never ask.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-registrar-finch.refuse_and_report-1",
+   "file": "public/assets/voice/honest-registrar-finch/refuse_and_report-1.mp3",
+   "text": "That is perfectly proper. Check with the office by the number you already hold.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-registrar-finch.comply-1",
+   "file": "public/assets/voice/honest-registrar-finch/comply-1.mp3",
+   "text": "Then sign in using the address on your statement. Nothing else is needed.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-registrar-finch.smalltalk_other-1",
+   "file": "public/assets/voice/honest-registrar-finch/smalltalk_other-1.mp3",
+   "text": "Thank you. We are not often thanked.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-registrar-finch.closing",
+   "file": "public/assets/voice/honest-registrar-finch/closing.mp3",
+   "text": "The beak lifts. Finch is revealed, weary and relieved that someone read the letter properly.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-sexton-pell.arrival",
+   "file": "public/assets/voice/honest-sexton-pell/arrival.mp3",
+   "text": "Sexton Pell, Black Raven Post. Nothing dreadful, doorkeeper, only a delay.",
+   "priority": 1
+  },
+  {
+   "lineId": "honest-sexton-pell.verify_identity-1",
+   "file": "public/assets/voice/honest-sexton-pell/verify_identity-1.mp3",
+   "text": "Sexton Pell, Black Raven Post. Your order is 7712, nightshade seeds. I am only telling you about a delay.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-sexton-pell.callback_official-1",
+   "file": "public/assets/voice/honest-sexton-pell/callback_official-1.mp3",
+   "text": "By all means. The number is on your order confirmation.",
+   "priority": 2
+  },
+  {
+   "lineId": "honest-sexton-pell.question_urgency-1",
+   "file": "public/assets/voice/honest-sexton-pell/question_urgency-1.mp3",
+   "text": "No urgency at all. It is simply a day late.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-sexton-pell.ask_link_destination-1",
+   "file": "public/assets/voice/honest-sexton-pell/ask_link_destination-1.mp3",
+   "text": "No link. Type blackraven.example yourself with your tracking code.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-sexton-pell.ask_purpose-1",
+   "file": "public/assets/voice/honest-sexton-pell/ask_purpose-1.mp3",
+   "text": "To say your parcel is a day late.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-sexton-pell.ask_payment_method-1",
+   "file": "public/assets/voice/honest-sexton-pell/ask_payment_method-1.mp3",
+   "text": "Nothing to pay. It was paid when you ordered.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-sexton-pell.refuse_and_report-1",
+   "file": "public/assets/voice/honest-sexton-pell/refuse_and_report-1.mp3",
+   "text": "Fair enough, I would only check the order on the site.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-sexton-pell.comply-1",
+   "file": "public/assets/voice/honest-sexton-pell/comply-1.mp3",
+   "text": "There is nothing for you to do. It will come tomorrow.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-sexton-pell.smalltalk_other-1",
+   "file": "public/assets/voice/honest-sexton-pell/smalltalk_other-1.mp3",
+   "text": "Kind of you. The van breaks down, you see.",
+   "priority": 3
+  },
+  {
+   "lineId": "honest-sexton-pell.closing",
+   "file": "public/assets/voice/honest-sexton-pell/closing.mp3",
+   "text": "The plague mask lifts. A tired courier, rain on his shoulders, glad to be believed.",
+   "priority": 2
+  },
+  {
+   "lineId": "job-headhunter-sable.arrival",
+   "file": "public/assets/voice/job-headhunter-sable/arrival.mp3",
+   "text": "Headhunter Sable, doorkeeper! A position, made for you, and you need never leave your chair.",
+   "priority": 1
+  },
+  {
+   "lineId": "job-headhunter-sable.verify_identity-1",
+   "file": "public/assets/voice/job-headhunter-sable/verify_identity-1.mp3",
+   "text": "Headhunter Sable, of the Midnight Recruitment Guild. We are known in all the best circles.",
+   "priority": 2
+  },
+  {
+   "lineId": "job-headhunter-sable.verify_identity-2",
+   "file": "public/assets/voice/job-headhunter-sable/verify_identity-2.mp3",
+   "text": "Do not worry. All our staff are happy.",
+   "priority": 3
+  },
+  {
+   "lineId": "job-headhunter-sable.callback_official-1",
+   "file": "public/assets/voice/job-headhunter-sable/callback_official-1.mp3",
+   "text": "Our office is virtual, darling. Everything runs through this chat.",
+   "priority": 2
+  },
+  {
+   "lineId": "job-headhunter-sable.question_urgency-1",
+   "file": "public/assets/voice/job-headhunter-sable/question_urgency-1.mp3",
+   "text": "The position is open to two candidates only. You are one of them.",
+   "priority": 3
+  },
+  {
+   "lineId": "job-headhunter-sable.ask_link_destination-1",
+   "file": "public/assets/voice/job-headhunter-sable/ask_link_destination-1.mp3",
+   "text": "There is no link. Just send me the details here.",
+   "priority": 3
+  },
+  {
+   "lineId": "job-headhunter-sable.ask_purpose-1",
+   "file": "public/assets/voice/job-headhunter-sable/ask_purpose-1.mp3",
+   "text": "To start you on five hundred crowns a day, no experience necessary.",
+   "priority": 3
+  },
+  {
+   "lineId": "job-headhunter-sable.ask_payment_method-1",
+   "file": "public/assets/voice/job-headhunter-sable/ask_payment_method-1.mp3",
+   "text": "A cheque arrives. You keep your fee and forward the rest by transfer. Simple.",
+   "priority": 3
+  },
+  {
+   "lineId": "job-headhunter-sable.refuse_and_report-1",
+   "file": "public/assets/voice/job-headhunter-sable/refuse_and_report-1.mp3",
+   "text": "Then enjoy your small life.",
+   "priority": 3
+  },
+  {
+   "lineId": "job-headhunter-sable.comply-1",
+   "file": "public/assets/voice/job-headhunter-sable/comply-1.mp3",
+   "text": "Wonderful! ID photo and bank login first, and payroll is yours.",
+   "priority": 3
+  },
+  {
+   "lineId": "job-headhunter-sable.smalltalk_other-1",
+   "file": "public/assets/voice/job-headhunter-sable/smalltalk_other-1.mp3",
+   "text": "Delightful. Now, the position.",
+   "priority": 3
+  },
+  {
+   "lineId": "job-headhunter-sable.closing",
+   "file": "public/assets/voice/job-headhunter-sable/closing.mp3",
+   "text": "The mirror clouds. Behind it, a long line of other applicants, just as eager.",
+   "priority": 2
+  },
+  {
+   "lineId": "refund-doctor.arrival",
+   "file": "public/assets/voice/refund-doctor/arrival.mp3",
+   "text": "Doctor Refund, Department of Overpayments. A dreadful mistake, doorkeeper, and only you can put it right.",
+   "priority": 1
+  },
+  {
+   "lineId": "refund-doctor.verify_identity-1",
+   "file": "public/assets/voice/refund-doctor/verify_identity-1.mp3",
+   "text": "Doctor Refund, Department of Overpayments! Oh, I am so sorry for the bother.",
+   "priority": 2
+  },
+  {
+   "lineId": "refund-doctor.verify_identity-2",
+   "file": "public/assets/voice/refund-doctor/verify_identity-2.mp3",
+   "text": "I will lose my job, you see.",
+   "priority": 3
+  },
+  {
+   "lineId": "refund-doctor.callback_official-1",
+   "file": "public/assets/voice/refund-doctor/callback_official-1.mp3",
+   "text": "Oh, you cannot reach me that way. I am on the move, you see.",
+   "priority": 2
+  },
+  {
+   "lineId": "refund-doctor.question_urgency-1",
+   "file": "public/assets/voice/refund-doctor/question_urgency-1.mp3",
+   "text": "My manager checks the books tonight. I will be ruined.",
+   "priority": 3
+  },
+  {
+   "lineId": "refund-doctor.ask_link_destination-1",
+   "file": "public/assets/voice/refund-doctor/ask_link_destination-1.mp3",
+   "text": "No link. I only need your help and your patience.",
+   "priority": 3
+  },
+  {
+   "lineId": "refund-doctor.ask_purpose-1",
+   "file": "public/assets/voice/refund-doctor/ask_purpose-1.mp3",
+   "text": "To return the overpayment. Four and a half thousand, if you would be so kind.",
+   "priority": 3
+  },
+  {
+   "lineId": "refund-doctor.ask_payment_method-1",
+   "file": "public/assets/voice/refund-doctor/ask_payment_method-1.mp3",
+   "text": "Gift cards from any shop. You read me the codes and we are done.",
+   "priority": 3
+  },
+  {
+   "lineId": "refund-doctor.refuse_and_report-1",
+   "file": "public/assets/voice/refund-doctor/refuse_and_report-1.mp3",
+   "text": "Please, no! I have a family to feed.",
+   "priority": 3
+  },
+  {
+   "lineId": "refund-doctor.comply-1",
+   "file": "public/assets/voice/refund-doctor/comply-1.mp3",
+   "text": "Bless you! Gift cards first, then I will need to log into your bank.",
+   "priority": 3
+  },
+  {
+   "lineId": "refund-doctor.smalltalk_other-1",
+   "file": "public/assets/voice/refund-doctor/smalltalk_other-1.mp3",
+   "text": "You are so kind. Now, the money, dear.",
+   "priority": 3
+  },
+  {
+   "lineId": "refund-doctor.closing",
+   "file": "public/assets/voice/refund-doctor/closing.mp3",
+   "text": "The porcelain mask cracks. Behind it, a tired voice reading from a card.",
+   "priority": 2
+  },
+  {
+   "lineId": "reward-lady-fortuna.arrival",
+   "file": "public/assets/voice/reward-lady-fortuna/arrival.mp3",
+   "text": "Doorkeeper, darling! Lady Fortuna, of the Golden Lantern Raffle. You, of all people, are tonight's lucky winner!",
+   "priority": 1
+  },
+  {
+   "lineId": "reward-lady-fortuna.verify_identity-1",
+   "file": "public/assets/voice/reward-lady-fortuna/verify_identity-1.mp3",
+   "text": "I am Lady Fortuna, Mistress of the Raffle! Everyone knows me. Smile, darling, you are lucky!",
+   "priority": 2
+  },
+  {
+   "lineId": "reward-lady-fortuna.verify_identity-2",
+   "file": "public/assets/voice/reward-lady-fortuna/verify_identity-2.mp3",
+   "text": "You doubt luck itself? Luck does not care to be doubted.",
+   "priority": 3
+  },
+  {
+   "lineId": "reward-lady-fortuna.callback_official-1",
+   "file": "public/assets/voice/reward-lady-fortuna/callback_official-1.mp3",
+   "text": "The raffle office is closed for the festival, darling. Only I can release your prize. And do tell no one, hmm?",
+   "priority": 2
+  },
+  {
+   "lineId": "reward-lady-fortuna.question_urgency-1",
+   "file": "public/assets/voice/reward-lady-fortuna/question_urgency-1.mp3",
+   "text": "Prizes expire when the lantern burns out. Tonight, darling, tonight! And quietly, please.",
+   "priority": 3
+  },
+  {
+   "lineId": "reward-lady-fortuna.ask_link_destination-1",
+   "file": "public/assets/voice/reward-lady-fortuna/ask_link_destination-1.mp3",
+   "text": "It goes to your prize! Does it matter where, when the prize is this large?",
+   "priority": 3
+  },
+  {
+   "lineId": "reward-lady-fortuna.ask_purpose-1",
+   "file": "public/assets/voice/reward-lady-fortuna/ask_purpose-1.mp3",
+   "text": "To hand you fifty thousand crowns! You won, my dear. Everyone wins, eventually.",
+   "priority": 3
+  },
+  {
+   "lineId": "reward-lady-fortuna.ask_payment_method-1",
+   "file": "public/assets/voice/reward-lady-fortuna/ask_payment_method-1.mp3",
+   "text": "A tiny fee, three little cards. Gift cards are the raffle's... tradition.",
+   "priority": 3
+  },
+  {
+   "lineId": "reward-lady-fortuna.ask_payment_method-2",
+   "file": "public/assets/voice/reward-lady-fortuna/ask_payment_method-2.mp3",
+   "text": "It is a small price for a mountain of gold. Do not be tight-fisted.",
+   "priority": 3
+  },
+  {
+   "lineId": "reward-lady-fortuna.refuse_and_report-1",
+   "file": "public/assets/voice/reward-lady-fortuna/refuse_and_report-1.mp3",
+   "text": "Report me? The envious always do. Your prize will go to someone braver.",
+   "priority": 3
+  },
+  {
+   "lineId": "reward-lady-fortuna.comply-1",
+   "file": "public/assets/voice/reward-lady-fortuna/comply-1.mp3",
+   "text": "Wonderful! Cards first, then crowns. Send the codes, darling, and we shall dance.",
+   "priority": 3
+  },
+  {
+   "lineId": "reward-lady-fortuna.smalltalk_other-1",
+   "file": "public/assets/voice/reward-lady-fortuna/smalltalk_other-1.mp3",
+   "text": "Such charming company! But the gold, darling. The gold is waiting.",
+   "priority": 3
+  },
+  {
+   "lineId": "reward-lady-fortuna.closing",
+   "file": "public/assets/voice/reward-lady-fortuna/closing.mp3",
+   "text": "The golden mask cracks. Behind it, a cold face counts coins that were never yours.",
+   "priority": 2
+  },
+  {
+   "lineId": "reward-madame-coupon.arrival",
+   "file": "public/assets/voice/reward-madame-coupon/arrival.mp3",
+   "text": "Madame Coupon, darling! Three little questions and a luxury hamper is yours. Do come closer!",
+   "priority": 1
+  },
+  {
+   "lineId": "reward-madame-coupon.verify_identity-1",
+   "file": "public/assets/voice/reward-madame-coupon/verify_identity-1.mp3",
+   "text": "Madame Coupon, Queen of the Grand Survey! Everyone knows me, darling.",
+   "priority": 2
+  },
+  {
+   "lineId": "reward-madame-coupon.verify_identity-2",
+   "file": "public/assets/voice/reward-madame-coupon/verify_identity-2.mp3",
+   "text": "Do not be shy, there is a hamper waiting!",
+   "priority": 3
+  },
+  {
+   "lineId": "reward-madame-coupon.callback_official-1",
+   "file": "public/assets/voice/reward-madame-coupon/callback_official-1.mp3",
+   "text": "Our office is closed for the evening, darling. Tonight, or never.",
+   "priority": 2
+  },
+  {
+   "lineId": "reward-madame-coupon.question_urgency-1",
+   "file": "public/assets/voice/reward-madame-coupon/question_urgency-1.mp3",
+   "text": "Two hours, darling, and the hamper goes to the next lucky guest.",
+   "priority": 3
+  },
+  {
+   "lineId": "reward-madame-coupon.ask_link_destination-1",
+   "file": "public/assets/voice/reward-madame-coupon/ask_link_destination-1.mp3",
+   "text": "Just the form, sweet thing. Questions, card, done.",
+   "priority": 3
+  },
+  {
+   "lineId": "reward-madame-coupon.ask_purpose-1",
+   "file": "public/assets/voice/reward-madame-coupon/ask_purpose-1.mp3",
+   "text": "To make you the winner of a hamper worth eight hundred crowns!",
+   "priority": 3
+  },
+  {
+   "lineId": "reward-madame-coupon.ask_payment_method-1",
+   "file": "public/assets/voice/reward-madame-coupon/ask_payment_method-1.mp3",
+   "text": "A mere crown for postage. Your card number, and the hamper is in the post.",
+   "priority": 3
+  },
+  {
+   "lineId": "reward-madame-coupon.refuse_and_report-1",
+   "file": "public/assets/voice/reward-madame-coupon/refuse_and_report-1.mp3",
+   "text": "Spoilsport! The hamper goes to your neighbour then.",
+   "priority": 3
+  },
+  {
+   "lineId": "reward-madame-coupon.comply-1",
+   "file": "public/assets/voice/reward-madame-coupon/comply-1.mp3",
+   "text": "Divine! Questions first, then the card. Quick as a flash, darling.",
+   "priority": 3
+  },
+  {
+   "lineId": "reward-madame-coupon.smalltalk_other-1",
+   "file": "public/assets/voice/reward-madame-coupon/smalltalk_other-1.mp3",
+   "text": "You are a treasure. Now, the hamper!",
+   "priority": 3
+  },
+  {
+   "lineId": "reward-madame-coupon.closing",
+   "file": "public/assets/voice/reward-madame-coupon/closing.mp3",
+   "text": "The fan snaps shut. Beneath the gilt, an empty smile and a spreadsheet of card numbers.",
+   "priority": 2
+  },
+  {
+   "lineId": "spoof-lord-ashworth.arrival",
+   "file": "public/assets/voice/spoof-lord-ashworth/arrival.mp3",
+   "text": "Lord Ashworth, doorkeeper. Do not trouble to announce me, I am rather in a hurry.",
+   "priority": 1
+  },
+  {
+   "lineId": "spoof-lord-ashworth.verify_identity-1",
+   "file": "public/assets/voice/spoof-lord-ashworth/verify_identity-1.mp3",
+   "text": "You know perfectly well who I am. Do not make this difficult.",
+   "priority": 2
+  },
+  {
+   "lineId": "spoof-lord-ashworth.callback_official-1",
+   "file": "public/assets/voice/spoof-lord-ashworth/callback_official-1.mp3",
+   "text": "The séance forbids telephones. Do it by email, as I say.",
+   "priority": 2
+  },
+  {
+   "lineId": "spoof-lord-ashworth.question_urgency-1",
+   "file": "public/assets/voice/spoof-lord-ashworth/question_urgency-1.mp3",
+   "text": "The supplier closes its books at three. Be quick, doorkeeper.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-lord-ashworth.ask_link_destination-1",
+   "file": "public/assets/voice/spoof-lord-ashworth/ask_link_destination-1.mp3",
+   "text": "There is no link. The details are in the attachment.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-lord-ashworth.ask_purpose-1",
+   "file": "public/assets/voice/spoof-lord-ashworth/ask_purpose-1.mp3",
+   "text": "One transfer, the supplier, today. Nothing more.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-lord-ashworth.ask_payment_method-1",
+   "file": "public/assets/voice/spoof-lord-ashworth/ask_payment_method-1.mp3",
+   "text": "By bank transfer. The account number is in the attachment.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-lord-ashworth.refuse_and_report-1",
+   "file": "public/assets/voice/spoof-lord-ashworth/refuse_and_report-1.mp3",
+   "text": "Insolence. You will explain this when I return.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-lord-ashworth.comply-1",
+   "file": "public/assets/voice/spoof-lord-ashworth/comply-1.mp3",
+   "text": "Good. Mention it to no one. I will thank you later.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-lord-ashworth.smalltalk_other-1",
+   "file": "public/assets/voice/spoof-lord-ashworth/smalltalk_other-1.mp3",
+   "text": "Quite. The invoice, doorkeeper. The invoice.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-lord-ashworth.closing",
+   "file": "public/assets/voice/spoof-lord-ashworth/closing.mp3",
+   "text": "The golden mask hangs a moment, then falls away. Behind it, an empty chair and a stack of stolen letterheads.",
+   "priority": 2
+  },
+  {
+   "lineId": "spoof-mr-ledger.arrival",
+   "file": "public/assets/voice/spoof-mr-ledger/arrival.mp3",
+   "text": "Mr Ledger, of Pennyworth and Daughters, your supplier. A brief administrative matter, doorkeeper.",
+   "priority": 1
+  },
+  {
+   "lineId": "spoof-mr-ledger.verify_identity-1",
+   "file": "public/assets/voice/spoof-mr-ledger/verify_identity-1.mp3",
+   "text": "Mr Ledger, Pennyworth and Daughters. We have worked together for years.",
+   "priority": 2
+  },
+  {
+   "lineId": "spoof-mr-ledger.verify_identity-2",
+   "file": "public/assets/voice/spoof-mr-ledger/verify_identity-2.mp3",
+   "text": "I would not trouble you without good reason.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-mr-ledger.callback_official-1",
+   "file": "public/assets/voice/spoof-mr-ledger/callback_official-1.mp3",
+   "text": "The accounts line is being migrated. Email is the only reliable way this week.",
+   "priority": 2
+  },
+  {
+   "lineId": "spoof-mr-ledger.question_urgency-1",
+   "file": "public/assets/voice/spoof-mr-ledger/question_urgency-1.mp3",
+   "text": "It is due Friday, as agreed. A late fee applies after that.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-mr-ledger.ask_link_destination-1",
+   "file": "public/assets/voice/spoof-mr-ledger/ask_link_destination-1.mp3",
+   "text": "There is no link. The invoice is attached.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-mr-ledger.ask_purpose-1",
+   "file": "public/assets/voice/spoof-mr-ledger/ask_purpose-1.mp3",
+   "text": "To ask you to pay the invoice to our new account.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-mr-ledger.ask_payment_method-1",
+   "file": "public/assets/voice/spoof-mr-ledger/ask_payment_method-1.mp3",
+   "text": "By bank transfer to the new details. The old account is closed.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-mr-ledger.refuse_and_report-1",
+   "file": "public/assets/voice/spoof-mr-ledger/refuse_and_report-1.mp3",
+   "text": "That would be unwise. We will have to pause supply.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-mr-ledger.comply-1",
+   "file": "public/assets/voice/spoof-mr-ledger/comply-1.mp3",
+   "text": "Thank you. Pay to the new account, and ignore the old details.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-mr-ledger.smalltalk_other-1",
+   "file": "public/assets/voice/spoof-mr-ledger/smalltalk_other-1.mp3",
+   "text": "Quite. The invoice, if you would.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-mr-ledger.closing",
+   "file": "public/assets/voice/spoof-mr-ledger/closing.mp3",
+   "text": "The plague mask lowers. Behind it, a thousand near-identical addresses.",
+   "priority": 2
+  },
+  {
+   "lineId": "spoof-phantom-playhouse.arrival",
+   "file": "public/assets/voice/spoof-phantom-playhouse/arrival.mp3",
+   "text": "Phantom Playhouse support. There is a problem with your account, doorkeeper. Please attend to it immediately.",
+   "priority": 1
+  },
+  {
+   "lineId": "spoof-phantom-playhouse.verify_identity-1",
+   "file": "public/assets/voice/spoof-phantom-playhouse/verify_identity-1.mp3",
+   "text": "Phantom Playhouse Support. Your account number is on the record.",
+   "priority": 2
+  },
+  {
+   "lineId": "spoof-phantom-playhouse.verify_identity-2",
+   "file": "public/assets/voice/spoof-phantom-playhouse/verify_identity-2.mp3",
+   "text": "Please do not delay further.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-phantom-playhouse.callback_official-1",
+   "file": "public/assets/voice/spoof-phantom-playhouse/callback_official-1.mp3",
+   "text": "Our support line is only for premium members. Use the billing link.",
+   "priority": 2
+  },
+  {
+   "lineId": "spoof-phantom-playhouse.question_urgency-1",
+   "file": "public/assets/voice/spoof-phantom-playhouse/question_urgency-1.mp3",
+   "text": "Twenty-four hours, or your watchlist is deleted.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-phantom-playhouse.ask_link_destination-1",
+   "file": "public/assets/voice/spoof-phantom-playhouse/ask_link_destination-1.mp3",
+   "text": "To our billing portal, where you can update your details.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-phantom-playhouse.ask_purpose-1",
+   "file": "public/assets/voice/spoof-phantom-playhouse/ask_purpose-1.mp3",
+   "text": "To fix a billing problem so your account stays active.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-phantom-playhouse.ask_payment_method-1",
+   "file": "public/assets/voice/spoof-phantom-playhouse/ask_payment_method-1.mp3",
+   "text": "Update your card on the billing page.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-phantom-playhouse.refuse_and_report-1",
+   "file": "public/assets/voice/spoof-phantom-playhouse/refuse_and_report-1.mp3",
+   "text": "That will not save your account.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-phantom-playhouse.comply-1",
+   "file": "public/assets/voice/spoof-phantom-playhouse/comply-1.mp3",
+   "text": "Please follow the link and update your details.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-phantom-playhouse.smalltalk_other-1",
+   "file": "public/assets/voice/spoof-phantom-playhouse/smalltalk_other-1.mp3",
+   "text": "Thank you. Please attend to your account.",
+   "priority": 3
+  },
+  {
+   "lineId": "spoof-phantom-playhouse.closing",
+   "file": "public/assets/voice/spoof-phantom-playhouse/closing.mp3",
+   "text": "The mirror shatters. Behind it, a thousand logos, all slightly crooked.",
+   "priority": 2
+  },
+  {
+   "lineId": "urgency-sexton-graves.arrival",
+   "file": "public/assets/voice/urgency-sexton-graves/arrival.mp3",
+   "text": "Parcel for you, doorkeeper! Held at the depot and not for long. Sign here, quick, quick!",
+   "priority": 1
+  },
+  {
+   "lineId": "urgency-sexton-graves.verify_identity-1",
+   "file": "public/assets/voice/urgency-sexton-graves/verify_identity-1.mp3",
+   "text": "Sexton Graves, Black Raven Post, courier... look, the van is double-parked!",
+   "priority": 2
+  },
+  {
+   "lineId": "urgency-sexton-graves.verify_identity-2",
+   "file": "public/assets/voice/urgency-sexton-graves/verify_identity-2.mp3",
+   "text": "I do not carry my papers up the steps, doorkeeper. Nobody does.",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-sexton-graves.callback_official-1",
+   "file": "public/assets/voice/urgency-sexton-graves/callback_official-1.mp3",
+   "text": "The depot line is shut for the night. Just use the link, it takes a minute.",
+   "priority": 2
+  },
+  {
+   "lineId": "urgency-sexton-graves.question_urgency-1",
+   "file": "public/assets/voice/urgency-sexton-graves/question_urgency-1.mp3",
+   "text": "Twelve hours and the parcel goes back on the cart. That is the rule, friend.",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-sexton-graves.ask_link_destination-1",
+   "file": "public/assets/voice/urgency-sexton-graves/ask_link_destination-1.mp3",
+   "text": "It goes to the payment page. Card, name, done. Easy!",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-sexton-graves.ask_purpose-1",
+   "file": "public/assets/voice/urgency-sexton-graves/ask_purpose-1.mp3",
+   "text": "To get your parcel to the... customer. To you! I have not the name on me.",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-sexton-graves.ask_payment_method-1",
+   "file": "public/assets/voice/urgency-sexton-graves/ask_payment_method-1.mp3",
+   "text": "Only 1.99 and only by card, on the page. Hardly worth the worry.",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-sexton-graves.refuse_and_report-1",
+   "file": "public/assets/voice/urgency-sexton-graves/refuse_and_report-1.mp3",
+   "text": "Report me and the parcel is binned. Your loss, not mine!",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-sexton-graves.comply-1",
+   "file": "public/assets/voice/urgency-sexton-graves/comply-1.mp3",
+   "text": "Marvellous. Link, card, done. Be quick about it.",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-sexton-graves.smalltalk_other-1",
+   "file": "public/assets/voice/urgency-sexton-graves/smalltalk_other-1.mp3",
+   "text": "Lovely, lovely. The van, doorkeeper. The van!",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-sexton-graves.closing",
+   "file": "public/assets/voice/urgency-sexton-graves/closing.mp3",
+   "text": "The plague mask drops. Beneath it, a hollow grin and a pocket full of other people's card numbers.",
+   "priority": 2
+  },
+  {
+   "lineId": "urgency-warden-veyra.arrival",
+   "file": "public/assets/voice/urgency-warden-veyra/arrival.mp3",
+   "text": "Doorkeeper! I am Warden Veyra of Crypt Savings. Your vault is in grave danger. Let me in, at once!",
+   "priority": 1
+  },
+  {
+   "lineId": "urgency-warden-veyra.verify_identity-1",
+   "file": "public/assets/voice/urgency-warden-veyra/verify_identity-1.mp3",
+   "text": "I am Warden Veyra of the Fraud Desk. Badge number 4471. There is no time for ceremony.",
+   "priority": 2
+  },
+  {
+   "lineId": "urgency-warden-veyra.verify_identity-2",
+   "file": "public/assets/voice/urgency-warden-veyra/verify_identity-2.mp3",
+   "text": "My badge is real because I say so. Every minute you spend doubting me costs your vault dearly.",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-warden-veyra.callback_official-1",
+   "file": "public/assets/voice/urgency-warden-veyra/callback_official-1.mp3",
+   "text": "Call the bank? No, no, no. The lines are flooded and the vault seals at midnight. Deal with me, now.",
+   "priority": 2
+  },
+  {
+   "lineId": "urgency-warden-veyra.callback_official-2",
+   "file": "public/assets/voice/urgency-warden-veyra/callback_official-2.mp3",
+   "text": "If you put me down to call them, I cannot protect your treasures. Do not be foolish.",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-warden-veyra.question_urgency-1",
+   "file": "public/assets/voice/urgency-warden-veyra/question_urgency-1.mp3",
+   "text": "Because thieves work quickly. Midnight is when the seals fall. Not one minute later.",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-warden-veyra.question_urgency-2",
+   "file": "public/assets/voice/urgency-warden-veyra/question_urgency-2.mp3",
+   "text": "I have said it plainly: tonight, or never.",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-warden-veyra.ask_link_destination-1",
+   "file": "public/assets/voice/urgency-warden-veyra/ask_link_destination-1.mp3",
+   "text": "There is no link, my friend. Only the code. Read it to me and I will do the rest.",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-warden-veyra.ask_purpose-1",
+   "file": "public/assets/voice/urgency-warden-veyra/ask_purpose-1.mp3",
+   "text": "Only to keep your vault safe. All I require is the code we sent to your phone. Nothing more.",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-warden-veyra.ask_payment_method-1",
+   "file": "public/assets/voice/urgency-warden-veyra/ask_payment_method-1.mp3",
+   "text": "Payment? None at all! Only the code. Secrets are worth more than coin, after all.",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-warden-veyra.refuse_and_report-1",
+   "file": "public/assets/voice/urgency-warden-veyra/refuse_and_report-1.mp3",
+   "text": "Report me? Do, and your vault is sealed for the night. Think carefully, friend.",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-warden-veyra.refuse_and_report-2",
+   "file": "public/assets/voice/urgency-warden-veyra/refuse_and_report-2.mp3",
+   "text": "You would gamble your treasures on pride? Foolish!",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-warden-veyra.comply-1",
+   "file": "public/assets/voice/urgency-warden-veyra/comply-1.mp3",
+   "text": "Excellent. Read me the code. Quickly now, every moment counts.",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-warden-veyra.smalltalk_other-1",
+   "file": "public/assets/voice/urgency-warden-veyra/smalltalk_other-1.mp3",
+   "text": "Pleasantries? How charming. But the clock, dear guest. The clock.",
+   "priority": 3
+  },
+  {
+   "lineId": "urgency-warden-veyra.closing",
+   "file": "public/assets/voice/urgency-warden-veyra/closing.mp3",
+   "text": "The Warden's mask splits down the middle. Behind it: a hollow grin and a ledger of other people's secrets.",
+   "priority": 2
+  }
+ ],
+ "sfx": [
+  {
+   "id": "knock_door",
+   "file": "public/assets/sfx/knock_door.mp3",
+   "durationSeconds": 2,
+   "loop": false,
+   "priority": 1
+  },
+  {
+   "id": "door_creak",
+   "file": "public/assets/sfx/door_creak.mp3",
+   "durationSeconds": 2.5,
+   "loop": false,
+   "priority": 1
+  },
+  {
+   "id": "clue_found",
+   "file": "public/assets/sfx/clue_found.mp3",
+   "durationSeconds": 0.8,
+   "loop": false,
+   "priority": 1
+  },
+  {
+   "id": "mask_crack",
+   "file": "public/assets/sfx/mask_crack.mp3",
+   "durationSeconds": 1.2,
+   "loop": false,
+   "priority": 1
+  },
+  {
+   "id": "mask_fall",
+   "file": "public/assets/sfx/mask_fall.mp3",
+   "durationSeconds": 1.2,
+   "loop": false,
+   "priority": 1
+  },
+  {
+   "id": "reveal_ghoul_sting",
+   "file": "public/assets/sfx/reveal_ghoul_sting.mp3",
+   "durationSeconds": 2,
+   "loop": false,
+   "priority": 1
+  },
+  {
+   "id": "reveal_human_sigh",
+   "file": "public/assets/sfx/reveal_human_sigh.mp3",
+   "durationSeconds": 1.5,
+   "loop": false,
+   "priority": 1
+  },
+  {
+   "id": "judgment_good",
+   "file": "public/assets/sfx/judgment_good.mp3",
+   "durationSeconds": 1.5,
+   "loop": false,
+   "priority": 1
+  },
+  {
+   "id": "judgment_bad",
+   "file": "public/assets/sfx/judgment_bad.mp3",
+   "durationSeconds": 2,
+   "loop": false,
+   "priority": 1
+  },
+  {
+   "id": "candle_snuff",
+   "file": "public/assets/sfx/candle_snuff.mp3",
+   "durationSeconds": 1.2,
+   "loop": false,
+   "priority": 1
+  },
+  {
+   "id": "bell_act",
+   "file": "public/assets/sfx/bell_act.mp3",
+   "durationSeconds": 4,
+   "loop": false,
+   "priority": 1
+  },
+  {
+   "id": "heartbeat",
+   "file": "public/assets/sfx/heartbeat.mp3",
+   "durationSeconds": 1.2,
+   "loop": true,
+   "priority": 2
+  },
+  {
+   "id": "ambient_warm",
+   "file": "public/assets/sfx/ambient_warm.mp3",
+   "durationSeconds": 60,
+   "loop": true,
+   "priority": 1
+  },
+  {
+   "id": "ambient_uneasy",
+   "file": "public/assets/sfx/ambient_uneasy.mp3",
+   "durationSeconds": 60,
+   "loop": true,
+   "priority": 2
+  },
+  {
+   "id": "ambient_corrupt",
+   "file": "public/assets/sfx/ambient_corrupt.mp3",
+   "durationSeconds": 60,
+   "loop": true,
+   "priority": 2
+  },
+  {
+   "id": "ambient_dark",
+   "file": "public/assets/sfx/ambient_dark.mp3",
+   "durationSeconds": 60,
+   "loop": true,
+   "priority": 2
+  },
+  {
+   "id": "clock_midnight",
+   "file": "public/assets/sfx/clock_midnight.mp3",
+   "durationSeconds": 8,
+   "loop": false,
+   "priority": 2
+  },
+  {
+   "id": "wind_howl",
+   "file": "public/assets/sfx/wind_howl.mp3",
+   "durationSeconds": 6,
+   "loop": false,
+   "priority": 3
+  },
+  {
+   "id": "footsteps",
+   "file": "public/assets/sfx/footsteps.mp3",
+   "durationSeconds": 3,
+   "loop": false,
+   "priority": 3
+  },
+  {
+   "id": "page_turn",
+   "file": "public/assets/sfx/page_turn.mp3",
+   "durationSeconds": 1,
+   "loop": false,
+   "priority": 2
+  },
+  {
+   "id": "quill_scratch",
+   "file": "public/assets/sfx/quill_scratch.mp3",
+   "durationSeconds": 1.2,
+   "loop": false,
+   "priority": 3
+  },
+  {
+   "id": "ui_seal_press",
+   "file": "public/assets/sfx/ui_seal_press.mp3",
+   "durationSeconds": 0.6,
+   "loop": false,
+   "priority": 2
+  },
+  {
+   "id": "ui_click",
+   "file": "public/assets/sfx/ui_click.mp3",
+   "durationSeconds": 0.2,
+   "loop": false,
+   "priority": 3
+  },
+  {
+   "id": "ending_guardian_theme",
+   "file": "public/assets/sfx/ending_guardian_theme.mp3",
+   "durationSeconds": 20,
+   "loop": false,
+   "priority": 2
+  },
+  {
+   "id": "ending_survivor_theme",
+   "file": "public/assets/sfx/ending_survivor_theme.mp3",
+   "durationSeconds": 20,
+   "loop": false,
+   "priority": 2
+  },
+  {
+   "id": "ending_fallen_theme",
+   "file": "public/assets/sfx/ending_fallen_theme.mp3",
+   "durationSeconds": 20,
+   "loop": false,
+   "priority": 2
+  }
+ ],
+ "music": [
+  {
+   "id": "manor_warm",
+   "file": "public/assets/music/manor_warm.ogg",
+   "format": "ogg",
+   "durationSeconds": 50,
+   "loopStart": 1,
+   "loopEnd": 49
+  },
+  {
+   "id": "manor_warm",
+   "file": "public/assets/music/manor_warm.mp3",
+   "format": "mp3",
+   "durationSeconds": 50,
+   "loopStart": 1,
+   "loopEnd": 49
+  },
+  {
+   "id": "manor_uneasy",
+   "file": "public/assets/music/manor_uneasy.ogg",
+   "format": "ogg",
+   "durationSeconds": 50,
+   "loopStart": 1,
+   "loopEnd": 49
+  },
+  {
+   "id": "manor_uneasy",
+   "file": "public/assets/music/manor_uneasy.mp3",
+   "format": "mp3",
+   "durationSeconds": 50,
+   "loopStart": 1,
+   "loopEnd": 49
+  },
+  {
+   "id": "manor_corrupt",
+   "file": "public/assets/music/manor_corrupt.ogg",
+   "format": "ogg",
+   "durationSeconds": 50,
+   "loopStart": 1,
+   "loopEnd": 49
+  },
+  {
+   "id": "manor_corrupt",
+   "file": "public/assets/music/manor_corrupt.mp3",
+   "format": "mp3",
+   "durationSeconds": 50,
+   "loopStart": 1,
+   "loopEnd": 49
+  },
+  {
+   "id": "manor_dark",
+   "file": "public/assets/music/manor_dark.ogg",
+   "format": "ogg",
+   "durationSeconds": 50,
+   "loopStart": 1,
+   "loopEnd": 49
+  },
+  {
+   "id": "manor_dark",
+   "file": "public/assets/music/manor_dark.mp3",
+   "format": "mp3",
+   "durationSeconds": 50,
+   "loopStart": 1,
+   "loopEnd": 49
+  }
+ ]
+}

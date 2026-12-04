@@ -1,0 +1,148 @@
+{
+  "browser": "Chrome 158.0.8127.37",
+  "base": "http://localhost:5185",
+  "date": "2026-12-04T09:49:26.615Z",
+  "note": "Automated playback events only. No human listening.",
+  "results": [
+    {
+      "name": "supplied sound effects actually start playing in Chrome (Sound on)",
+      "ok": true,
+      "detail": "bell_act,knock_door,door_creak,mask_crack,mask_fall"
+    },
+    {
+      "name": "knock, creak, crack and mask fall are the openly licensed files; reveal and judgment are synthesized (no file)",
+      "ok": true,
+      "detail": "bell_act,knock_door,door_creak,mask_crack,mask_fall"
+    },
+    {
+      "name": "Music plays the original soundtrack loop with its verified loop points (1 to 49 s of a 50 s file)",
+      "ok": true,
+      "detail": "{\"loops\":[[\"50.00\",1,49,1]],\"files\":[\"manor_warm.ogg\",\"manor_uneasy.ogg\"]}"
+    },
+    {
+      "name": "the soundtrack replaces the hall recording: no ambience clip plays",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no procedural heartbeat while the soundtrack plays (it carries its own)",
+      "ok": true,
+      "detail": "0 heartbeat writes"
+    },
+    {
+      "name": "recorded narration and guest voice clips play",
+      "ok": true,
+      "detail": "narrator/act.dusk.mp3 | reward-lady-fortuna/verify_identity-1.mp3 | reward-lady-fortuna/closing.mp3 | reward-madame-coupon/arrival.mp3"
+    },
+    {
+      "name": "no two voice clips play at the same time",
+      "ok": true,
+      "detail": "4 clips, 0 started while another voice was playing"
+    },
+    {
+      "name": "no console or page errors with all audio on",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Music alone: the soundtrack plays, no sound effects, no voice",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "network: one night start fetches the current loop and prefetches only the next state",
+      "ok": true,
+      "detail": "[{\"file\":\"manor_warm.ogg\",\"bytes\":768093},{\"file\":\"manor_uneasy.ogg\",\"bytes\":653389}]"
+    },
+    {
+      "name": "Sound alone: effects play, no soundtrack or ambience, no voice",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Narration alone: no effects, soundtrack or ambience",
+      "ok": true,
+      "detail": "2 voice clips"
+    },
+    {
+      "name": "turning Narration off pauses the playing clip",
+      "ok": true,
+      "detail": "[[\"playing\",11,0],[\"pause\",1335,1270]]"
+    },
+    {
+      "name": "a decision stops the guest line that was still speaking",
+      "ok": true,
+      "detail": "[[\"playing\",21,0],[\"pause\",648,561]]"
+    },
+    {
+      "name": "as the Manor darkens, the soundtrack crossfades to that state's loop and the previous loop stops",
+      "ok": true,
+      "detail": "{\"state\":\"uneasy\",\"mid\":1,\"after\":1,\"peak\":1,\"files\":[\"manor_warm.ogg\",\"manor_uneasy.ogg\",\"manor_corrupt.ogg\"]}"
+    },
+    {
+      "name": "combination all off: soundtrack iff Music, effects iff Sound, voice iff Narration; no doubled heartbeat; no errors",
+      "ok": true,
+      "detail": "{\"music\":false,\"sound\":false,\"narration\":false,\"heart\":0,\"live\":0,\"errs\":0}"
+    },
+    {
+      "name": "combination Narration: soundtrack iff Music, effects iff Sound, voice iff Narration; no doubled heartbeat; no errors",
+      "ok": true,
+      "detail": "{\"music\":false,\"sound\":false,\"narration\":true,\"heart\":0,\"live\":0,\"errs\":0}"
+    },
+    {
+      "name": "combination Sound: soundtrack iff Music, effects iff Sound, voice iff Narration; no doubled heartbeat; no errors",
+      "ok": true,
+      "detail": "{\"music\":false,\"sound\":true,\"narration\":false,\"heart\":0,\"live\":0,\"errs\":0}"
+    },
+    {
+      "name": "combination Sound + Narration: soundtrack iff Music, effects iff Sound, voice iff Narration; no doubled heartbeat; no errors",
+      "ok": true,
+      "detail": "{\"music\":false,\"sound\":true,\"narration\":true,\"heart\":0,\"live\":0,\"errs\":0}"
+    },
+    {
+      "name": "combination Music: soundtrack iff Music, effects iff Sound, voice iff Narration; no doubled heartbeat; no errors",
+      "ok": true,
+      "detail": "{\"music\":true,\"sound\":false,\"narration\":false,\"heart\":0,\"live\":1,\"errs\":0}"
+    },
+    {
+      "name": "combination Music + Narration: soundtrack iff Music, effects iff Sound, voice iff Narration; no doubled heartbeat; no errors",
+      "ok": true,
+      "detail": "{\"music\":true,\"sound\":false,\"narration\":true,\"heart\":0,\"live\":1,\"errs\":0}"
+    },
+    {
+      "name": "combination Music + Sound: soundtrack iff Music, effects iff Sound, voice iff Narration; no doubled heartbeat; no errors",
+      "ok": true,
+      "detail": "{\"music\":true,\"sound\":true,\"narration\":false,\"heart\":0,\"live\":1,\"errs\":0}"
+    },
+    {
+      "name": "combination Music + Sound + Narration: soundtrack iff Music, effects iff Sound, voice iff Narration; no doubled heartbeat; no errors",
+      "ok": true,
+      "detail": "{\"music\":true,\"sound\":true,\"narration\":true,\"heart\":0,\"live\":1,\"errs\":0}"
+    },
+    {
+      "name": "Music off stops the soundtrack within 0.6 s; rapid toggling leaves exactly one loop",
+      "ok": true,
+      "detail": "{\"before\":1,\"off\":0,\"after\":1}"
+    },
+    {
+      "name": "an undecodable Opus file falls back to the MP3 alternative",
+      "ok": true,
+      "detail": "[{\"file\":\"manor_warm.ogg\",\"bytes\":3},{\"file\":\"manor_warm.mp3\",\"bytes\":801367},{\"file\":\"manor_uneasy.ogg\",\"bytes\":3}]"
+    },
+    {
+      "name": "missing soundtrack: the hall or drone fallback plays, with the procedural heartbeat under Music alone, and no errors",
+      "ok": true,
+      "detail": "{\"ambienceClips\":0,\"heart\":6,\"errs\":[]}"
+    },
+    {
+      "name": "no served effect is a restricted ElevenLabs file, and the archived-only effects are not served",
+      "ok": true,
+      "detail": "5 effects hash-checked, restricted 0; 7 archived-only names, served as audio 0"
+    },
+    {
+      "name": "missing sound or voice files fall back and the game stays playable",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

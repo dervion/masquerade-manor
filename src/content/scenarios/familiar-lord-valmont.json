@@ -1,0 +1,144 @@
+{
+  "id": "familiar-lord-valmont",
+  "theme": "familiarity",
+  "truth": "impostor",
+  "channel": "dm",
+  "difficulty": 3,
+  "guest": {
+    "voice": "charmer",
+    "name": "Lord Valmont",
+    "title": "a stranger who has grown very fond of you",
+    "maskStyle": "colombina",
+    "primary": "#6d1f2f",
+    "accent": "#e8c9a0",
+    "arrival": "A slow, gallant knock. \"Doorkeeper. I come in friendship, and perhaps something more. Forgive the hour, but the heart keeps strange hours.\""
+  },
+  "message": {
+    "from": {
+      "t": "Valmont (met online three weeks ago)"
+    },
+    "body": [
+      {
+        "t": "My dearest, "
+      },
+      {
+        "t": "I think of you every night since we met online. I have never felt this way.",
+        "clue": "c_claim"
+      },
+      {
+        "t": " My ship is stuck at port "
+      },
+      {
+        "t": "and I need 900 crowns to leave. I would never ask if I were not desperate."
+      },
+      {
+        "t": " "
+      },
+      {
+        "t": "I cannot do a video call, the signal here is terrible."
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_fast",
+      "kind": "tone",
+      "label": "Intense affection, fast",
+      "note": "Declarations of love within weeks, from someone you have never met, are a hook, not proof of feeling.",
+      "tell": "emotional_pressure"
+    },
+    {
+      "id": "c_pay",
+      "kind": "body",
+      "label": "Money to travel",
+      "note": "A request for money, for a reason you cannot check, is the real goal. Wiring it back is almost impossible.",
+      "tell": "payment_unusual"
+    },
+    {
+      "id": "c_dodge",
+      "kind": "tone",
+      "label": "No video, ever",
+      "note": "Every excuse not to be seen or heard live is a tell. Real friends welcome a call.",
+      "tell": "refuses_verification"
+    },
+    {
+      "id": "c_claim",
+      "kind": "body",
+      "label": "What the message claims",
+      "note": "It claims something urgent or personal. Anyone can claim anything, so a claim on its own is not evidence. To know more, you have to question the guest."
+    }
+  ],
+  "tells": [
+    "emotional_pressure",
+    "payment_unusual",
+    "refuses_verification"
+  ],
+  "responses": {
+    "verify_identity": {
+      "mood": "warm",
+      "lines": [
+        "My dearest doorkeeper, I am exactly who I have always said I am.",
+        "Have I not shown you my heart? What more do you need?"
+      ]
+    },
+    "callback_official": {
+      "mood": "evasive",
+      "lines": [
+        "A call? The signal, my dear. Impossible. Ask me anything else."
+      ],
+      "reveals": "c_dodge"
+    },
+    "question_urgency": {
+      "mood": "pressing",
+      "lines": [
+        "The ship sails soon. If I miss it, I shall never see you."
+      ],
+      "reveals": "c_pay"
+    },
+    "ask_link_destination": {
+      "mood": "warm",
+      "lines": [
+        "No link, my dearest. Only your kindness."
+      ]
+    },
+    "ask_purpose": {
+      "mood": "warm",
+      "lines": [
+        "Only to see you. I need nine hundred crowns for the passage."
+      ],
+      "reveals": "c_pay"
+    },
+    "ask_payment_method": {
+      "mood": "evasive",
+      "lines": [
+        "A transfer would be quickest. I will send you the details."
+      ],
+      "reveals": "c_pay"
+    },
+    "refuse_and_report": {
+      "mood": "angry",
+      "lines": [
+        "After everything I told you. I thought you were different."
+      ],
+      "reveals": "c_fast"
+    },
+    "comply": {
+      "mood": "warm",
+      "lines": [
+        "You have made me the happiest man alive. Send it, and I am on my way."
+      ]
+    },
+    "smalltalk_other": {
+      "mood": "warm",
+      "lines": [
+        "You make every word sound like music. But the ship, dearest. The ship."
+      ],
+      "reveals": "c_fast"
+    }
+  },
+  "lesson": {
+    "title": "The Familiar Mask",
+    "text": "A fast romance, a reason for money you cannot check and constant excuses to avoid a live call is a well-worn pattern. Real affection survives a video call. Talk to a friend before you send anything."
+  },
+  "closing": "The velvet mask peels. Behind it: a script, patiently used on many other doors."
+}

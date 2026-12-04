@@ -1,0 +1,32 @@
+Masquerade Manor: Hackathon Edition
+Copyright (c) 2026 Mark Benronnery Arevada
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License, version 3 only
+(SPDX: AGPL-3.0-only), as published by the Free Software Foundation. It is
+distributed WITHOUT ANY WARRANTY; see the LICENSE file for details.
+
+WHAT THE LICENCE COVERS
+  The application material in this repository: source code (src/, server/,
+  scripts/, tests/), the authored scenario content (src/content/), the built-in
+  SVG art and synthesized audio code, and the documentation, except where a file
+  or the registers below say otherwise.
+
+WHAT IT DOES NOT COVER
+  - The external intent-recognition service used for typed questions. It is
+    operated separately, is not part of this repository, and is reached only
+    through an HTTP interface (docs/service/INTENT_RECOGNITION_REQUIREMENTS.md).
+  - Generated or third-party art, voice and sound placed in public/assets/.
+    Each is listed with its own terms in docs/assets/PROVENANCE.csv.
+  - Third-party software, under its own licences (THIRD_PARTY_NOTICES.md).
+  - Names and trademarks of others, such as Kiro, Kiroween and Devpost.
+  - Other editions, future campaigns, premium content, models, training
+    materials or infrastructure that are not in this repository.
+
+Nothing in this notice limits the rights the AGPL grants for the material it
+covers. The copyright holder may also offer material they own under other terms.
+
+NETWORK USE (AGPL-3.0 section 13)
+  If you run a modified version for users over a network, you must offer those
+  users the source of your version. The app shows a "Source code" link; set
+  VITE_SOURCE_URL to your repository when you build it.

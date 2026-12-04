@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-server
+publication-candidate
+verification
+.git
+.env
+.env.*
+*.sqlite*
+local-data
+.vercel

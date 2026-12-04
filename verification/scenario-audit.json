@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-02T18:46:08.950Z",
+  "scenarios": 25,
+  "errors": 0,
+  "warnings": 9,
+  "masks": {
+    "plague": {
+      "guests": 6,
+      "honest": 2
+    },
+    "mirror": {
+      "guests": 4,
+      "honest": 1
+    },
+    "colombina": {
+      "guests": 6,
+      "honest": 2
+    },
+    "porcelain": {
+      "guests": 5,
+      "honest": 3
+    },
+    "gilded": {
+      "guests": 4,
+      "honest": 1
+    }
+  },
+  "channels": {
+    "call": {
+      "guests": 6,
+      "honest": 1
+    },
+    "email": {
+      "guests": 6,
+      "honest": 1
+    },
+    "dm": {
+      "guests": 5,
+      "honest": 2
+    },
+    "letter": {
+      "guests": 3,
+      "honest": 2
+    },
+    "sms": {
+      "guests": 5,
+      "honest": 3
+    }
+  },
+  "voices": {
+    "official": {
+      "guests": 10,
+      "honest": 3
+    },
+    "friendly": {
+      "guests": 6,
+      "honest": 3
+    },
+    "distressed": {
+      "guests": 1,
+      "honest": 0
+    },
+    "charmer": {
+      "guests": 4,
+      "honest": 0
+    },
+    "elder": {
+      "guests": 2,
+      "honest": 2
+    },
+    "hurried": {
+      "guests": 2,
+      "honest": 1
+    }
+  },
+  "tiers": {
+    "1": {
+      "guests": 7,
+      "honest": 2
+    },
+    "2": {
+      "guests": 10,
+      "honest": 4
+    },
+    "3": {
+      "guests": 8,
+      "honest": 3
+    }
+  },
+  "transfer": {
+    "urgent_deadline": {
+      "carriers": 8,
+      "channels": [
+        "call",
+        "email",
+        "letter",
+        "sms"
+      ]
+    },
+    "threat_of_loss": {
+      "carriers": 2,
+      "channels": [
+        "call",
+        "email"
+      ]
+    },
+    "authority_claim": {
+      "carriers": 4,
+      "channels": [
+        "call"
+      ]
+    },
+    "mismatched_sender": {
+      "carriers": 1,
+      "channels": [
+        "email"
+      ]
+    },
+    "lookalike_domain": {
+      "carriers": 5,
+      "channels": [
+        "email",
+        "sms"
+      ]
+    },
+    "hidden_link": {
+      "carriers": 1,
+      "channels": [
+        "sms"
+      ]
+    },
+    "payment_giftcards": {
+      "carriers": 3,
+      "channels": [
+        "call",
+        "sms"
+      ]
+    },
+    "secrecy_request": {
+      "carriers": 6,
+      "channels": [
+        "call",
+        "dm",
+        "sms",
+        "email"
+      ]
+    },
+    "too_good_to_be_true": {
+      "carriers": 3,
+      "channels": [
+        "dm",
+        "sms",
+        "letter"
+      ]
+    },
+    "request_for_code": {
+      "carriers": 1,
+      "channels": [
+        "email"
+      ]
+    },
+    "familiar_but_off": {
+      "carriers": 2,
+      "channels": [
+        "call",
+        "dm"
+      ]
+    },
+    "emotional_pressure": {
+      "carriers": 3,
+      "channels": [
+        "call",
+        "dm"
+      ]
+    },
+    "generic_greeting": {
+      "carriers": 3,
+      "channels": [
+        "email",
+        "sms"
+      ]
+    },
+    "payment_unusual": {
+      "carriers": 5,
+      "channels": [
+        "call",
+        "dm"
+      ]
+    },
+    "request_for_credentials": {
+      "carriers": 4,
+      "channels": [
+        "email",
+        "dm",
+        "call",
+        "letter"
+      ]
+    },
+    "unexpected_attachment": {
+      "carriers": 1,
+      "channels": [
+        "email"
+      ]
+    },
+    "remote_access": {
+      "carriers": 1,
+      "channels": [
+        "call"
+      ]
+    },
+    "new_contact_details": {
+      "carriers": 2,
+      "channels": [
+        "dm",
+        "email"
+      ]
+    },
+    "refuses_verification": {
+      "carriers": 7,
+      "channels": [
+        "call",
+        "dm",
+        "email"
+      ]
+    }
+  },
+  "findings": [
+    {
+      "level": "warning",
+      "check": "appearance-bias",
+      "message": "honest guest has nothing that looks suspicious, so it does not test over-suspicion",
+      "scenario": "honest-mistress-wren"
+    },
+    {
+      "level": "warning",
+      "check": "appearance-bias",
+      "message": "voice \"charmer\" is always an impostor (4 guests), so it predicts the verdict"
+    },
+    {
+      "level": "warning",
+      "check": "appearance-bias",
+      "message": "voice \"elder\" is always honest (2 guests), so it predicts the verdict"
+    },
+    {
+      "level": "warning",
+      "check": "transfer",
+      "message": "tell \"Borrowed authority\" only arrives by call"
+    },
+    {
+      "level": "warning",
+      "check": "transfer",
+      "message": "tell \"Sender does not match\" has one carrier (spoof-lord-ashworth); it cannot return in a new costume"
+    },
+    {
+      "level": "warning",
+      "check": "transfer",
+      "message": "tell \"Link that hides its destination\" has one carrier (reward-lady-fortuna); it cannot return in a new costume"
+    },
+    {
+      "level": "warning",
+      "check": "transfer",
+      "message": "tell \"Asks for a one-time code\" has one carrier (urgency-warden-veyra); it cannot return in a new costume"
+    },
+    {
+      "level": "warning",
+      "check": "transfer",
+      "message": "tell \"Unexpected attachment\" has one carrier (spoof-mr-ledger); it cannot return in a new costume"
+    },
+    {
+      "level": "warning",
+      "check": "transfer",
+      "message": "tell \"Wants control of your device\" has one carrier (authority-magister-lumen); it cannot return in a new costume"
+    }
+  ]
+}

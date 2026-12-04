@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "name": "Validate scenario content on save",
+  "description": "Runs the scenario schema test whenever an authored scenario file is edited.",
+  "version": "1",
+  "when": { "type": "fileEdited", "patterns": ["src/content/scenarios/*.json"] },
+  "then": { "type": "runCommand", "command": "npm run test:content" }
+}

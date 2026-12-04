@@ -1,0 +1,47 @@
+{
+  "browser": "Chrome 158.0.8127.37",
+  "base": "http://localhost:5175",
+  "date": "2026-12-03T20:30:12.686Z",
+  "results": [
+    {
+      "name": "rapid repeated decision presses decide once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rapid repeated \"Next guest\" advances exactly one guest",
+      "pass": true,
+      "detail": "Guest 2 of 10"
+    },
+    {
+      "name": "deciding during the arrival animation and skipping the reveal animation work",
+      "pass": true,
+      "detail": "Guest 3 of 10"
+    },
+    {
+      "name": "toggling narration, sound and music repeatedly during play raises no errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "resizing 1360 → 390 → 820 → 821 → 1024 → 1360 mid-door causes no horizontal overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard alone reaches the verdict seals and decides",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reload mid-night returns to the title and keeps every decided encounter",
+      "pass": true,
+      "detail": "3 → 3"
+    },
+    {
+      "name": "no console or page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

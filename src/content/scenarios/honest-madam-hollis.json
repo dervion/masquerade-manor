@@ -1,0 +1,143 @@
+{
+  "id": "honest-madam-hollis",
+  "theme": "honest",
+  "truth": "genuine",
+  "channel": "email",
+  "difficulty": 2,
+  "guest": {
+    "voice": "official",
+    "name": "Mister Hollis",
+    "title": "of Manor Human Resources",
+    "maskStyle": "porcelain",
+    "primary": "#4a3b5a",
+    "accent": "#e2d8f0",
+    "arrival": "A formal, tidy knock. \"Mister Hollis, Human Resources. A small seasonal matter about your staff password, doorkeeper.\""
+  },
+  "message": {
+    "from": {
+      "t": "hr@manor.example (your usual HR address)",
+      "clue": "c_sender"
+    },
+    "body": [
+      {
+        "t": "Dear Alder, "
+      },
+      {
+        "t": "everyone must renew their staff password in the next 30 days as part of our annual security review. ",
+        "clue": "c_time"
+      },
+      {
+        "t": "Use the staff portal from your bookmarks. "
+      },
+      {
+        "t": "We will never ask for your password by email. ",
+        "clue": "c_nopw"
+      },
+      {
+        "t": "Questions? Call the helpdesk on the number on the staff intranet.",
+        "clue": "c_channel"
+      }
+    ],
+    "subject": {
+      "t": "Annual password renewal"
+    }
+  },
+  "clues": [
+    {
+      "id": "c_sender",
+      "kind": "sender",
+      "label": "The usual HR address",
+      "note": "It comes from the same address your HR team always uses, in a thread you recognise.",
+      "reassuring": true
+    },
+    {
+      "id": "c_time",
+      "kind": "body",
+      "label": "Thirty days",
+      "note": "A password renewal notice that gives a month, not a day. An authority and a deadline, but a calm one.",
+      "ambiguous": true
+    },
+    {
+      "id": "c_nopw",
+      "kind": "body",
+      "label": "Never by email",
+      "note": "The message states outright that it will never ask for your password. Scam emails do the opposite.",
+      "reassuring": true
+    },
+    {
+      "id": "c_channel",
+      "kind": "channel",
+      "label": "The intranet helpdesk",
+      "note": "It sends you to the helpdesk number on your own intranet, not a number in the email.",
+      "reassuring": true
+    }
+  ],
+  "tells": [],
+  "responses": {
+    "verify_identity": {
+      "mood": "calm",
+      "lines": [
+        "Mister Hollis, HR. You will find my name on the staff intranet."
+      ],
+      "reveals": "c_sender"
+    },
+    "callback_official": {
+      "mood": "calm",
+      "lines": [
+        "Please do. The helpdesk number is on the staff intranet."
+      ],
+      "reveals": "c_channel"
+    },
+    "question_urgency": {
+      "mood": "calm",
+      "lines": [
+        "It is not urgent. You have thirty days."
+      ],
+      "reveals": "c_time"
+    },
+    "ask_link_destination": {
+      "mood": "calm",
+      "lines": [
+        "There is no link in the email. Use the portal from your own bookmarks."
+      ],
+      "reveals": "c_nopw"
+    },
+    "ask_purpose": {
+      "mood": "calm",
+      "lines": [
+        "Only to remind you to renew your password within thirty days."
+      ],
+      "reveals": "c_time"
+    },
+    "ask_payment_method": {
+      "mood": "calm",
+      "lines": [
+        "There is no payment involved."
+      ]
+    },
+    "refuse_and_report": {
+      "mood": "calm",
+      "lines": [
+        "That is fine. If you doubt it, ask the helpdesk."
+      ],
+      "reveals": "c_channel"
+    },
+    "comply": {
+      "mood": "calm",
+      "lines": [
+        "Thank you. Just renew it on the portal in the next thirty days."
+      ]
+    },
+    "smalltalk_other": {
+      "mood": "warm",
+      "lines": [
+        "Pleasantries accepted. The renewal is not urgent."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Honest Face",
+    "text": "An official sender and a deadline can be perfectly genuine. What counts is the details: a month of notice, no password request, and a path you can check yourself."
+  },
+  "closing": "The porcelain mask lifts to show a weary face and a staff lanyard."
+}

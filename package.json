@@ -1,0 +1,51 @@
+{
+  "name": "masquerade-manor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A haunted masquerade where you question masked guests at the door. Kiroween 2026 entry (Costume Contest).",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:content": "vitest run tests/content.test.ts",
+    "manifests": "node scripts/gen-manifests.mjs",
+    "assets:manifest": "node scripts/build-asset-manifest.mjs",
+    "eval:intent": "vite-node scripts/eval-intent.ts",
+    "provider:check": "vite-node scripts/provider-check.ts",
+    "gemini:check": "vite-node scripts/provider-check.ts",
+    "fixtures:verify": "vitest run tests/fixtures.test.ts",
+    "verify:browser": "node scripts/browser-verify.mjs",
+    "assets:check": "vite-node scripts/asset-intake.ts",
+    "balance": "vite-node scripts/balance-sim.ts",
+    "build:server": "esbuild server/prod.ts --bundle --platform=node --target=node22 --format=esm --outfile=dist-server/prod.mjs --log-level=warning",
+    "start": "node --disable-warning=ExperimentalWarning dist-server/prod.mjs",
+    "verify:audio": "node scripts/audio-verify.mjs",
+    "demo:memory": "vite-node scripts/memory-demo.ts",
+    "audit:scenarios": "vite-node scripts/audit-scenarios.ts",
+    "verify:stress": "node scripts/stress-verify.mjs",
+    "verify:mutants": "node scripts/mutation-check.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "axe-core": "^4.14.1",
+    "esbuild": "^0.21.5",
+    "jsdom": "^25.0.1",
+    "playwright-core": "^1.65.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "AGPL-3.0-only",
+  "author": "Mark Benronnery Arevada",
+  "homepage": "https://github.com/dervion/masquerade-manor",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dervion/masquerade-manor.git"
+  }
+}

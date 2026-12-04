@@ -1,0 +1,149 @@
+{
+  "id": "urgency-warden-veyra",
+  "theme": "urgency",
+  "truth": "impostor",
+  "channel": "email",
+  "difficulty": 1,
+  "guest": {
+    "voice": "official",
+    "name": "Warden Veyra",
+    "title": "the Warden of Crypt Savings",
+    "maskStyle": "colombina",
+    "primary": "#8c1d3a",
+    "accent": "#e2b857",
+    "arrival": "A gloved fist raps the door three times, too quickly. \"Doorkeeper! I am Warden Veyra of Crypt Savings. Your vault is in grave danger. Let me in, at once!\""
+  },
+  "message": {
+    "from": {
+      "t": "security@crypt-savings-verify.example",
+      "clue": "c_sender"
+    },
+    "subject": {
+      "t": "FINAL NOTICE: strange activity in your vault"
+    },
+    "body": [
+      {
+        "t": "Dear valued customer,\n\nUnusual activity has been found in your vault. "
+      },
+      {
+        "t": "Confirm now or it will be sealed forever at midnight tonight.",
+        "clue": "c_deadline"
+      },
+      {
+        "t": "\n\nTo keep your treasures safe, reply with "
+      },
+      {
+        "t": "the 6-digit code we just sent to your phone",
+        "clue": "c_code"
+      },
+      {
+        "t": ".\n\nWarden Veyra\nCrypt Savings Fraud Desk"
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_sender",
+      "kind": "sender",
+      "label": "The sender's address",
+      "note": "The address reads crypt-savings-verify.example. The real bank is crypt-savings.example. That one extra word makes it a different house.",
+      "tell": "lookalike_domain"
+    },
+    {
+      "id": "c_deadline",
+      "kind": "body",
+      "label": "The midnight deadline",
+      "note": "Sealed forever at midnight tonight. Real institutions give weeks to resolve a problem, not hours.",
+      "tell": "urgent_deadline"
+    },
+    {
+      "id": "c_code",
+      "kind": "body",
+      "label": "The code request",
+      "note": "They want the code sent to your phone. That code exists to prove it is you. Genuine staff never need it read back.",
+      "tell": "request_for_code"
+    },
+    {
+      "id": "c_dodge",
+      "kind": "tone",
+      "label": "The dodge",
+      "note": "When you offered to call the bank yourself, they tried to talk you out of it. Real senders welcome a check.",
+      "tell": "refuses_verification"
+    }
+  ],
+  "tells": [
+    "lookalike_domain",
+    "urgent_deadline",
+    "request_for_code",
+    "refuses_verification"
+  ],
+  "responses": {
+    "verify_identity": {
+      "mood": "pressing",
+      "lines": [
+        "I am Warden Veyra of the Fraud Desk. Badge number 4471. There is no time for ceremony.",
+        "My badge is real because I say so. Every minute you spend doubting me costs your vault dearly."
+      ]
+    },
+    "callback_official": {
+      "mood": "evasive",
+      "reveals": "c_dodge",
+      "lines": [
+        "Call the bank? No, no, no. The lines are flooded and the vault seals at midnight. Deal with me, now.",
+        "If you put me down to call them, I cannot protect your treasures. Do not be foolish."
+      ]
+    },
+    "question_urgency": {
+      "mood": "pressing",
+      "reveals": "c_deadline",
+      "lines": [
+        "Because thieves work quickly. Midnight is when the seals fall. Not one minute later.",
+        "I have said it plainly: tonight, or never."
+      ]
+    },
+    "ask_link_destination": {
+      "mood": "evasive",
+      "reveals": "c_code",
+      "lines": [
+        "There is no link, my friend. Only the code. Read it to me and I will do the rest."
+      ]
+    },
+    "ask_purpose": {
+      "mood": "calm",
+      "reveals": "c_code",
+      "lines": [
+        "Only to keep your vault safe. All I require is the code we sent to your phone. Nothing more."
+      ]
+    },
+    "ask_payment_method": {
+      "mood": "evasive",
+      "lines": [
+        "Payment? None at all! Only the code. Secrets are worth more than coin, after all."
+      ]
+    },
+    "refuse_and_report": {
+      "mood": "angry",
+      "lines": [
+        "Report me? Do, and your vault is sealed for the night. Think carefully, friend.",
+        "You would gamble your treasures on pride? Foolish!"
+      ]
+    },
+    "comply": {
+      "mood": "pressing",
+      "lines": [
+        "Excellent. Read me the code. Quickly now, every moment counts."
+      ]
+    },
+    "smalltalk_other": {
+      "mood": "pressing",
+      "lines": [
+        "Pleasantries? How charming. But the clock, dear guest. The clock."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Hurried Mask",
+    "text": "Crypt Savings never needs your one-time code, and its real address is crypt-savings.example. When a message says now, that is exactly when to slow down and contact the bank using the number on your own card."
+  },
+  "closing": "The Warden's mask splits down the middle. Behind it: a hollow grin and a ledger of other people's secrets."
+}

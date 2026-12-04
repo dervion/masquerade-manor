@@ -1,0 +1,147 @@
+{
+  "id": "spoof-lord-ashworth",
+  "theme": "spoof",
+  "truth": "impostor",
+  "channel": "email",
+  "difficulty": 3,
+  "guest": {
+    "voice": "official",
+    "name": "Lord Ashworth",
+    "title": "Master of the House, he says",
+    "maskStyle": "gilded",
+    "primary": "#5b2b6f",
+    "accent": "#d8c27a",
+    "arrival": "A stiff, formal knock. \"Lord Ashworth, doorkeeper. Do not trouble to announce me, I am rather in a hurry.\""
+  },
+  "message": {
+    "from": {
+      "t": "lord.ashworth@ashworth-manor-mail.example"
+    },
+    "body": [
+      {
+        "t": "Doorkeeper, I am in a séance all day and cannot take calls. ",
+        "clue": "c_claim"
+      },
+      {
+        "t": "Please settle a supplier invoice by bank transfer before 3pm today."
+      },
+      {
+        "t": " Details are in the attachment. "
+      },
+      {
+        "t": "Keep this between us until I return."
+      }
+    ],
+    "subject": {
+      "t": "Quiet favour"
+    }
+  },
+  "clues": [
+    {
+      "id": "c_sender",
+      "kind": "sender",
+      "label": "The sender's address",
+      "note": "The real Lord Ashworth writes from ashworth.example. This address looks right at a glance but is another domain.",
+      "tell": "mismatched_sender"
+    },
+    {
+      "id": "c_deadline",
+      "kind": "body",
+      "label": "Before 3pm",
+      "note": "A same-day transfer, no questions, from a boss who cannot be reached, is the classic shape of invoice fraud.",
+      "tell": "urgent_deadline"
+    },
+    {
+      "id": "c_secret",
+      "kind": "tone",
+      "label": "Between us",
+      "note": "Asking you to bypass the usual approvals is the red flag.",
+      "tell": "secrecy_request"
+    },
+    {
+      "id": "c_dodge",
+      "kind": "tone",
+      "label": "The dodge",
+      "note": "When you asked to confirm by calling the real house number, the reply was that the séance forbids interruptions.",
+      "tell": "refuses_verification"
+    },
+    {
+      "id": "c_claim",
+      "kind": "body",
+      "label": "What the message claims",
+      "note": "It claims something urgent or personal. Anyone can claim anything, so a claim on its own is not evidence. To know more, you have to question the guest."
+    }
+  ],
+  "tells": [
+    "mismatched_sender",
+    "urgent_deadline",
+    "secrecy_request",
+    "refuses_verification"
+  ],
+  "responses": {
+    "verify_identity": {
+      "mood": "calm",
+      "lines": [
+        "You know perfectly well who I am. Do not make this difficult."
+      ],
+      "reveals": "c_sender"
+    },
+    "callback_official": {
+      "mood": "pressing",
+      "lines": [
+        "The séance forbids telephones. Do it by email, as I say."
+      ],
+      "reveals": "c_dodge"
+    },
+    "question_urgency": {
+      "mood": "pressing",
+      "lines": [
+        "The supplier closes its books at three. Be quick, doorkeeper."
+      ],
+      "reveals": "c_deadline"
+    },
+    "ask_link_destination": {
+      "mood": "calm",
+      "lines": [
+        "There is no link. The details are in the attachment."
+      ]
+    },
+    "ask_purpose": {
+      "mood": "calm",
+      "lines": [
+        "One transfer, the supplier, today. Nothing more."
+      ],
+      "reveals": "c_deadline"
+    },
+    "ask_payment_method": {
+      "mood": "calm",
+      "lines": [
+        "By bank transfer. The account number is in the attachment."
+      ]
+    },
+    "refuse_and_report": {
+      "mood": "angry",
+      "lines": [
+        "Insolence. You will explain this when I return."
+      ]
+    },
+    "comply": {
+      "mood": "calm",
+      "lines": [
+        "Good. Mention it to no one. I will thank you later."
+      ],
+      "reveals": "c_secret"
+    },
+    "smalltalk_other": {
+      "mood": "calm",
+      "lines": [
+        "Quite. The invoice, doorkeeper. The invoice."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Mirror Mask",
+    "text": "Bosses do not demand same-day transfers by email, and do not forbid you from checking. Confirm out of band with a number you already have, and keep the usual approvals."
+  },
+  "closing": "The golden mask hangs a moment, then falls away. Behind it, an empty chair and a stack of stolen letterheads."
+}

@@ -1,0 +1,148 @@
+{
+  "id": "familiar-cousin-pip",
+  "theme": "familiarity",
+  "truth": "impostor",
+  "channel": "dm",
+  "difficulty": 2,
+  "guest": {
+    "voice": "friendly",
+    "name": "Cousin Pip",
+    "title": "writing from a number you do not know",
+    "maskStyle": "porcelain",
+    "primary": "#5a7aa8",
+    "accent": "#f0e8d0",
+    "arrival": "A hurried, friendly knock. \"It is me, Pip! Doorkeeper, my phone is gone and I need a hand. You remember me, surely?\""
+  },
+  "message": {
+    "from": {
+      "t": "Pip (new number)"
+    },
+    "body": [
+      {
+        "t": "hey it's me!! "
+      },
+      {
+        "t": "lost my phone, this is my new number, delete the old one",
+        "clue": "c_newnum"
+      },
+      {
+        "t": "\n\n"
+      },
+      {
+        "t": "stuck at the station and my bank app is locked. can you send 300 crowns to this account? I'll pay you back tomorrow",
+        "clue": "c_pay"
+      },
+      {
+        "t": "\n\n"
+      },
+      {
+        "t": "please don't tell Mum, she'll panic",
+        "clue": "c_secret"
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_newnum",
+      "kind": "body",
+      "label": "A new number",
+      "note": "A \"new number, delete the old one\" message is the usual first step. Before replying, ask the person on the old number or another channel.",
+      "tell": "new_contact_details"
+    },
+    {
+      "id": "c_pay",
+      "kind": "body",
+      "label": "Money to a stranger's account",
+      "note": "Sending money to an account you do not know, with no way to confirm who owns it, is the real request.",
+      "tell": "payment_unusual"
+    },
+    {
+      "id": "c_secret",
+      "kind": "tone",
+      "label": "Don't tell Mum",
+      "note": "Secrecy is there so that nobody checks. The people best placed to verify are exactly the ones you are asked to avoid.",
+      "tell": "secrecy_request"
+    },
+    {
+      "id": "c_voice",
+      "kind": "tone",
+      "label": "The wrong detail",
+      "note": "When you asked her about the goat story from last summer, \"Pip\" changed the subject. The real Pip tells it at every meeting.",
+      "tell": "familiar_but_off"
+    }
+  ],
+  "tells": [
+    "new_contact_details",
+    "payment_unusual",
+    "secrecy_request",
+    "familiar_but_off"
+  ],
+  "responses": {
+    "verify_identity": {
+      "mood": "evasive",
+      "lines": [
+        "It is ME, Pip! Who else would it be? Ugh, my phone, my phone."
+      ],
+      "reveals": "c_voice"
+    },
+    "callback_official": {
+      "mood": "evasive",
+      "lines": [
+        "I cannot talk, the signal is awful. Just text me here."
+      ],
+      "reveals": "c_voice"
+    },
+    "question_urgency": {
+      "mood": "pressing",
+      "lines": [
+        "The last train is soon, and I am stuck with no way to pay. Please."
+      ],
+      "reveals": "c_pay"
+    },
+    "ask_link_destination": {
+      "mood": "calm",
+      "lines": [
+        "No link, just the account number. I will paste it here."
+      ],
+      "reveals": "c_pay"
+    },
+    "ask_purpose": {
+      "mood": "pressing",
+      "lines": [
+        "Just 300 to get home. You know I would do the same for you."
+      ],
+      "reveals": "c_pay"
+    },
+    "ask_payment_method": {
+      "mood": "pressing",
+      "lines": [
+        "A transfer to this account. It is a friend's, since mine is locked."
+      ],
+      "reveals": "c_pay"
+    },
+    "refuse_and_report": {
+      "mood": "angry",
+      "lines": [
+        "Wow. Fine. Some family you are."
+      ]
+    },
+    "comply": {
+      "mood": "warm",
+      "lines": [
+        "You are a lifesaver! Remember, not a word to Mum."
+      ],
+      "reveals": "c_secret"
+    },
+    "smalltalk_other": {
+      "mood": "evasive",
+      "lines": [
+        "Yeah yeah, lovely. Can we do this? The station is freezing."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Familiar Mask",
+    "text": "A familiar name on an unfamiliar number, a payment to a stranger and \"do not tell\" is a pattern. Confirm through the old number, a call or a mutual friend before you send a thing."
+  },
+  "closing": "The porcelain face splits along its seam. Underneath, a face you have never seen, still smiling."
+}

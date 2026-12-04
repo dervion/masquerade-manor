@@ -1,0 +1,144 @@
+{
+  "id": "honest-mistress-wren",
+  "theme": "honest",
+  "truth": "genuine",
+  "channel": "sms",
+  "difficulty": 1,
+  "guest": {
+    "voice": "friendly",
+    "name": "Mistress Wren",
+    "title": "Wren of Hollow Lane Florals",
+    "maskStyle": "porcelain",
+    "primary": "#3d5a4a",
+    "accent": "#f2e7d0",
+    "arrival": "A soft knock, polite and patient. \"Good evening, Doorkeeper. I'm Wren, of Hollow Lane Florals. Only a short message about your flowers, if I may.\""
+  },
+  "message": {
+    "from": {
+      "t": "Hollow Lane Florals (the number on your order confirmation)",
+      "clue": "c_sender"
+    },
+    "body": [
+      {
+        "t": "Hello! Your order of nightshade posies "
+      },
+      {
+        "t": "(#4821)",
+        "clue": "c_order"
+      },
+      {
+        "t": " will be delivered tomorrow between 2 and 4pm. "
+      },
+      {
+        "t": "Nothing to pay: you settled it when you ordered.",
+        "clue": "c_nopay"
+      },
+      {
+        "t": " To change the slot, "
+      },
+      {
+        "t": "call the shop on the number printed on your receipt.",
+        "clue": "c_channel"
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_sender",
+      "kind": "sender",
+      "label": "Where it came from",
+      "note": "It comes from the same number as your order confirmation. Nothing about the sender is borrowed or disguised.",
+      "reassuring": true
+    },
+    {
+      "id": "c_order",
+      "kind": "body",
+      "label": "The order number",
+      "note": "A specific detail you can check against your own receipt: order #4821.",
+      "reassuring": true
+    },
+    {
+      "id": "c_nopay",
+      "kind": "body",
+      "label": "No payment asked",
+      "note": "No money, no codes, no secrecy. The message wants nothing from you.",
+      "reassuring": true
+    },
+    {
+      "id": "c_channel",
+      "kind": "channel",
+      "label": "Where it sends you",
+      "note": "It sends you to a number you already have, not one it supplies. Honest senders point you to your own records.",
+      "reassuring": true
+    }
+  ],
+  "tells": [],
+  "responses": {
+    "verify_identity": {
+      "mood": "warm",
+      "reveals": "c_order",
+      "lines": [
+        "Of course! I'm Wren of Hollow Lane Florals. Your order is number 4821, nightshade posies. You can check it in the shop's own app, if you like."
+      ]
+    },
+    "callback_official": {
+      "mood": "warm",
+      "reveals": "c_channel",
+      "lines": [
+        "Please do! The number is on your receipt. I'd rather you checked."
+      ]
+    },
+    "question_urgency": {
+      "mood": "calm",
+      "reveals": "c_nopay",
+      "lines": [
+        "No rush at all. Tomorrow between two and four, and that is all."
+      ]
+    },
+    "ask_link_destination": {
+      "mood": "calm",
+      "reveals": "c_channel",
+      "lines": [
+        "There is no link. If you want to change the slot, simply call the shop."
+      ]
+    },
+    "ask_purpose": {
+      "mood": "calm",
+      "reveals": "c_nopay",
+      "lines": [
+        "Only to tell you the delivery slot. Nothing is needed from you."
+      ]
+    },
+    "ask_payment_method": {
+      "mood": "calm",
+      "reveals": "c_nopay",
+      "lines": [
+        "Nothing to pay! You settled it when you ordered."
+      ]
+    },
+    "refuse_and_report": {
+      "mood": "calm",
+      "reveals": "c_sender",
+      "lines": [
+        "Oh! I'm sorry if I startled you. Do check with the shop. I understand completely."
+      ]
+    },
+    "comply": {
+      "mood": "warm",
+      "lines": [
+        "Lovely. Just be home tomorrow afternoon. Nothing more is needed."
+      ]
+    },
+    "smalltalk_other": {
+      "mood": "warm",
+      "lines": [
+        "Ha! The posies are lovely this season. Deadly, but lovely."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Honest Face",
+    "text": "Real senders welcome questions. Wren asked for no money, no codes and no secrecy, and sent you to a number you already had. Suspicion is a fine tool, but check first: turning away an honest guest has a cost too."
+  },
+  "closing": "The porcelain mask lifts to show a tired, kind face and a smear of soil on one cheek."
+}

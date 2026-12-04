@@ -1,0 +1,58 @@
+{
+  "narrator": {
+    "role": "The Doorkeeper's Thought",
+    "name": "Sawyer - Midnight Storyteller",
+    "voice_id": "8dEUmyPMdDdK91vboYih",
+    "sample_line_id": "narrator.act.dusk",
+    "voice_settings": {"stability": 0.62, "similarity_boost": 0.75, "speed": 0.9}
+  },
+  "official": {
+    "role": "The Official",
+    "name": "Alicia - Polished Global Anchor",
+    "voice_id": "BFd5oBc2DDna33pSi4Gf",
+    "sample_line_id": "authority-agent-raven.arrival",
+    "voice_settings": {"stability": 0.68, "similarity_boost": 0.75, "speed": 0.95}
+  },
+  "hurried": {
+    "role": "The Hurried",
+    "name": "Finley - Articulate Anchor",
+    "voice_id": "fnYMz3F5gMEDGMWcH1ex",
+    "sample_line_id": "honest-sexton-pell.arrival",
+    "voice_settings": {"stability": 0.45, "similarity_boost": 0.75, "speed": 1.08}
+  },
+  "charmer": {
+    "role": "The Charmer",
+    "name": "Florence - Atmospheric Storyteller",
+    "voice_id": "22N9cF8z0o7y23njdyaY",
+    "sample_line_id": "familiar-lord-valmont.arrival",
+    "voice_settings": {"stability": 0.38, "similarity_boost": 0.75, "speed": 0.96}
+  },
+  "friendly": {
+    "role": "The Friendly",
+    "name": "Maisie - Friendly Casual Neighbor",
+    "voice_id": "QtY3JBOUKEB5xzrRfOKc",
+    "sample_line_id": "authority-magister-lumen.arrival",
+    "voice_settings": {"stability": 0.52, "similarity_boost": 0.75, "speed": 1.0}
+  },
+  "distressed": {
+    "role": "The Distressed",
+    "name": "Jade - Upbeat and Natural",
+    "voice_id": "g7LVvkPWALzPxOQbF6OE",
+    "sample_line_id": "emotional-odette.arrival",
+    "voice_settings": {"stability": 0.32, "similarity_boost": 0.75, "speed": 0.93}
+  },
+  "elder": {
+    "role": "The Elder",
+    "name": "Wyatt - Seasoned Mentor",
+    "voice_id": "FrS6cKLB1wg4WYgPa9GW",
+    "sample_line_id": "honest-archivist-thistle.arrival",
+    "voice_settings": {"stability": 0.58, "similarity_boost": 0.75, "speed": 0.9}
+  },
+  "menace": {
+    "role": "The Unmasked",
+    "name": "Warren - Effortless and Cool",
+    "voice_id": "7QN34D2r3hCNwbOYIeK0",
+    "sample_line_id": "authority-agent-raven.closing",
+    "voice_settings": {"stability": 0.42, "similarity_boost": 0.75, "speed": 0.86}
+  }
+}

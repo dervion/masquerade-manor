@@ -1,0 +1,46 @@
+{
+  "generated": "2026-12-03T20:56:35.453Z",
+  "browser": "Mozilla Firefox 161.0.1",
+  "results": [
+    {
+      "name": "Firefox: typed question answered (mock)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Firefox: ten-guest night through four acts to an ending",
+      "pass": true,
+      "detail": "The Guardian; Dusk > Midnight > The Witching Hour > The Last Knock"
+    },
+    {
+      "name": "Firefox: Grimoire history saved and survives a reload",
+      "pass": true,
+      "detail": "10 then 10"
+    },
+    {
+      "name": "Firefox: guest figure (supplied portrait or SVG fallback) and stage render with size, no horizontal overflow",
+      "pass": true,
+      "detail": "{\"svgW\":280,\"svgH\":373,\"stageH\":300,\"overflow\":0,\"kind\":\"image\",\"font\":\"18px\"}"
+    },
+    {
+      "name": "Firefox: Calm motion removes animation",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "Firefox: unmasking is instant in Calm motion",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Firefox: Music plays the original soundtrack with loop points 1 to 49 s; Music off stops it",
+      "pass": true,
+      "detail": "{\"on\":[{\"d\":50,\"ls\":1,\"le\":49,\"off\":1,\"stopped\":false}],\"stoppedAfterOff\":true,\"total\":1}"
+    },
+    {
+      "name": "Firefox: no console errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

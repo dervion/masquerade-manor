@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-02T18:21:13.833Z",
+  "loopSeconds": 48,
+  "padSeconds": 1,
+  "loopStart": 1,
+  "loopEnd": 49,
+  "fileLufsTarget": -24,
+  "states": [
+    {
+      "id": "warm",
+      "file": "public/assets/music/manor_warm.{ogg,mp3}",
+      "title": "The Manor Awakens",
+      "purpose": "Four or more candles: welcome, safety, a hall full of guests. No heartbeat.",
+      "heartBpm": 0,
+      "lufs": -24,
+      "truePeak": -12.7,
+      "samplePeak": -12.7,
+      "mp3Bytes": 801246,
+      "oggBytes": 767981,
+      "mp3Sha256": "c6b464dfac1be5e268db0b90cadbe3dfb29a00abc8e12a8a218c149b3b88e7da",
+      "oggSha256": "9e27dda1453d8e250e2e86f8ea49ac08306e4aef9fc152c3010e5a28cdf3f9ac",
+      "mp3DecodedSamples": 2205000,
+      "expectedSamples": 2205000,
+      "mp3Seam": {
+        "decodedSeam": 0.0000736,
+        "decodedP999": 0.00125,
+        "decodedSeamOk": true
+      },
+      "oggSeamAt48k": {
+        "decodedSeam": 0.0000565,
+        "decodedP999": 0.0011,
+        "decodedSeamOk": true
+      },
+      "seamCurvature": 0.0000768,
+      "p999Curvature": 0.00132,
+      "seamOk": true,
+      "rmsLast250msDb": -26.2,
+      "rmsFirst250msDb": -28.5
+    },
+    {
+      "id": "uneasy",
+      "file": "public/assets/music/manor_uneasy.{ogg,mp3}",
+      "title": "Something Behind the Mask",
+      "purpose": "Three candles: the first mistake. The welcome turns into a masquerade waltz in D minor; a distant heartbeat.",
+      "heartBpm": 60,
+      "lufs": -24,
+      "truePeak": -6.4,
+      "samplePeak": -6.4,
+      "mp3Bytes": 801246,
+      "oggBytes": 653295,
+      "mp3Sha256": "81b2b0a1b6de1f4cff3ab806256fa05fc74b7c88422c22f34975a3178c35cc4a",
+      "oggSha256": "690aa9e7a2cbc0329fc18b087686e091e11a35e556ff9dc706dc51a29de67a8c",
+      "mp3DecodedSamples": 2205000,
+      "expectedSamples": 2205000,
+      "mp3Seam": {
+        "decodedSeam": 0.00159,
+        "decodedP999": 0.00446,
+        "decodedSeamOk": true
+      },
+      "oggSeamAt48k": {
+        "decodedSeam": 0.00192,
+        "decodedP999": 0.00558,
+        "decodedSeamOk": true
+      },
+      "seamCurvature": 0.00147,
+      "p999Curvature": 0.00544,
+      "seamOk": true,
+      "rmsLast250msDb": -33.8,
+      "rmsFirst250msDb": -19.1
+    },
+    {
+      "id": "corrupt",
+      "file": "public/assets/music/manor_corrupt.{ogg,mp3}",
+      "title": "The Manor Knows",
+      "purpose": "One or two candles: the Manor is learning your mistakes. The waltz breaks over a chromatic lament bass; reversed swells, a tremolo, a quicker heartbeat.",
+      "heartBpm": 75,
+      "lufs": -24.5,
+      "truePeak": -6.7,
+      "samplePeak": -6.7,
+      "mp3Bytes": 801246,
+      "oggBytes": 581803,
+      "mp3Sha256": "935c0e472611408247a109c6d1f550f2aebdc93a052a9f7f86a88bc41ac67ead",
+      "oggSha256": "378ad2535aa464cd581a27534d70850ed50d7e854fa3326fcad28604afef9f13",
+      "mp3DecodedSamples": 2205000,
+      "expectedSamples": 2205000,
+      "mp3Seam": {
+        "decodedSeam": 0.00403,
+        "decodedP999": 0.00974,
+        "decodedSeamOk": true
+      },
+      "oggSeamAt48k": {
+        "decodedSeam": 0.00455,
+        "decodedP999": 0.0111,
+        "decodedSeamOk": true
+      },
+      "seamCurvature": 0.00592,
+      "p999Curvature": 0.0111,
+      "seamOk": true,
+      "rmsLast250msDb": -29,
+      "rmsFirst250msDb": -18.6
+    },
+    {
+      "id": "dark",
+      "file": "public/assets/music/manor_dark.{ogg,mp3}",
+      "title": "The Last Candle",
+      "purpose": "No candles: the last knock. Harmony collapses to a D/Eb cluster over a sub drone; a bell tolls; the motif cannot finish; the heartbeat is close and fast.",
+      "heartBpm": 90,
+      "lufs": -25.5,
+      "truePeak": -9.9,
+      "samplePeak": -9.9,
+      "mp3Bytes": 801246,
+      "oggBytes": 619325,
+      "mp3Sha256": "efbbc492c9a51e618316f85bbe18f61934206217c9d6e7d9cc9ccf213d5e5fc1",
+      "oggSha256": "6b5af7fdc042bd7bd276cceace609e5a1123ccf3dd31bfafec8410758b24a10a",
+      "mp3DecodedSamples": 2205000,
+      "expectedSamples": 2205000,
+      "mp3Seam": {
+        "decodedSeam": 0.00445,
+        "decodedP999": 0.00414,
+        "decodedSeamOk": false
+      },
+      "oggSeamAt48k": {
+        "decodedSeam": 0.00254,
+        "decodedP999": 0.00501,
+        "decodedSeamOk": true
+      },
+      "seamCurvature": 0.000538,
+      "p999Curvature": 0.00495,
+      "seamOk": true,
+      "rmsLast250msDb": -27.7,
+      "rmsFirst250msDb": -22
+    }
+  ],
+  "renderSeconds": 85,
+  "source": "scripts/render-soundtrack.mjs --release (original composition; no third-party audio)"
+}

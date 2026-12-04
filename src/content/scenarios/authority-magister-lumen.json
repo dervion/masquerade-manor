@@ -1,0 +1,154 @@
+{
+  "id": "authority-magister-lumen",
+  "theme": "authority",
+  "truth": "impostor",
+  "channel": "call",
+  "difficulty": 2,
+  "guest": {
+    "voice": "friendly",
+    "name": "Magister Lumen",
+    "title": "of the Arcane Network Helpdesk",
+    "maskStyle": "mirror",
+    "primary": "#2f6f8f",
+    "accent": "#b9e3f2",
+    "arrival": "A cheerful rap at the door. \"Magister Lumen, Arcane Network Helpdesk! Wonderful news, doorkeeper: I have found your problem before it found you.\""
+  },
+  "message": {
+    "from": {
+      "t": "Arcane Network Helpdesk (unsolicited call)",
+      "clue": "c_auth"
+    },
+    "body": [
+      {
+        "t": "Hello, "
+      },
+      {
+        "t": "we have detected a plague of daemons on your computer.",
+        "clue": "c_claim"
+      },
+      {
+        "t": " To remove it, "
+      },
+      {
+        "t": "install this small tool so I can look inside your machine",
+        "clue": "c_remote"
+      },
+      {
+        "t": ". "
+      },
+      {
+        "t": "It must be done in the next ten minutes or your files will be lost.",
+        "clue": "c_deadline"
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_auth",
+      "kind": "sender",
+      "label": "A call you did not ask for",
+      "note": "You did not contact this helpdesk. Genuine support does not ring out of the blue about problems it somehow detected.",
+      "tell": "authority_claim"
+    },
+    {
+      "id": "c_claim",
+      "kind": "body",
+      "label": "The detected problem",
+      "note": "\"We have detected\" is a claim with no proof. Nobody sees inside your computer from outside."
+    },
+    {
+      "id": "c_remote",
+      "kind": "body",
+      "label": "The tool to install",
+      "note": "Letting a stranger control your computer hands over everything on it.",
+      "tell": "remote_access"
+    },
+    {
+      "id": "c_deadline",
+      "kind": "body",
+      "label": "Ten minutes",
+      "note": "A ten-minute clock keeps you from calling anyone to check.",
+      "tell": "urgent_deadline"
+    },
+    {
+      "id": "c_dodge",
+      "kind": "tone",
+      "label": "The dodge",
+      "note": "When you offered to call the helpdesk on its official number, she said the problem would have spread by then.",
+      "tell": "refuses_verification"
+    }
+  ],
+  "tells": [
+    "authority_claim",
+    "remote_access",
+    "urgent_deadline",
+    "refuses_verification"
+  ],
+  "responses": {
+    "verify_identity": {
+      "mood": "warm",
+      "lines": [
+        "Magister Lumen, Arcane Network Helpdesk! Your computer introduced me, so to speak.",
+        "I am here to help, so there is no need for the fuss."
+      ]
+    },
+    "callback_official": {
+      "mood": "evasive",
+      "lines": [
+        "Oh, by the time you find the number the daemons will have spread. Just let me in."
+      ],
+      "reveals": "c_dodge"
+    },
+    "question_urgency": {
+      "mood": "pressing",
+      "lines": [
+        "Ten minutes, I am afraid. After that the daemons eat your files."
+      ],
+      "reveals": "c_deadline"
+    },
+    "ask_link_destination": {
+      "mood": "warm",
+      "lines": [
+        "It is a small tool, very friendly. I will send the address when you are ready."
+      ],
+      "reveals": "c_remote"
+    },
+    "ask_purpose": {
+      "mood": "warm",
+      "lines": [
+        "Only to peek inside your machine and send the daemons packing."
+      ],
+      "reveals": "c_remote"
+    },
+    "ask_payment_method": {
+      "mood": "warm",
+      "lines": [
+        "The removal is free! Of course there may be a small protection plan later."
+      ]
+    },
+    "refuse_and_report": {
+      "mood": "angry",
+      "lines": [
+        "Ungrateful! Your machine will burn, and it will be on your head."
+      ]
+    },
+    "comply": {
+      "mood": "warm",
+      "lines": [
+        "Splendid. Open your browser and I will guide you, step by step."
+      ],
+      "reveals": "c_remote"
+    },
+    "smalltalk_other": {
+      "mood": "warm",
+      "lines": [
+        "Charming. But the daemons are chewing on your files as we speak."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Mirror Mask",
+    "text": "Support that rings you first, finds a problem it cannot show you and wants control of your device is a trap. If you need help, start the contact yourself from the official site."
+  },
+  "closing": "The mirror clouds and shows nothing at all, because there was never anything behind it."
+}

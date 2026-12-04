@@ -1,0 +1,166 @@
+{
+  "id": "spoof-mr-ledger",
+  "theme": "spoof",
+  "truth": "impostor",
+  "channel": "email",
+  "difficulty": 3,
+  "guest": {
+    "voice": "official",
+    "name": "Mr Ledger",
+    "title": "of Pennyworth & Daughters",
+    "maskStyle": "plague",
+    "primary": "#41524a",
+    "accent": "#c8d4c0",
+    "arrival": "A neat, apologetic knock. \"Mr Ledger, of Pennyworth and Daughters, your supplier. A brief administrative matter, doorkeeper.\""
+  },
+  "message": {
+    "from": {
+      "t": "accounts@pennyworth-daughters.example"
+    },
+    "body": [
+      {
+        "t": "Hello, as discussed ",
+        "clue": "c_claim"
+      },
+      {
+        "t": "our bank details have changed."
+      },
+      {
+        "t": " "
+      },
+      {
+        "t": "Please pay the attached invoice to the new account"
+      },
+      {
+        "t": ", "
+      },
+      {
+        "t": "and do not use the old details as that account is closed.",
+        "clue": "c_old"
+      },
+      {
+        "t": " Payment is due Friday."
+      }
+    ],
+    "subject": {
+      "t": "Invoice 2291: updated bank details"
+    }
+  },
+  "clues": [
+    {
+      "id": "c_sender",
+      "kind": "sender",
+      "label": "Address spelled slightly differently",
+      "note": "The real supplier writes from pennyworth.example. This domain is a near-copy.",
+      "tell": "lookalike_domain"
+    },
+    {
+      "id": "c_newbank",
+      "kind": "body",
+      "label": "New bank details",
+      "note": "\"We changed banks\" is the most common invoice scam. Confirm with a call to a number you already hold.",
+      "tell": "new_contact_details"
+    },
+    {
+      "id": "c_att",
+      "kind": "body",
+      "label": "The unexpected attachment",
+      "note": "You did not expect a changed invoice. Open nothing and verify first.",
+      "tell": "unexpected_attachment"
+    },
+    {
+      "id": "c_old",
+      "kind": "tone",
+      "label": "Do not use the old details",
+      "note": "Telling you to ignore the details you already have is there to block the one check that would work."
+    },
+    {
+      "id": "c_dodge",
+      "kind": "tone",
+      "label": "The dodge",
+      "note": "When you offered to call the supplier on the number you have on file, the reply was that the accounts line is \"being migrated\".",
+      "tell": "refuses_verification"
+    },
+    {
+      "id": "c_claim",
+      "kind": "body",
+      "label": "What the message claims",
+      "note": "It claims something urgent or personal. Anyone can claim anything, so a claim on its own is not evidence. To know more, you have to question the guest."
+    }
+  ],
+  "tells": [
+    "lookalike_domain",
+    "new_contact_details",
+    "unexpected_attachment",
+    "refuses_verification"
+  ],
+  "responses": {
+    "verify_identity": {
+      "mood": "calm",
+      "lines": [
+        "Mr Ledger, Pennyworth and Daughters. We have worked together for years.",
+        "I would not trouble you without good reason."
+      ],
+      "reveals": "c_sender"
+    },
+    "callback_official": {
+      "mood": "evasive",
+      "lines": [
+        "The accounts line is being migrated. Email is the only reliable way this week."
+      ],
+      "reveals": "c_dodge"
+    },
+    "question_urgency": {
+      "mood": "calm",
+      "lines": [
+        "It is due Friday, as agreed. A late fee applies after that."
+      ],
+      "reveals": "c_old"
+    },
+    "ask_link_destination": {
+      "mood": "calm",
+      "lines": [
+        "There is no link. The invoice is attached."
+      ],
+      "reveals": "c_att"
+    },
+    "ask_purpose": {
+      "mood": "calm",
+      "lines": [
+        "To ask you to pay the invoice to our new account."
+      ],
+      "reveals": "c_newbank"
+    },
+    "ask_payment_method": {
+      "mood": "calm",
+      "lines": [
+        "By bank transfer to the new details. The old account is closed."
+      ],
+      "reveals": "c_old"
+    },
+    "refuse_and_report": {
+      "mood": "angry",
+      "lines": [
+        "That would be unwise. We will have to pause supply."
+      ]
+    },
+    "comply": {
+      "mood": "calm",
+      "lines": [
+        "Thank you. Pay to the new account, and ignore the old details."
+      ],
+      "reveals": "c_old"
+    },
+    "smalltalk_other": {
+      "mood": "calm",
+      "lines": [
+        "Quite. The invoice, if you would."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Mirror Mask",
+    "text": "A changed bank account in an email, an attachment you did not expect and a refusal to be checked on the number you already hold is a textbook supplier scam. Verify bank changes by phone with someone you know."
+  },
+  "closing": "The plague mask lowers. Behind it, a thousand near-identical addresses."
+}

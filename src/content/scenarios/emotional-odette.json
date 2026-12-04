@@ -1,0 +1,152 @@
+{
+  "id": "emotional-odette",
+  "theme": "familiarity",
+  "truth": "impostor",
+  "channel": "call",
+  "difficulty": 3,
+  "guest": {
+    "voice": "distressed",
+    "name": "Little Odette",
+    "title": "whose voice sounds a great deal like your niece",
+    "maskStyle": "colombina",
+    "primary": "#7a3b5a",
+    "accent": "#f3d9e0",
+    "arrival": "A thin, trembling knock. \"Doorkeeper... it is me. Odette. Please, please do not be angry. I did not know who else to call.\""
+  },
+  "message": {
+    "from": {
+      "t": "Odette (unknown number)"
+    },
+    "body": [
+      {
+        "t": "Auntie? It's me... ",
+        "clue": "c_claim"
+      },
+      {
+        "t": "I've been in an accident and I'm in trouble, please don't be angry."
+      },
+      {
+        "t": " A lawyer will call you. "
+      },
+      {
+        "t": "I need 2,000 crowns for bail right now, in gift cards from the shop by the station."
+      },
+      {
+        "t": " "
+      },
+      {
+        "t": "Please, you can't tell anyone, I'm so ashamed."
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_emo",
+      "kind": "tone",
+      "label": "Panic and guilt",
+      "note": "Fear, shame and \"do not be angry\" are levers. A real emergency still survives a one-minute check.",
+      "tell": "emotional_pressure"
+    },
+    {
+      "id": "c_pay",
+      "kind": "body",
+      "label": "Bail in gift cards",
+      "note": "Courts and lawyers do not take bail in gift cards. This is the clearest tell in the whole call.",
+      "tell": "payment_giftcards"
+    },
+    {
+      "id": "c_secret",
+      "kind": "tone",
+      "label": "You can't tell anyone",
+      "note": "Secrecy cuts you off from the people who could confirm Odette is safe.",
+      "tell": "secrecy_request"
+    },
+    {
+      "id": "c_name",
+      "kind": "tone",
+      "label": "The name she never says",
+      "note": "The caller never says her own name and waits for you to supply it. You were the one who said \"Odette\".",
+      "tell": "familiar_but_off"
+    },
+    {
+      "id": "c_claim",
+      "kind": "body",
+      "label": "What the message claims",
+      "note": "It claims something urgent or personal. Anyone can claim anything, so a claim on its own is not evidence. To know more, you have to question the guest."
+    }
+  ],
+  "tells": [
+    "emotional_pressure",
+    "payment_giftcards",
+    "secrecy_request",
+    "familiar_but_off"
+  ],
+  "responses": {
+    "verify_identity": {
+      "mood": "evasive",
+      "lines": [
+        "Auntie, it is me, please. I... I cannot do this right now."
+      ],
+      "reveals": "c_name"
+    },
+    "callback_official": {
+      "mood": "pressing",
+      "lines": [
+        "There is no time! My phone is nearly dead. Please, just do it."
+      ],
+      "reveals": "c_emo"
+    },
+    "question_urgency": {
+      "mood": "pressing",
+      "lines": [
+        "They said I would spend the night in the cells if it is not paid by closing."
+      ],
+      "reveals": "c_emo"
+    },
+    "ask_link_destination": {
+      "mood": "calm",
+      "lines": [
+        "There is no link. Just the cards. A lawyer will take the numbers."
+      ],
+      "reveals": "c_pay"
+    },
+    "ask_purpose": {
+      "mood": "pressing",
+      "lines": [
+        "Just bail, Auntie. Two thousand. Please."
+      ],
+      "reveals": "c_pay"
+    },
+    "ask_payment_method": {
+      "mood": "pressing",
+      "lines": [
+        "Gift cards from the shop by the station. The lawyer said it is quickest."
+      ],
+      "reveals": "c_pay"
+    },
+    "refuse_and_report": {
+      "mood": "angry",
+      "lines": [
+        "You would let me rot in here? I will never forgive you."
+      ]
+    },
+    "comply": {
+      "mood": "evasive",
+      "lines": [
+        "Thank you, thank you. Do not tell Mum or anyone. I could not bear it."
+      ],
+      "reveals": "c_secret"
+    },
+    "smalltalk_other": {
+      "mood": "pressing",
+      "lines": [
+        "Please, Auntie, there is no time for this."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Familiar Mask",
+    "text": "A panicked caller, a secret and a payment nobody legitimate takes is the whole script. Hang up, then ring your niece on the number you already have."
+  },
+  "closing": "The voice thins and falls apart. Behind the mask: a recording, looping."
+}

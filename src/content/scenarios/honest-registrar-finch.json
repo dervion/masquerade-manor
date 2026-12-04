@@ -1,0 +1,143 @@
+{
+  "id": "honest-registrar-finch",
+  "theme": "honest",
+  "truth": "genuine",
+  "channel": "letter",
+  "difficulty": 3,
+  "guest": {
+    "voice": "official",
+    "name": "Registrar Finch",
+    "title": "of the Crown Revenue Office, the real one",
+    "maskStyle": "plague",
+    "primary": "#3a4a5a",
+    "accent": "#c9d3de",
+    "arrival": "A dry, dutiful knock. \"Registrar Finch, Crown Revenue. I am the unpopular sort of official, doorkeeper, but today I come with a refund.\""
+  },
+  "message": {
+    "from": {
+      "t": "Crown Revenue Office (posted letter)",
+      "clue": "c_from"
+    },
+    "body": [
+      {
+        "t": "Our records show you are owed a refund of 62 crowns. ",
+        "clue": "c_money"
+      },
+      {
+        "t": "To claim it, sign in at the address printed on your last tax statement; we are not sending a link. "
+      },
+      {
+        "t": "We will never ask you to pay anything to receive a refund. "
+      },
+      {
+        "t": "Reference: letter dated 12 November, ref 88-210."
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_from",
+      "kind": "sender",
+      "label": "A letter from the tax office",
+      "note": "The tax office is a favourite disguise for scams, so be careful. A title alone proves nothing.",
+      "ambiguous": true
+    },
+    {
+      "id": "c_money",
+      "kind": "body",
+      "label": "A refund",
+      "note": "Money arriving unexpectedly is something to be careful about, but a small refund is believable.",
+      "ambiguous": true
+    },
+    {
+      "id": "c_nolink",
+      "kind": "channel",
+      "label": "Type the address yourself",
+      "note": "It tells you to use the address on your own tax statement, with no link.",
+      "reassuring": true
+    },
+    {
+      "id": "c_nopay",
+      "kind": "body",
+      "label": "Never pay to receive",
+      "note": "It states that no payment is ever needed to receive a refund.",
+      "reassuring": true
+    },
+    {
+      "id": "c_ref",
+      "kind": "body",
+      "label": "A dated reference",
+      "note": "A dated letter and reference you can check against your own records.",
+      "reassuring": true
+    }
+  ],
+  "tells": [],
+  "responses": {
+    "verify_identity": {
+      "mood": "calm",
+      "lines": [
+        "Registrar Finch, Crown Revenue. The reference is on the letter, so please check it against your own records."
+      ],
+      "reveals": "c_ref"
+    },
+    "callback_official": {
+      "mood": "calm",
+      "lines": [
+        "By all means. The number is on your last tax statement."
+      ],
+      "reveals": "c_nolink"
+    },
+    "question_urgency": {
+      "mood": "calm",
+      "lines": [
+        "No urgency. The refund waits until you claim it."
+      ]
+    },
+    "ask_link_destination": {
+      "mood": "calm",
+      "lines": [
+        "There is no link. Use the address on your tax statement."
+      ],
+      "reveals": "c_nolink"
+    },
+    "ask_purpose": {
+      "mood": "calm",
+      "lines": [
+        "To tell you that you are owed a refund of sixty-two crowns."
+      ],
+      "reveals": "c_money"
+    },
+    "ask_payment_method": {
+      "mood": "calm",
+      "lines": [
+        "You pay nothing to receive a refund. We never ask."
+      ],
+      "reveals": "c_nopay"
+    },
+    "refuse_and_report": {
+      "mood": "calm",
+      "lines": [
+        "That is perfectly proper. Check with the office by the number you already hold."
+      ],
+      "reveals": "c_nolink"
+    },
+    "comply": {
+      "mood": "calm",
+      "lines": [
+        "Then sign in using the address on your statement. Nothing else is needed."
+      ],
+      "reveals": "c_nolink"
+    },
+    "smalltalk_other": {
+      "mood": "calm",
+      "lines": [
+        "Thank you. We are not often thanked."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Honest Face",
+    "text": "The tax office is a favourite scam costume, and also a real office. The difference was the path: a dated reference to compare, no link, no payment and a number you already own."
+  },
+  "closing": "The beak lifts. Finch is revealed, weary and relieved that someone read the letter properly."
+}

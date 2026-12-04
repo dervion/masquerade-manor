@@ -1,0 +1,148 @@
+{
+  "id": "spoof-phantom-playhouse",
+  "theme": "spoof",
+  "truth": "impostor",
+  "channel": "email",
+  "difficulty": 1,
+  "guest": {
+    "voice": "official",
+    "name": "The Phantom Playhouse",
+    "title": "Support, which has suspended your account",
+    "maskStyle": "mirror",
+    "primary": "#8a2f3f",
+    "accent": "#e8c9c9",
+    "arrival": "A tight, impersonal knock. \"Phantom Playhouse support. There is a problem with your account, doorkeeper. Please attend to it immediately.\""
+  },
+  "message": {
+    "from": {
+      "t": "support@phantom-playhouse-billing.example",
+      "clue": "c_sender"
+    },
+    "body": [
+      {
+        "t": "Dear member, ",
+        "clue": "c_generic"
+      },
+      {
+        "t": "your account has been suspended due to a billing problem.",
+        "clue": "c_threat"
+      },
+      {
+        "t": " "
+      },
+      {
+        "t": "Update your billing within 24 hours",
+        "clue": "c_deadline"
+      },
+      {
+        "t": " or lose your watchlist forever: playhouse-billing.example"
+      }
+    ],
+    "subject": {
+      "t": "Account suspended"
+    }
+  },
+  "clues": [
+    {
+      "id": "c_sender",
+      "kind": "sender",
+      "label": "The sender's address",
+      "note": "The real service is phantomplayhouse.example. This one has \"billing\" bolted on.",
+      "tell": "lookalike_domain"
+    },
+    {
+      "id": "c_generic",
+      "kind": "tone",
+      "label": "\"Dear member\"",
+      "note": "A service that bills you knows your name.",
+      "tell": "generic_greeting"
+    },
+    {
+      "id": "c_threat",
+      "kind": "body",
+      "label": "Account suspended",
+      "note": "\"Suspended\" scares you into acting without checking.",
+      "tell": "threat_of_loss"
+    },
+    {
+      "id": "c_deadline",
+      "kind": "body",
+      "label": "Within 24 hours",
+      "note": "A short deadline, to rush you into the link.",
+      "tell": "urgent_deadline"
+    }
+  ],
+  "tells": [
+    "lookalike_domain",
+    "generic_greeting",
+    "threat_of_loss",
+    "urgent_deadline"
+  ],
+  "responses": {
+    "verify_identity": {
+      "mood": "calm",
+      "lines": [
+        "Phantom Playhouse Support. Your account number is on the record.",
+        "Please do not delay further."
+      ]
+    },
+    "callback_official": {
+      "mood": "evasive",
+      "lines": [
+        "Our support line is only for premium members. Use the billing link."
+      ],
+      "reveals": "c_sender"
+    },
+    "question_urgency": {
+      "mood": "pressing",
+      "lines": [
+        "Twenty-four hours, or your watchlist is deleted."
+      ],
+      "reveals": "c_deadline"
+    },
+    "ask_link_destination": {
+      "mood": "calm",
+      "lines": [
+        "To our billing portal, where you can update your details."
+      ],
+      "reveals": "c_sender"
+    },
+    "ask_purpose": {
+      "mood": "calm",
+      "lines": [
+        "To fix a billing problem so your account stays active."
+      ],
+      "reveals": "c_threat"
+    },
+    "ask_payment_method": {
+      "mood": "calm",
+      "lines": [
+        "Update your card on the billing page."
+      ]
+    },
+    "refuse_and_report": {
+      "mood": "angry",
+      "lines": [
+        "That will not save your account."
+      ]
+    },
+    "comply": {
+      "mood": "calm",
+      "lines": [
+        "Please follow the link and update your details."
+      ],
+      "reveals": "c_generic"
+    },
+    "smalltalk_other": {
+      "mood": "calm",
+      "lines": [
+        "Thank you. Please attend to your account."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Mirror Mask",
+    "text": "A generic greeting, a scary suspension and a clock are the usual scam kit. Open your account by the address you already know and see if there is really a problem."
+  },
+  "closing": "The mirror shatters. Behind it, a thousand logos, all slightly crooked."
+}

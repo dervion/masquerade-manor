@@ -1,0 +1,148 @@
+{
+  "id": "honest-neighbour-orla",
+  "theme": "honest",
+  "truth": "genuine",
+  "channel": "dm",
+  "difficulty": 2,
+  "guest": {
+    "voice": "friendly",
+    "name": "Neighbour Orla",
+    "title": "from three doors down",
+    "maskStyle": "gilded",
+    "primary": "#7a4b3a",
+    "accent": "#f0d7c0",
+    "arrival": "A neighbourly knock. \"Orla, doorkeeper, from number nine. I have a slightly peculiar request, but I think you will remember.\""
+  },
+  "message": {
+    "from": {
+      "t": "Orla (number 9)",
+      "clue": "c_from"
+    },
+    "body": [
+      {
+        "t": "Hi Alder, it's Orla from number 9. "
+      },
+      {
+        "t": "As we agreed over the fence on Sunday, ",
+        "clue": "c_context"
+      },
+      {
+        "t": "could I borrow your spare key to water your plants while you're away? ",
+        "clue": "c_key"
+      },
+      {
+        "t": "Ask Hamish at number 11, he was there. ",
+        "clue": "c_vouch"
+      },
+      {
+        "t": "No rush, hand it over when we meet in person.",
+        "clue": "c_inperson"
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_from",
+      "kind": "sender",
+      "label": "A neighbour's message",
+      "note": "A friendly message asking for something is also how a trick begins, so be careful. This alone proves nothing.",
+      "ambiguous": true
+    },
+    {
+      "id": "c_context",
+      "kind": "body",
+      "label": "Agreed on Sunday",
+      "note": "It refers to a real earlier conversation you remember.",
+      "reassuring": true
+    },
+    {
+      "id": "c_key",
+      "kind": "body",
+      "label": "The spare key",
+      "note": "Handing over a key is an unusual request. The question is how it can be checked.",
+      "ambiguous": true
+    },
+    {
+      "id": "c_vouch",
+      "kind": "channel",
+      "label": "Ask Hamish",
+      "note": "She names a witness you can ask, someone she cannot control.",
+      "reassuring": true
+    },
+    {
+      "id": "c_inperson",
+      "kind": "body",
+      "label": "In person, no rush",
+      "note": "Nothing is sent or paid. The key changes hands face to face.",
+      "reassuring": true
+    }
+  ],
+  "tells": [],
+  "responses": {
+    "verify_identity": {
+      "mood": "warm",
+      "lines": [
+        "Orla, number nine. We talked about it over the fence on Sunday, with Hamish. Ask him."
+      ],
+      "reveals": "c_vouch"
+    },
+    "callback_official": {
+      "mood": "warm",
+      "lines": [
+        "Do ask Hamish at number eleven. He heard the whole thing."
+      ],
+      "reveals": "c_vouch"
+    },
+    "question_urgency": {
+      "mood": "calm",
+      "lines": [
+        "No rush at all. Whenever we next meet."
+      ],
+      "reveals": "c_inperson"
+    },
+    "ask_link_destination": {
+      "mood": "calm",
+      "lines": [
+        "There is no link. It is just a message between neighbours."
+      ]
+    },
+    "ask_purpose": {
+      "mood": "warm",
+      "lines": [
+        "To water your plants while you are away, as we agreed on Sunday."
+      ],
+      "reveals": "c_context"
+    },
+    "ask_payment_method": {
+      "mood": "calm",
+      "lines": [
+        "No money involved. It is a favour."
+      ]
+    },
+    "refuse_and_report": {
+      "mood": "calm",
+      "lines": [
+        "Of course, do check with Hamish first. I would, too."
+      ],
+      "reveals": "c_vouch"
+    },
+    "comply": {
+      "mood": "warm",
+      "lines": [
+        "Thank you! Hand it over when we meet, and I will water everything."
+      ],
+      "reveals": "c_inperson"
+    },
+    "smalltalk_other": {
+      "mood": "warm",
+      "lines": [
+        "Lovely to hear from you. How were the holidays?"
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Honest Face",
+    "text": "An unusual request is not always a trap. Orla named a witness, referred to a real conversation and asked for nothing to be sent. Doubt is fine; then check, and the answer will come."
+  },
+  "closing": "The gilded mask lifts. Orla, laughing, a watering can already in hand."
+}

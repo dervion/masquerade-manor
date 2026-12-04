@@ -1,0 +1,155 @@
+{
+  "id": "reward-lady-fortuna",
+  "theme": "reward",
+  "truth": "impostor",
+  "channel": "sms",
+  "difficulty": 1,
+  "guest": {
+    "voice": "charmer",
+    "name": "Lady Fortuna",
+    "title": "Mistress of the Golden Lantern Raffle",
+    "maskStyle": "gilded",
+    "primary": "#c9962b",
+    "accent": "#fff1b8",
+    "arrival": "Gold bells jingle on the threshold. \"Doorkeeper, darling! Lady Fortuna, of the Golden Lantern Raffle. You, of all people, are tonight's lucky winner!\""
+  },
+  "message": {
+    "from": {
+      "t": "+00 555 0142 (Golden Lantern Raffle)"
+    },
+    "body": [
+      {
+        "t": "CONGRATULATIONS! You have won "
+      },
+      {
+        "t": "the Golden Lantern Grand Prize: 50,000 gold crowns!",
+        "clue": "c_prize"
+      },
+      {
+        "t": "\n\nTo release your prize, buy "
+      },
+      {
+        "t": "three 100-crown Moonlit gift cards",
+        "clue": "c_fee"
+      },
+      {
+        "t": " for the handling fee and send us the codes. "
+      },
+      {
+        "t": "Tell no one until it is delivered, so the envious cannot spoil it.",
+        "clue": "c_secret"
+      },
+      {
+        "t": "\n\nClaim here: "
+      },
+      {
+        "t": "lntrn.example/x9",
+        "clue": "c_link"
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_prize",
+      "kind": "body",
+      "label": "The grand prize",
+      "note": "You never entered a raffle. A prize you did not enter for is bait, not luck.",
+      "tell": "too_good_to_be_true"
+    },
+    {
+      "id": "c_fee",
+      "kind": "body",
+      "label": "The handling fee",
+      "note": "A fee paid in gift cards. No genuine prize is released in exchange for gift card codes.",
+      "tell": "payment_giftcards"
+    },
+    {
+      "id": "c_secret",
+      "kind": "tone",
+      "label": "The request for silence",
+      "note": "Telling no one keeps anyone from warning you. Secrecy is how a trap stays shut.",
+      "tell": "secrecy_request"
+    },
+    {
+      "id": "c_link",
+      "kind": "link",
+      "label": "The shortened link",
+      "note": "lntrn.example hides where it really leads. A shortened link can point anywhere.",
+      "tell": "hidden_link"
+    }
+  ],
+  "tells": [
+    "too_good_to_be_true",
+    "payment_giftcards",
+    "secrecy_request",
+    "hidden_link"
+  ],
+  "responses": {
+    "verify_identity": {
+      "mood": "evasive",
+      "lines": [
+        "I am Lady Fortuna, Mistress of the Raffle! Everyone knows me. Smile, darling, you are lucky!",
+        "You doubt luck itself? Luck does not care to be doubted."
+      ]
+    },
+    "callback_official": {
+      "mood": "evasive",
+      "reveals": "c_secret",
+      "lines": [
+        "The raffle office is closed for the festival, darling. Only I can release your prize. And do tell no one, hmm?"
+      ]
+    },
+    "question_urgency": {
+      "mood": "pressing",
+      "reveals": "c_secret",
+      "lines": [
+        "Prizes expire when the lantern burns out. Tonight, darling, tonight! And quietly, please."
+      ]
+    },
+    "ask_link_destination": {
+      "mood": "evasive",
+      "reveals": "c_link",
+      "lines": [
+        "It goes to your prize! Does it matter where, when the prize is this large?"
+      ]
+    },
+    "ask_purpose": {
+      "mood": "warm",
+      "reveals": "c_prize",
+      "lines": [
+        "To hand you fifty thousand crowns! You won, my dear. Everyone wins, eventually."
+      ]
+    },
+    "ask_payment_method": {
+      "mood": "evasive",
+      "reveals": "c_fee",
+      "lines": [
+        "A tiny fee, three little cards. Gift cards are the raffle's... tradition.",
+        "It is a small price for a mountain of gold. Do not be tight-fisted."
+      ]
+    },
+    "refuse_and_report": {
+      "mood": "angry",
+      "lines": [
+        "Report me? The envious always do. Your prize will go to someone braver."
+      ]
+    },
+    "comply": {
+      "mood": "warm",
+      "lines": [
+        "Wonderful! Cards first, then crowns. Send the codes, darling, and we shall dance."
+      ]
+    },
+    "smalltalk_other": {
+      "mood": "warm",
+      "lines": [
+        "Such charming company! But the gold, darling. The gold is waiting."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Gilded Mask",
+    "text": "A prize you never entered for, a fee in gift cards and a plea for secrecy together make a trap. Real prizes never cost money to collect, and nobody legitimate asks you to keep a win quiet."
+  },
+  "closing": "The golden mask cracks. Behind it, a cold face counts coins that were never yours."
+}

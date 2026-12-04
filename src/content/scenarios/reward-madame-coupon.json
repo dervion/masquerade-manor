@@ -1,0 +1,139 @@
+{
+  "id": "reward-madame-coupon",
+  "theme": "reward",
+  "truth": "impostor",
+  "channel": "letter",
+  "difficulty": 1,
+  "guest": {
+    "voice": "charmer",
+    "name": "Madame Coupon",
+    "title": "Queen of the Grand Survey",
+    "maskStyle": "gilded",
+    "primary": "#b0527a",
+    "accent": "#ffe6a8",
+    "arrival": "A fan snaps open. \"Madame Coupon, darling! Three little questions and a luxury hamper is yours. Do come closer!\""
+  },
+  "message": {
+    "from": {
+      "t": "The Grand Survey Prize Office, PO Box 13, Gloamford"
+    },
+    "body": [
+      {
+        "t": "Answer 3 quick questions and win a luxury hamper worth 800 crowns!",
+        "clue": "c_prize"
+      },
+      {
+        "t": " Just "
+      },
+      {
+        "t": "write your card number on the reply slip so we can cover postage of 1 crown",
+        "clue": "c_cred"
+      },
+      {
+        "t": ". "
+      },
+      {
+        "t": "This winning notice expires 2 hours after delivery!",
+        "clue": "c_deadline"
+      }
+    ],
+    "subject": {
+      "t": "You have been selected!"
+    }
+  },
+  "clues": [
+    {
+      "id": "c_prize",
+      "kind": "body",
+      "label": "The luxury hamper",
+      "note": "You did not enter a draw. A big prize for a few questions is bait.",
+      "tell": "too_good_to_be_true"
+    },
+    {
+      "id": "c_cred",
+      "kind": "body",
+      "label": "Card number for postage",
+      "note": "A \"postage\" fee that needs your card number is how card details get collected. Real prizes never need them.",
+      "tell": "request_for_credentials"
+    },
+    {
+      "id": "c_deadline",
+      "kind": "body",
+      "label": "Two hours",
+      "note": "A countdown printed on a letter about a prize you never asked for is manufactured pressure.",
+      "tell": "urgent_deadline"
+    }
+  ],
+  "tells": [
+    "too_good_to_be_true",
+    "request_for_credentials",
+    "urgent_deadline"
+  ],
+  "responses": {
+    "verify_identity": {
+      "mood": "warm",
+      "lines": [
+        "Madame Coupon, Queen of the Grand Survey! Everyone knows me, darling.",
+        "Do not be shy, there is a hamper waiting!"
+      ]
+    },
+    "callback_official": {
+      "mood": "evasive",
+      "lines": [
+        "Our office is closed for the evening, darling. Tonight, or never."
+      ],
+      "reveals": "c_deadline"
+    },
+    "question_urgency": {
+      "mood": "pressing",
+      "lines": [
+        "Two hours, darling, and the hamper goes to the next lucky guest."
+      ],
+      "reveals": "c_deadline"
+    },
+    "ask_link_destination": {
+      "mood": "warm",
+      "lines": [
+        "Just the form, sweet thing. Questions, card, done."
+      ],
+      "reveals": "c_cred"
+    },
+    "ask_purpose": {
+      "mood": "warm",
+      "lines": [
+        "To make you the winner of a hamper worth eight hundred crowns!"
+      ],
+      "reveals": "c_prize"
+    },
+    "ask_payment_method": {
+      "mood": "evasive",
+      "lines": [
+        "A mere crown for postage. Your card number, and the hamper is in the post."
+      ],
+      "reveals": "c_cred"
+    },
+    "refuse_and_report": {
+      "mood": "angry",
+      "lines": [
+        "Spoilsport! The hamper goes to your neighbour then."
+      ]
+    },
+    "comply": {
+      "mood": "warm",
+      "lines": [
+        "Divine! Questions first, then the card. Quick as a flash, darling."
+      ]
+    },
+    "smalltalk_other": {
+      "mood": "warm",
+      "lines": [
+        "You are a treasure. Now, the hamper!"
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Gilded Mask",
+    "text": "A big prize for a few questions, plus a card number for \"postage\", is a card-harvesting trap. Prizes you never entered for are not prizes."
+  },
+  "closing": "The fan snaps shut. Beneath the gilt, an empty smile and a spreadsheet of card numbers."
+}

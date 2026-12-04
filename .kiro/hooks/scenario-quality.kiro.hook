@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "name": "Scenario quality review on save",
+  "description": "Runs the deterministic scenario auditor (evidence consistency, outcome ambiguity, appearance bias, feedback, difficulty, transfer coverage) whenever an authored scenario changes.",
+  "version": "1",
+  "when": { "type": "fileEdited", "patterns": ["src/content/scenarios/*.json"] },
+  "then": { "type": "runCommand", "command": "npm run -s audit:scenarios" }
+}

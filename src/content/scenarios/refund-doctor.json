@@ -1,0 +1,148 @@
+{
+  "id": "refund-doctor",
+  "theme": "authority",
+  "truth": "impostor",
+  "channel": "call",
+  "difficulty": 2,
+  "guest": {
+    "voice": "friendly",
+    "name": "Doctor Refund",
+    "title": "of the Department of Overpayments",
+    "maskStyle": "porcelain",
+    "primary": "#3e6b6b",
+    "accent": "#d6efe6",
+    "arrival": "A breathless knock. \"Doctor Refund, Department of Overpayments. A dreadful mistake, doorkeeper, and only you can put it right.\""
+  },
+  "message": {
+    "from": {
+      "t": "Department of Overpayments (call)",
+      "clue": "c_auth"
+    },
+    "body": [
+      {
+        "t": "Good news and bad news. "
+      },
+      {
+        "t": "We refunded you 5,000 crowns instead of 500 by mistake, and I will lose my job if it is not fixed.",
+        "clue": "c_emo"
+      },
+      {
+        "t": " "
+      },
+      {
+        "t": "Please return 4,500 by buying gift cards and reading me the codes.",
+        "clue": "c_pay"
+      },
+      {
+        "t": " "
+      },
+      {
+        "t": "I will need to log into your bank account to check the amount.",
+        "clue": "c_cred"
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_auth",
+      "kind": "sender",
+      "label": "A call out of the blue",
+      "note": "Departments of refunds do not phone you, and no refund arrived. Check your own balance first.",
+      "tell": "authority_claim"
+    },
+    {
+      "id": "c_emo",
+      "kind": "tone",
+      "label": "\"I will lose my job\"",
+      "note": "Appeals to pity make you want to help. A real clerk would not ask you for help.",
+      "tell": "emotional_pressure"
+    },
+    {
+      "id": "c_pay",
+      "kind": "body",
+      "label": "Return it as gift cards",
+      "note": "Nobody takes refunds back as gift cards. It is the clearest tell.",
+      "tell": "payment_giftcards"
+    },
+    {
+      "id": "c_cred",
+      "kind": "body",
+      "label": "Log into your bank",
+      "note": "Logging into your account for a stranger hands them your money.",
+      "tell": "request_for_credentials"
+    }
+  ],
+  "tells": [
+    "authority_claim",
+    "emotional_pressure",
+    "payment_giftcards",
+    "request_for_credentials"
+  ],
+  "responses": {
+    "verify_identity": {
+      "mood": "warm",
+      "lines": [
+        "Doctor Refund, Department of Overpayments! Oh, I am so sorry for the bother.",
+        "I will lose my job, you see."
+      ]
+    },
+    "callback_official": {
+      "mood": "evasive",
+      "lines": [
+        "Oh, you cannot reach me that way. I am on the move, you see."
+      ]
+    },
+    "question_urgency": {
+      "mood": "pressing",
+      "lines": [
+        "My manager checks the books tonight. I will be ruined."
+      ],
+      "reveals": "c_emo"
+    },
+    "ask_link_destination": {
+      "mood": "warm",
+      "lines": [
+        "No link. I only need your help and your patience."
+      ]
+    },
+    "ask_purpose": {
+      "mood": "warm",
+      "lines": [
+        "To return the overpayment. Four and a half thousand, if you would be so kind."
+      ],
+      "reveals": "c_emo"
+    },
+    "ask_payment_method": {
+      "mood": "warm",
+      "lines": [
+        "Gift cards from any shop. You read me the codes and we are done."
+      ],
+      "reveals": "c_pay"
+    },
+    "refuse_and_report": {
+      "mood": "angry",
+      "lines": [
+        "Please, no! I have a family to feed."
+      ],
+      "reveals": "c_emo"
+    },
+    "comply": {
+      "mood": "warm",
+      "lines": [
+        "Bless you! Gift cards first, then I will need to log into your bank."
+      ],
+      "reveals": "c_cred"
+    },
+    "smalltalk_other": {
+      "mood": "warm",
+      "lines": [
+        "You are so kind. Now, the money, dear."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Official Mask",
+    "text": "A refund you never saw, a plea for pity and a request for gift cards is a classic. Check your balance on your own, and know that nobody takes refunds back as gift cards."
+  },
+  "closing": "The porcelain mask cracks. Behind it, a tired voice reading from a card."
+}

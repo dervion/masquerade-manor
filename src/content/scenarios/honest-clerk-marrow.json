@@ -1,0 +1,156 @@
+{
+  "id": "honest-clerk-marrow",
+  "theme": "honest",
+  "truth": "genuine",
+  "channel": "call",
+  "difficulty": 3,
+  "guest": {
+    "voice": "official",
+    "name": "Clerk Marrow",
+    "title": "of Crypt Savings, calling unexpectedly",
+    "maskStyle": "colombina",
+    "primary": "#6b2b34",
+    "accent": "#d9c07a",
+    "arrival": "A brisk, slightly breathless knock. \"Clerk Marrow, Crypt Savings. Forgive the late hour, doorkeeper. Your card was used somewhere odd and I need a moment.\""
+  },
+  "message": {
+    "from": {
+      "t": "Crypt Savings card team (a call you did not expect)",
+      "clue": "c_flag"
+    },
+    "body": [
+      {
+        "t": "This is Crypt Savings' card team. "
+      },
+      {
+        "t": "We have held a 400 crown payment on your card that looks unusual.",
+        "clue": "c_alarm"
+      },
+      {
+        "t": " "
+      },
+      {
+        "t": "You do not need to do anything now, and I will never ask for your PIN or any code."
+      },
+      {
+        "t": " "
+      },
+      {
+        "t": "If you would like to be sure it is us, hang up and call the number on the back of your card."
+      },
+      {
+        "t": " "
+      },
+      {
+        "t": "We will keep the payment on hold for three days."
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_flag",
+      "kind": "sender",
+      "label": "A call out of the blue",
+      "note": "Unsolicited bank calls are a classic scam shape, so be careful. This alone proves nothing either way.",
+      "ambiguous": true
+    },
+    {
+      "id": "c_alarm",
+      "kind": "body",
+      "label": "The alarming payment",
+      "note": "An unusual payment and a stranger on the line sound like a threat. Alarm alone is not evidence.",
+      "ambiguous": true
+    },
+    {
+      "id": "c_nopin",
+      "kind": "body",
+      "label": "No PIN, no codes",
+      "note": "He explicitly says he will not ask for PINs or codes. Scammers ask for exactly those.",
+      "reassuring": true
+    },
+    {
+      "id": "c_callback",
+      "kind": "channel",
+      "label": "Call the number on your card",
+      "note": "He tells you to hang up and call a number you already hold. That is the one thing a scammer cannot afford.",
+      "reassuring": true
+    },
+    {
+      "id": "c_time",
+      "kind": "body",
+      "label": "Three days, no hurry",
+      "note": "A hold that lasts three days leaves time to check. Real urgency would not.",
+      "reassuring": true
+    }
+  ],
+  "tells": [],
+  "responses": {
+    "verify_identity": {
+      "mood": "calm",
+      "lines": [
+        "Clerk Marrow, card team. I cannot prove it down a phone line, so I would rather you did not take my word. Hang up and call the number on your card."
+      ],
+      "reveals": "c_callback"
+    },
+    "callback_official": {
+      "mood": "warm",
+      "lines": [
+        "Yes, please do. Ask for the card team and mention the 400 crown hold."
+      ],
+      "reveals": "c_callback"
+    },
+    "question_urgency": {
+      "mood": "calm",
+      "lines": [
+        "There is no rush. The hold lasts three days. I called now because it is easier to stop things early."
+      ],
+      "reveals": "c_time"
+    },
+    "ask_link_destination": {
+      "mood": "calm",
+      "lines": [
+        "No link. I am not sending you anywhere."
+      ],
+      "reveals": "c_nopin"
+    },
+    "ask_purpose": {
+      "mood": "calm",
+      "lines": [
+        "Only to ask whether you recognise the payment. That is all."
+      ],
+      "reveals": "c_alarm"
+    },
+    "ask_payment_method": {
+      "mood": "calm",
+      "lines": [
+        "You pay nothing. I will not ask for money or a PIN."
+      ],
+      "reveals": "c_nopin"
+    },
+    "refuse_and_report": {
+      "mood": "warm",
+      "lines": [
+        "That is fair. Do call the bank. I would think less of you if you did not."
+      ],
+      "reveals": "c_callback"
+    },
+    "comply": {
+      "mood": "calm",
+      "lines": [
+        "Just tell me whether you recognise the payment. Please do not read me any codes."
+      ],
+      "reveals": "c_nopin"
+    },
+    "smalltalk_other": {
+      "mood": "warm",
+      "lines": [
+        "Kind of you. It has been a long night in the card team, I must say."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Honest Face",
+    "text": "An unexpected call, an alarming alert and an official voice look suspicious, and they should make you careful. The difference is the way out: Clerk Marrow invited the check, refused to take codes and left time. Evidence, not appearance, decides."
+  },
+  "closing": "The colombina lifts. Underneath, a tired clerk with ink on his cuff, relieved that you checked."
+}

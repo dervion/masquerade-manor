@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-server/
+.env
+.env.*
+!.env.example
+coverage/
+*.log
+.DS_Store
+*.sqlite*
+verification/screens/
+publication-candidate/
+publication-candidate.tmp/

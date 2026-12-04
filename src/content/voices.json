@@ -1,0 +1,10 @@
+{
+  "narrator":  { "name": "The Doorkeeper's Thought", "characteristics": "Low, dry, gravelly; slow measured pace; close-mic whisper quality; adult, gender-neutral", "gender": "any" },
+  "official":  { "name": "The Official", "characteristics": "Measured, cool and polished; mid-low male or female; clipped consonants; never raises volume", "gender": "any" },
+  "hurried":   { "name": "The Hurried", "characteristics": "Fast, breathless, slightly nasal; mid pitch; words run together when pressing", "gender": "any" },
+  "charmer":   { "name": "The Charmer", "characteristics": "Warm, theatrical, honeyed female; lilting; smiles audibly; a little too bright", "gender": "female" },
+  "friendly":  { "name": "The Friendly", "characteristics": "Warm, natural, conversational; young adult; relaxed pace; no theatrics", "gender": "any" },
+  "distressed":{ "name": "The Distressed", "characteristics": "Young, shaky, close to tears; quiet, breaks mid-sentence", "gender": "any" },
+  "elder":     { "name": "The Elder", "characteristics": "Older, kind, slightly creaky; unhurried; precise diction", "gender": "any" },
+  "menace":    { "name": "The Unmasked", "characteristics": "Hollow, layered whisper with a faint reverb; used only for unmasking lines", "gender": "any" }
+}

@@ -1,0 +1,159 @@
+{
+  "reason": "ElevenLabs Sound Effects output (ElevenCreative Terms, Exhibit 4, Section 2): may be used only combined with other material; not to be made available as isolated audio files. Excluded from the public candidate and blocked from deployment until ElevenLabs permits it in writing. Archived on 2026-12-03 outside the repository in git-ignored local-data/elevenlabs/sfx-archive/ (local only): never committed, uploaded or deployed again.",
+  "source": "docs/assets/PROVENANCE.csv (type sfx, ElevenLabs)",
+  "files": [
+    {
+      "file": "local-data/elevenlabs/sfx-archive/ambient_warm.mp3",
+      "sha256": "8557845eb9865d35ee69a4ce528f5cf54d4fda5e0d8c63f92cf3ea1fe1eb6e75"
+    },
+    {
+      "file": "local-data/elevenlabs/sfx-archive/bell_act.mp3",
+      "sha256": "c4f2609658463d59aa8c411c33d4d7da75e2f93ac606f6fe6012ac4f3d08e20f"
+    },
+    {
+      "file": "local-data/elevenlabs/sfx-archive/candle_snuff.mp3",
+      "sha256": "dcce3518849680f4f595d0968b89301e52418175f1940b32319c15fe5f45c57d"
+    },
+    {
+      "file": "local-data/elevenlabs/sfx-archive/clue_found.mp3",
+      "sha256": "191114bfec095015e5d5dcea338be29ee43d0d22ec0dc4e0760e3bff44b4e2b6"
+    },
+    {
+      "file": "local-data/elevenlabs/sfx-archive/door_creak.mp3",
+      "sha256": "d23da111510e90dac9c35a058355d86076b07ffcd409c2dd06ee80c3386803ec"
+    },
+    {
+      "file": "local-data/elevenlabs/sfx-archive/judgment_bad.mp3",
+      "sha256": "1bf92df254829f8504aa891ac47dcf3f2ad638cde6ea2d9805fbdeb344ba2280"
+    },
+    {
+      "file": "local-data/elevenlabs/sfx-archive/judgment_good.mp3",
+      "sha256": "46481b5025ff3cc657d0c813d574b36979273b970d9c92110f14b84ddf96b894"
+    },
+    {
+      "file": "local-data/elevenlabs/sfx-archive/knock_door.mp3",
+      "sha256": "34e40510342273ce79e97549d52160fd5978bb5caa59c1101844ceca66db4a3c"
+    },
+    {
+      "file": "local-data/elevenlabs/sfx-archive/mask_crack.mp3",
+      "sha256": "9fcb1ff56367657ca444138e370a06d181611f7bd877cb8a57b7cec612bbf62b"
+    },
+    {
+      "file": "local-data/elevenlabs/sfx-archive/mask_fall.mp3",
+      "sha256": "cdd429788a2c8751898dd9ce2c7c44678239e54ecc7d5a1239ba67f91619d04c"
+    },
+    {
+      "file": "local-data/elevenlabs/sfx-archive/reveal_ghoul_sting.mp3",
+      "sha256": "69b3a6112186d58e29ce5bd8bb45047880d3996b72cdda7825079d2fa2596edc"
+    },
+    {
+      "file": "local-data/elevenlabs/sfx-archive/reveal_human_sigh.mp3",
+      "sha256": "b369271a4e25d94c0c534582f26beae84e72ba62a8ca3c656f063c4199513e76"
+    }
+  ],
+  "derived": {
+    "reason": "Private renders that contain ElevenLabs Sound Effects output (the composite soundtrack with the hall layer, the act cue with the ElevenLabs bell, the hall stems, and the pending ending films). Not to be published, deployed or added to the public candidate unless ElevenLabs confirms in writing and the maintainer approves. Files live only in git-ignored local-data/.",
+    "files": [
+      {
+        "file": "local-data/soundtrack-poc/loops/warm.ogg",
+        "sha256": "23697a28a4bb5ae4a039118a82fc89e4a4f16ed5d7482db23ae9809eaf047cc9"
+      },
+      {
+        "file": "local-data/soundtrack-poc/loops/warm.mp3",
+        "sha256": "58ed6fecdc4479398183b0eb4debcc0e1c98baa46115411b75615e5a5711d8d2"
+      },
+      {
+        "file": "local-data/soundtrack-poc/loops/uneasy.ogg",
+        "sha256": "e69fad0647b9a2f4f944eb8470977c5059a795e72087e93881f65ff96bf6297e"
+      },
+      {
+        "file": "local-data/soundtrack-poc/loops/uneasy.mp3",
+        "sha256": "94480bdb41cccb52d762ea2546a48255bfe55fe3d83a513b99694acfaf8f9df8"
+      },
+      {
+        "file": "local-data/soundtrack-poc/loops/corrupt.ogg",
+        "sha256": "0b6b015e7746042b6588bf139d1180fc5e0dee3a89be478af3fb53963d8c4cd1"
+      },
+      {
+        "file": "local-data/soundtrack-poc/loops/corrupt.mp3",
+        "sha256": "19c33bc7e52a291694d8e3a7626f7facb8078c84c19601f16c19c310ea25b980"
+      },
+      {
+        "file": "local-data/soundtrack-poc/loops/dark.ogg",
+        "sha256": "8845a5a29a63b7057d5477dc533e804d41b15f5a2172ac7d79d4ea928440aaae"
+      },
+      {
+        "file": "local-data/soundtrack-poc/loops/dark.mp3",
+        "sha256": "8936125f28c591f1ff2ee4809ed3250eb927efc997a470a146b07242770d45ae"
+      },
+      {
+        "file": "local-data/soundtrack-poc/loops/cue_act.mp3",
+        "sha256": "7541b54b7d366ddbef53b18faba7d2b318cde90274ba72daa8cf8df630c4e57e"
+      },
+      {
+        "file": "local-data/soundtrack-poc/stems/warm_hall.flac",
+        "sha256": "88e08e468be5a90acae4f2e067f9891520a1915f921febb72c403ae17b7b47d0"
+      },
+      {
+        "file": "local-data/soundtrack-poc/stems/uneasy_hall.flac",
+        "sha256": "b3133922ebe10cfc2b7fac554afa0e5d846b093da448d4631d1062c5637a748b"
+      },
+      {
+        "file": "local-data/soundtrack-poc/stems/corrupt_hall.flac",
+        "sha256": "404d1146e4b15b2c8917e56aafb8585230ad8bf899feb782de7f20175fb6ed32"
+      },
+      {
+        "file": "local-data/soundtrack-poc/stems/dark_hall.flac",
+        "sha256": "937af5001b5c316e0f537bd513f14703f0537aa315fe0e850aa95c4aacd1eb13"
+      },
+      {
+        "file": "local-data/av-poc/ending_fallen.mp4",
+        "sha256": "26589147121ea404779d43d21a546c0aaf6dd4d1fafcc29baa44115e6fad67b1"
+      },
+      {
+        "file": "local-data/av-poc/ending_fallen.webm",
+        "sha256": "2ed9f6531ce9bbadf461bf01f8f27d33754c0dbeb8b4bf1aeb0890facd8f0ffb"
+      },
+      {
+        "file": "local-data/av-poc/ending_fallen_narrated.mp4",
+        "sha256": "cd72473ae891b3612d774011b222e7f122c5e3f3967bd97241017e0f371f0709"
+      },
+      {
+        "file": "local-data/av-poc/ending_fallen_narrated.webm",
+        "sha256": "be57a790fc6008b7a46d1b019e3a92373eb9deed971108e9172d7f6532c868c5"
+      },
+      {
+        "file": "local-data/av-poc/ending_guardian.mp4",
+        "sha256": "dc1a9a7116ca967beaaa1e44366724522c1bb99f0cc7c8f42b78ae66bfa49d38"
+      },
+      {
+        "file": "local-data/av-poc/ending_guardian.webm",
+        "sha256": "4b51fae9dd06314d5e59303e4aeddf7179997bbb8c83257d667c4573aa206b3f"
+      },
+      {
+        "file": "local-data/av-poc/ending_guardian_narrated.mp4",
+        "sha256": "b539a1e5a2431384ecb621d8b1bcbed157275a0a887ded5db1d99e68fe5e1168"
+      },
+      {
+        "file": "local-data/av-poc/ending_guardian_narrated.webm",
+        "sha256": "8dc651c2f2a90a23b4674b7091a5f5c55b4ab9ab27bc245daef166643868422c"
+      },
+      {
+        "file": "local-data/av-poc/ending_survivor.mp4",
+        "sha256": "82b2776d8c614df7caefafc3918aa852bbdaa4762bde00a257bfa3a4c245644e"
+      },
+      {
+        "file": "local-data/av-poc/ending_survivor.webm",
+        "sha256": "f1e9cbcfc9b188056af159f97895e8bffbd0c53e23ba96ab5bc848c0bde443f3"
+      },
+      {
+        "file": "local-data/av-poc/ending_survivor_narrated.mp4",
+        "sha256": "d6c069bb7c17170ca16f196e1e5c7581758e85ee41c120a37aa195a7bb685cfc"
+      },
+      {
+        "file": "local-data/av-poc/ending_survivor_narrated.webm",
+        "sha256": "d5e69f4a4cbae56389529b26e69a32166ac7ca5d24a08f88a6b1a169506d9636"
+      }
+    ]
+  }
+}

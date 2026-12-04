@@ -1,0 +1,159 @@
+{
+  "id": "authority-inspector-morrow",
+  "theme": "authority",
+  "truth": "impostor",
+  "channel": "call",
+  "difficulty": 2,
+  "guest": {
+    "voice": "official",
+    "name": "Inspector Morrow",
+    "title": "of the Crown Revenue Office",
+    "maskStyle": "plague",
+    "primary": "#4a4f5c",
+    "accent": "#b9c2cc",
+    "arrival": "A badge flashes in the candlelight. \"Inspector Morrow, Crown Revenue. There is a warrant in your name, doorkeeper. We should speak privately.\""
+  },
+  "message": {
+    "from": {
+      "t": "Crown Revenue Office (number withheld)",
+      "clue": "c_auth"
+    },
+    "body": [
+      {
+        "t": "This is Inspector Morrow. "
+      },
+      {
+        "t": "You owe 1,840 crowns in unpaid duty and a warrant will be issued today.",
+        "clue": "c_threat"
+      },
+      {
+        "t": " You can settle this immediately by "
+      },
+      {
+        "t": "sending the amount in cryptocurrency to an account I will text you",
+        "clue": "c_pay"
+      },
+      {
+        "t": ". "
+      },
+      {
+        "t": "This is a confidential matter. Do not discuss this call with anyone.",
+        "clue": "c_secret"
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_auth",
+      "kind": "sender",
+      "label": "A withheld number",
+      "note": "A tax office writes letters and does not call from a withheld number to threaten arrest. A title proves nothing on its own.",
+      "tell": "authority_claim"
+    },
+    {
+      "id": "c_threat",
+      "kind": "body",
+      "label": "The warrant threat",
+      "note": "Arrest warrants are not announced by phone with a payment deadline. The threat exists to make you skip checking.",
+      "tell": "threat_of_loss"
+    },
+    {
+      "id": "c_pay",
+      "kind": "body",
+      "label": "Payment in cryptocurrency",
+      "note": "No tax office takes crypto to a number sent by text. This is how stolen money travels.",
+      "tell": "payment_unusual"
+    },
+    {
+      "id": "c_secret",
+      "kind": "tone",
+      "label": "Tell no one",
+      "note": "Secrecy keeps anyone from warning you. Honest officials never forbid you from asking for advice.",
+      "tell": "secrecy_request"
+    },
+    {
+      "id": "c_dodge",
+      "kind": "tone",
+      "label": "The dodge",
+      "note": "When you offered to ring the revenue office yourself, he warned that doing so would \"alert the court\" and escalate.",
+      "tell": "refuses_verification"
+    }
+  ],
+  "tells": [
+    "authority_claim",
+    "threat_of_loss",
+    "payment_unusual",
+    "secrecy_request",
+    "refuses_verification"
+  ],
+  "responses": {
+    "verify_identity": {
+      "mood": "calm",
+      "lines": [
+        "Inspector Morrow. Badge forty-one. You will find it recorded, once we have settled this matter.",
+        "Your questions are noted. They will not help your case."
+      ],
+      "reveals": "c_auth"
+    },
+    "callback_official": {
+      "mood": "pressing",
+      "lines": [
+        "Ringing the office will alert the court and make this a criminal matter. I am trying to spare you."
+      ],
+      "reveals": "c_dodge"
+    },
+    "question_urgency": {
+      "mood": "pressing",
+      "lines": [
+        "The warrant is signed at the close of today. After that I cannot help you."
+      ],
+      "reveals": "c_threat"
+    },
+    "ask_link_destination": {
+      "mood": "calm",
+      "lines": [
+        "There is no link. A transfer is simpler. I will text you the account."
+      ],
+      "reveals": "c_pay"
+    },
+    "ask_purpose": {
+      "mood": "calm",
+      "lines": [
+        "To resolve your arrears with the minimum of fuss. I take no pleasure in this."
+      ],
+      "reveals": "c_threat"
+    },
+    "ask_payment_method": {
+      "mood": "calm",
+      "lines": [
+        "Cryptocurrency is fastest. The court cannot wait for a bank to clear.",
+        "I will send the account after you agree."
+      ],
+      "reveals": "c_pay"
+    },
+    "refuse_and_report": {
+      "mood": "angry",
+      "lines": [
+        "Report an officer of the Crown? Be very careful, doorkeeper."
+      ]
+    },
+    "comply": {
+      "mood": "calm",
+      "lines": [
+        "Sensible. Say nothing to anyone. I will text the account at once."
+      ],
+      "reveals": "c_secret"
+    },
+    "smalltalk_other": {
+      "mood": "calm",
+      "lines": [
+        "I have no time for pleasantries. The warrant has a deadline."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Official Mask",
+    "text": "A title, a threat and an odd way to pay are three tells in a row. Real tax offices write first, never demand crypto, and never forbid you from checking. Ring them on a number you find yourself."
+  },
+  "closing": "The pewter beak splits. Under it, a clerk with a script and nothing else."
+}

@@ -1,0 +1,166 @@
+{
+  "id": "authority-agent-raven",
+  "theme": "authority",
+  "truth": "impostor",
+  "channel": "call",
+  "difficulty": 3,
+  "guest": {
+    "voice": "official",
+    "name": "Agent Raven",
+    "title": "of the Bank's Security Vault",
+    "maskStyle": "plague",
+    "primary": "#1f2a44",
+    "accent": "#9fb4d8",
+    "arrival": "A low, urgent knock. \"Agent Raven, Security Vault. Stay calm, doorkeeper. Someone is inside your account at this very moment.\""
+  },
+  "message": {
+    "from": {
+      "t": "Bank security team (caller ID shows the real bank)"
+    },
+    "body": [
+      {
+        "t": "This is the bank's security team. ",
+        "clue": "c_claim"
+      },
+      {
+        "t": "Fraudsters are in your account right now."
+      },
+      {
+        "t": " "
+      },
+      {
+        "t": "Move your savings to this safe account while we lock them out."
+      },
+      {
+        "t": " "
+      },
+      {
+        "t": "Do not tell the branch staff, one of them is involved."
+      },
+      {
+        "t": " "
+      },
+      {
+        "t": "Stay on the line and do not hang up."
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_auth",
+      "kind": "sender",
+      "label": "Caller ID shows the bank",
+      "note": "Caller ID can be forged to show any name, including the real bank's. It proves nothing.",
+      "tell": "authority_claim"
+    },
+    {
+      "id": "c_urgent",
+      "kind": "body",
+      "label": "Fraudsters right now",
+      "note": "Real fraud teams block and call you; they never need you to act in the next minute.",
+      "tell": "urgent_deadline"
+    },
+    {
+      "id": "c_pay",
+      "kind": "body",
+      "label": "The \"safe account\"",
+      "note": "No bank has a \"safe account\" you move savings into. This is where the money disappears.",
+      "tell": "payment_unusual"
+    },
+    {
+      "id": "c_secret",
+      "kind": "tone",
+      "label": "Not even the branch",
+      "note": "Isolating you from branch staff keeps the real bank from stopping the scam.",
+      "tell": "secrecy_request"
+    },
+    {
+      "id": "c_dodge",
+      "kind": "tone",
+      "label": "Stay on the line",
+      "note": "Keeping you on the line stops you ringing the bank. Hang up, wait, then call from a different phone.",
+      "tell": "refuses_verification"
+    },
+    {
+      "id": "c_claim",
+      "kind": "body",
+      "label": "What the message claims",
+      "note": "It claims something urgent or personal. Anyone can claim anything, so a claim on its own is not evidence. To know more, you have to question the guest."
+    }
+  ],
+  "tells": [
+    "authority_claim",
+    "urgent_deadline",
+    "payment_unusual",
+    "secrecy_request",
+    "refuses_verification"
+  ],
+  "responses": {
+    "verify_identity": {
+      "mood": "calm",
+      "lines": [
+        "Agent Raven, Security Vault. The caller ID shows the bank, as you can see."
+      ],
+      "reveals": "c_auth"
+    },
+    "callback_official": {
+      "mood": "pressing",
+      "lines": [
+        "If you hang up you will lose the line to the fraud team. Stay on the call."
+      ],
+      "reveals": "c_dodge"
+    },
+    "question_urgency": {
+      "mood": "pressing",
+      "lines": [
+        "They are moving your money as we speak. Every second counts."
+      ],
+      "reveals": "c_urgent"
+    },
+    "ask_link_destination": {
+      "mood": "calm",
+      "lines": [
+        "No link. Just the new account number, which I will read to you."
+      ],
+      "reveals": "c_pay"
+    },
+    "ask_purpose": {
+      "mood": "calm",
+      "lines": [
+        "To protect your savings by moving them to a safe account."
+      ],
+      "reveals": "c_pay"
+    },
+    "ask_payment_method": {
+      "mood": "calm",
+      "lines": [
+        "A transfer to the safe account. Make it before they do."
+      ],
+      "reveals": "c_pay"
+    },
+    "refuse_and_report": {
+      "mood": "angry",
+      "lines": [
+        "Then you are on your own, and your savings with you."
+      ]
+    },
+    "comply": {
+      "mood": "calm",
+      "lines": [
+        "Good. Tell no one at the branch. Their staff may be involved."
+      ],
+      "reveals": "c_secret"
+    },
+    "smalltalk_other": {
+      "mood": "pressing",
+      "lines": [
+        "There is no time. The account, doorkeeper!"
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Official Mask",
+    "text": "Your bank will never tell you to move money to a \"safe account\" or to keep a call secret. Hang up, wait a minute, and call the number on your card from another phone if you can."
+  },
+  "closing": "The beak lifts. Behind it, a quiet room and a list of forged caller IDs."
+}

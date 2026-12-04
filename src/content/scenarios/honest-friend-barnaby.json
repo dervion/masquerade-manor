@@ -1,0 +1,137 @@
+{
+  "id": "honest-friend-barnaby",
+  "theme": "honest",
+  "truth": "genuine",
+  "channel": "dm",
+  "difficulty": 3,
+  "guest": {
+    "voice": "friendly",
+    "name": "Friend Barbara",
+    "title": "writing from a new number",
+    "maskStyle": "mirror",
+    "primary": "#3b5a7a",
+    "accent": "#cfe0f0",
+    "arrival": "A cheerful knock. \"It is Barbara, doorkeeper! New number, old phone drowned in the sea. Still, here I am.\""
+  },
+  "message": {
+    "from": {
+      "t": "Barbara (new number)",
+      "clue": "c_newnum"
+    },
+    "body": [
+      {
+        "t": "Hey, it's Barbara, new number, old phone died. ",
+        "clue": "c_newnum"
+      },
+      {
+        "t": "Still on for Saturday? You owe me the story about the goat at the fair. "
+      },
+      {
+        "t": "Ping me in the group chat to confirm it's me. "
+      },
+      {
+        "t": "No favours needed, just checking in."
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_newnum",
+      "kind": "body",
+      "label": "New number",
+      "note": "A changed number is one of the oldest scam openers. Here it is the start of a genuine conversation.",
+      "ambiguous": true
+    },
+    {
+      "id": "c_memory",
+      "kind": "body",
+      "label": "The goat story",
+      "note": "A detail only Barbara would know, offered to you without being asked.",
+      "reassuring": true
+    },
+    {
+      "id": "c_group",
+      "kind": "channel",
+      "label": "Confirm in the group chat",
+      "note": "She sends you to a channel you share with real friends, which a stranger could never answer.",
+      "reassuring": true
+    },
+    {
+      "id": "c_nopay",
+      "kind": "body",
+      "label": "No favour, no money",
+      "note": "The message asks for nothing. A scam would soon ask for a favour.",
+      "reassuring": true
+    }
+  ],
+  "tells": [],
+  "responses": {
+    "verify_identity": {
+      "mood": "warm",
+      "lines": [
+        "Ha, fair! The goat at the fair. You laughed so hard you dropped your chips. Ping me in the group chat if you want proof."
+      ],
+      "reveals": "c_memory"
+    },
+    "callback_official": {
+      "mood": "warm",
+      "lines": [
+        "Sure, ring the old number, it is at the bottom of the sea. Or just ask in the group chat."
+      ],
+      "reveals": "c_group"
+    },
+    "question_urgency": {
+      "mood": "calm",
+      "lines": [
+        "No urgency at all. Saturday is days away."
+      ],
+      "reveals": "c_nopay"
+    },
+    "ask_link_destination": {
+      "mood": "calm",
+      "lines": [
+        "No link. It is only a message."
+      ],
+      "reveals": "c_nopay"
+    },
+    "ask_purpose": {
+      "mood": "warm",
+      "lines": [
+        "To say hello from a new number and check Saturday."
+      ],
+      "reveals": "c_nopay"
+    },
+    "ask_payment_method": {
+      "mood": "calm",
+      "lines": [
+        "Payment? No. I just want to see you on Saturday."
+      ],
+      "reveals": "c_nopay"
+    },
+    "refuse_and_report": {
+      "mood": "warm",
+      "lines": [
+        "Ha, fair enough. Check with the group chat, I would."
+      ],
+      "reveals": "c_group"
+    },
+    "comply": {
+      "mood": "warm",
+      "lines": [
+        "Brilliant. See you Saturday."
+      ]
+    },
+    "smalltalk_other": {
+      "mood": "warm",
+      "lines": [
+        "Ha, good to hear you. Lovely evening for it."
+      ],
+      "reveals": "c_memory"
+    }
+  },
+  "lesson": {
+    "title": "The Honest Face",
+    "text": "A friend on a new number is exactly what a scammer pretends to be, and sometimes it is simply a friend. The proof was in the details only she knew and the group chat she sent you to."
+  },
+  "closing": "The mirror clears. Barbara grins, soaked in sea spray, holding up a brand-new phone."
+}

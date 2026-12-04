@@ -1,0 +1,148 @@
+{
+  "id": "honest-archivist-thistle",
+  "theme": "honest",
+  "truth": "genuine",
+  "channel": "letter",
+  "difficulty": 2,
+  "guest": {
+    "voice": "elder",
+    "name": "Archivist Thistle",
+    "title": "of the Parish Library",
+    "maskStyle": "colombina",
+    "primary": "#4f6b3a",
+    "accent": "#efe6b0",
+    "arrival": "A gentle, old-fashioned knock. \"Archivist Thistle, Parish Library. A bit of good news, doorkeeper, which I am happy to say is perfectly ordinary.\""
+  },
+  "message": {
+    "from": {
+      "t": "Parish Library (printed letter)",
+      "clue": "c_from"
+    },
+    "body": [
+      {
+        "t": "Dear Mr Alder, "
+      },
+      {
+        "t": "you entered our summer reading raffle in July. ",
+        "clue": "c_entered"
+      },
+      {
+        "t": "You have won a book token worth 20 crowns. ",
+        "clue": "c_prize"
+      },
+      {
+        "t": "Collect it at the library desk with your library card; nothing to pay. ",
+        "clue": "c_nopay"
+      },
+      {
+        "t": "Collection by 30 November.",
+        "clue": "c_time"
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_from",
+      "kind": "sender",
+      "label": "A letter with a prize",
+      "note": "Prizes are a classic bait, so be careful. This alone proves nothing.",
+      "ambiguous": true
+    },
+    {
+      "id": "c_entered",
+      "kind": "body",
+      "label": "You did enter",
+      "note": "You really did enter the July raffle, so this is not a prize from nowhere.",
+      "reassuring": true
+    },
+    {
+      "id": "c_prize",
+      "kind": "body",
+      "label": "A small prize",
+      "note": "Twenty crowns is a modest, believable prize, not a fortune.",
+      "ambiguous": true
+    },
+    {
+      "id": "c_nopay",
+      "kind": "body",
+      "label": "Collect in person",
+      "note": "You collect it at a desk with your card. No fee, no link.",
+      "reassuring": true
+    },
+    {
+      "id": "c_time",
+      "kind": "body",
+      "label": "Weeks, not hours",
+      "note": "The deadline is weeks away, with no pressure.",
+      "reassuring": true
+    }
+  ],
+  "tells": [],
+  "responses": {
+    "verify_identity": {
+      "mood": "warm",
+      "lines": [
+        "Archivist Thistle. You will find me behind the library desk most afternoons."
+      ],
+      "reveals": "c_entered"
+    },
+    "callback_official": {
+      "mood": "warm",
+      "lines": [
+        "Do ring the library, dear. We are in the phone book."
+      ],
+      "reveals": "c_time"
+    },
+    "question_urgency": {
+      "mood": "calm",
+      "lines": [
+        "No hurry. The token can be collected until the end of November."
+      ],
+      "reveals": "c_time"
+    },
+    "ask_link_destination": {
+      "mood": "calm",
+      "lines": [
+        "It is a printed letter, dear. There is no link."
+      ],
+      "reveals": "c_nopay"
+    },
+    "ask_purpose": {
+      "mood": "warm",
+      "lines": [
+        "To tell you that you won the summer raffle you entered in July."
+      ],
+      "reveals": "c_entered"
+    },
+    "ask_payment_method": {
+      "mood": "calm",
+      "lines": [
+        "There is nothing to pay. Just bring your library card."
+      ],
+      "reveals": "c_nopay"
+    },
+    "refuse_and_report": {
+      "mood": "calm",
+      "lines": [
+        "Oh, certainly, do ask at the library desk. I quite understand."
+      ]
+    },
+    "comply": {
+      "mood": "warm",
+      "lines": [
+        "Splendid. Bring your library card to the desk and the token is yours."
+      ]
+    },
+    "smalltalk_other": {
+      "mood": "warm",
+      "lines": [
+        "How pleasant. The library is quiet tonight, I am afraid."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Honest Face",
+    "text": "A prize can be real when you actually entered, when it is small and when it costs nothing to collect. Compare it with a prize you did not enter for, with a fee and a clock."
+  },
+  "closing": "The colombina mask slips. Thistle smiles, a book token pinched between two fingers."
+}

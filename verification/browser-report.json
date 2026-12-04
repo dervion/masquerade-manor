@@ -1,0 +1,372 @@
+{
+  "generated": "2026-12-04T09:46:07.018Z",
+  "chrome": "Google Chrome.app",
+  "passed": 58,
+  "failed": 0,
+  "results": [
+    {
+      "name": "A1 ten-guest night plays through to an ending",
+      "pass": true,
+      "detail": "acts: Dusk > Midnight > The Witching Hour > The Last Knock"
+    },
+    {
+      "name": "A2 all four acts appear",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A3 counter runs Guest 1..10 of 10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A4 Grimoire shows history, techniques and adaptation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A5 no console or page errors in a full night",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B fallen ending reached",
+      "pass": true,
+      "detail": "The Fallen Manor"
+    },
+    {
+      "name": "B fallen no errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B survivor ending reached",
+      "pass": true,
+      "detail": "The Survivor"
+    },
+    {
+      "name": "B survivor no errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C mobile: door focuses Missive and shows the first-guest guide",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C mobile: tabs move focus with arrows, Home and End, and Tab enters the active panel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C1 mobile: no horizontal overflow (door)",
+      "pass": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "C2 mobile: decision and move buttons are at least 44px tall",
+      "pass": true,
+      "detail": "decision 46, move 44, send 46, chip 30"
+    },
+    {
+      "name": "C3 mobile: every control meets the 24px WCAG 2.2 minimum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C4 mobile: no horizontal overflow (reveal)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C5 mobile: no errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C6 320px: every topbar item fits on the door and reveal in all four acts",
+      "pass": true,
+      "detail": "Dusk > Midnight > The Witching Hour > The Last Knock"
+    },
+    {
+      "name": "D1 keyboard: reach \"Open the door\" and activate with Enter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D2 keyboard: focus sets focus on the screen heading after navigation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D3 keyboard: reach and inspect a clue with Space",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D4 keyboard: focused control shows a visible outline",
+      "pass": true,
+      "detail": "solid 3px"
+    },
+    {
+      "name": "D5 keyboard: type a question and send with Enter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D6 keyboard: reach a move button and activate with Enter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D7 keyboard: reach a decision and activate it",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D8 keyboard: reveal moves focus to its heading, Next guest reachable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D9 keyboard: no errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E1 reduced motion: OS preference turns Calm motion on by default",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E2 reduced motion: fog and flame animations are off",
+      "pass": true,
+      "detail": "none,none,none"
+    },
+    {
+      "name": "E3 reduced motion: the guest is settled immediately (no arrival animation state)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E4 reduced motion: unmasking is instant",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E5 Calm motion: lost flames go out immediately and match the integrity label",
+      "pass": true,
+      "detail": "Manor integrity: 3 of 5 candles lit; 3 visible"
+    },
+    {
+      "name": "F http 500: handled, no patience lost, game still playable",
+      "pass": true,
+      "detail": "state=unavailable notice=\"The speaking-stone is silent, so typed questions a\""
+    },
+    {
+      "name": "F rate limited 429: handled, no patience lost, game still playable",
+      "pass": true,
+      "detail": "state=unavailable notice=\"The speaking-stone is silent, so typed questions a\""
+    },
+    {
+      "name": "F not configured 503 (the real proxy, no key set): handled, no patience lost, game still playable",
+      "pass": true,
+      "detail": "state=unavailable notice=\"The speaking-stone is silent, so typed questions a\""
+    },
+    {
+      "name": "F abstention: handled, no patience lost, game still playable",
+      "pass": true,
+      "detail": "state=live notice=\"The shadows could not make that out. Choose a move\""
+    },
+    {
+      "name": "F low confidence: handled, no patience lost, game still playable",
+      "pass": true,
+      "detail": "state=live notice=\"The shadows could not make that out. Choose a move\""
+    },
+    {
+      "name": "F malformed body: handled, no patience lost, game still playable",
+      "pass": true,
+      "detail": "state=unavailable notice=\"The speaking-stone is silent, so typed questions a\""
+    },
+    {
+      "name": "F invalid json: handled, no patience lost, game still playable",
+      "pass": true,
+      "detail": "state=unavailable notice=\"The speaking-stone is silent, so typed questions a\""
+    },
+    {
+      "name": "F network failure: handled, no patience lost, game still playable",
+      "pass": true,
+      "detail": "state=unavailable notice=\"The speaking-stone is silent, so typed questions a\""
+    },
+    {
+      "name": "F timeout (response after 3.5 s): handled, no patience lost, game still playable",
+      "pass": true,
+      "detail": "state=unavailable notice=\"The speaking-stone is silent, so typed questions a\""
+    },
+    {
+      "name": "F timeout: the late reply does not act on a guest the player already moved on from",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F no provider configured: typed questions are off and the moves are offered, nothing claims readiness",
+      "pass": true,
+      "detail": "Typed questions off: use the moves"
+    },
+    {
+      "name": "F live provider result is acted on and labelled LIVE (not MOCK)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F medium confidence asks \"Did you mean\", and No does nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "H 400% zoom (320 CSS px): no horizontal scrolling on door and reveal, no clipped controls",
+      "pass": true,
+      "detail": "door 0px, reveal 0px, clipped 0"
+    },
+    {
+      "name": "H 200% zoom (640 CSS px): no horizontal scrolling on door and reveal, no clipped controls",
+      "pass": true,
+      "detail": "door 0px, reveal 0px, clipped 0"
+    },
+    {
+      "name": "H text-only zoom 200%: body text scales and nothing scrolls sideways",
+      "pass": true,
+      "detail": "body 36px, overflow 0px"
+    },
+    {
+      "name": "I axe title: no WCAG A/AA violations",
+      "pass": true,
+      "detail": "needs-review: color-contrast(11), no-autoplay-audio(1)"
+    },
+    {
+      "name": "I axe door: no WCAG A/AA violations",
+      "pass": true,
+      "detail": "needs-review: color-contrast(52), no-autoplay-audio(1)"
+    },
+    {
+      "name": "I axe reveal: no WCAG A/AA violations",
+      "pass": true,
+      "detail": "needs-review: color-contrast(28), no-autoplay-audio(1)"
+    },
+    {
+      "name": "I axe ending: no WCAG A/AA violations",
+      "pass": true,
+      "detail": "needs-review: color-contrast(17), no-autoplay-audio(1)"
+    },
+    {
+      "name": "I axe grimoire: no WCAG A/AA violations",
+      "pass": true,
+      "detail": "needs-review: color-contrast(100)"
+    },
+    {
+      "name": "J contrast title: every text element meets AA against the rendered background",
+      "pass": true,
+      "detail": "6 elements, lowest 6.09 at subtitle"
+    },
+    {
+      "name": "J contrast door (warm manor): every text element meets AA against the rendered background",
+      "pass": true,
+      "detail": "15 elements, lowest 5.17 at hint"
+    },
+    {
+      "name": "J contrast reveal after a mistake: every text element meets AA against the rendered background",
+      "pass": true,
+      "detail": "15 elements, lowest 8.46 at closing"
+    },
+    {
+      "name": "J contrast door (corrupted manor): every text element meets AA against the rendered background",
+      "pass": true,
+      "detail": "14 elements, lowest 5.13 at hint"
+    },
+    {
+      "name": "J contrast ending (fallen): every text element meets AA against the rendered background",
+      "pass": true,
+      "detail": "9 elements, lowest 8.60 at source-link"
+    },
+    {
+      "name": "J contrast grimoire (all sections open): every text element meets AA against the rendered background",
+      "pass": true,
+      "detail": "69 elements, lowest 7.09 at B"
+    }
+  ],
+  "axe": {
+    "title": {
+      "v": [],
+      "inc": [
+        "color-contrast(11)",
+        "no-autoplay-audio(1)"
+      ]
+    },
+    "door": {
+      "v": [],
+      "inc": [
+        "color-contrast(52)",
+        "no-autoplay-audio(1)"
+      ]
+    },
+    "reveal": {
+      "v": [],
+      "inc": [
+        "color-contrast(28)",
+        "no-autoplay-audio(1)"
+      ]
+    },
+    "ending": {
+      "v": [],
+      "inc": [
+        "color-contrast(17)",
+        "no-autoplay-audio(1)"
+      ]
+    },
+    "grimoire": {
+      "v": [],
+      "inc": [
+        "color-contrast(100)"
+      ]
+    }
+  },
+  "contrast": {
+    "title": {
+      "elements": 6,
+      "min": 6.09,
+      "minAt": "subtitle: \"The Manor Remembers\"",
+      "failures": []
+    },
+    "door (warm manor)": {
+      "elements": 15,
+      "min": 5.17,
+      "minAt": "hint: \"Tap any underlined words to hold your la\"",
+      "failures": []
+    },
+    "reveal after a mistake": {
+      "elements": 15,
+      "min": 8.46,
+      "minAt": "closing: \"The plague mask drops. Beneath it, a hol\"",
+      "failures": []
+    },
+    "door (corrupted manor)": {
+      "elements": 14,
+      "min": 5.13,
+      "minAt": "hint: \"Tap any underlined words to hold your la\"",
+      "failures": []
+    },
+    "ending (fallen)": {
+      "elements": 9,
+      "min": 8.6,
+      "minAt": "source-link: \"Source code · Free software under the GN\"",
+      "failures": []
+    },
+    "grimoire (all sections open)": {
+      "elements": 69,
+      "min": 7.09,
+      "minAt": "B: \"A page not yet written\"",
+      "failures": []
+    }
+  }
+}

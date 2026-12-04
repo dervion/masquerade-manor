@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "name": "Regenerate asset manifests when content changes",
+  "description": "Keeps the voice, graphics and sound manifests in sync with the authored scenarios, then checks them.",
+  "version": "1",
+  "when": { "type": "fileEdited", "patterns": ["src/content/scenarios/*.json", "src/content/voices.json"] },
+  "then": { "type": "runCommand", "command": "npm run manifests && npx vitest run tests/assets.test.ts" }
+}

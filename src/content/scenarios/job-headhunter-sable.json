@@ -1,0 +1,136 @@
+{
+  "id": "job-headhunter-sable",
+  "theme": "reward",
+  "truth": "impostor",
+  "channel": "dm",
+  "difficulty": 2,
+  "guest": {
+    "voice": "charmer",
+    "name": "Headhunter Sable",
+    "title": "of the Midnight Recruitment Guild",
+    "maskStyle": "mirror",
+    "primary": "#3a3a4a",
+    "accent": "#c0a0ff",
+    "arrival": "A silk-gloved knock. \"Headhunter Sable, doorkeeper! A position, made for you, and you need never leave your chair.\""
+  },
+  "message": {
+    "from": {
+      "t": "Sable (recruiter, first contact)"
+    },
+    "body": [
+      {
+        "t": "Earn 500 crowns a day from home, no experience needed!",
+        "clue": "c_prize"
+      },
+      {
+        "t": " "
+      },
+      {
+        "t": "We will send you a cheque; keep your fee and forward the rest by transfer.",
+        "clue": "c_pay"
+      },
+      {
+        "t": " "
+      },
+      {
+        "t": "First, send a photo of your ID and your bank login so we can set up payroll.",
+        "clue": "c_cred"
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_prize",
+      "kind": "body",
+      "label": "Easy money",
+      "note": "A high daily wage for no experience is bait. Real employers describe the job and ask for a CV.",
+      "tell": "too_good_to_be_true"
+    },
+    {
+      "id": "c_pay",
+      "kind": "body",
+      "label": "Cheque and forward the rest",
+      "note": "A cheque that bounces after you have forwarded real money is a well-known trap. No real job asks you to move money for a stranger.",
+      "tell": "payment_unusual"
+    },
+    {
+      "id": "c_cred",
+      "kind": "body",
+      "label": "ID photo and bank login",
+      "note": "No payroll needs your bank login. The ID photo and login are the actual prize.",
+      "tell": "request_for_credentials"
+    }
+  ],
+  "tells": [
+    "too_good_to_be_true",
+    "payment_unusual",
+    "request_for_credentials"
+  ],
+  "responses": {
+    "verify_identity": {
+      "mood": "warm",
+      "lines": [
+        "Headhunter Sable, of the Midnight Recruitment Guild. We are known in all the best circles.",
+        "Do not worry. All our staff are happy."
+      ]
+    },
+    "callback_official": {
+      "mood": "evasive",
+      "lines": [
+        "Our office is virtual, darling. Everything runs through this chat."
+      ]
+    },
+    "question_urgency": {
+      "mood": "pressing",
+      "lines": [
+        "The position is open to two candidates only. You are one of them."
+      ],
+      "reveals": "c_prize"
+    },
+    "ask_link_destination": {
+      "mood": "warm",
+      "lines": [
+        "There is no link. Just send me the details here."
+      ],
+      "reveals": "c_cred"
+    },
+    "ask_purpose": {
+      "mood": "warm",
+      "lines": [
+        "To start you on five hundred crowns a day, no experience necessary."
+      ],
+      "reveals": "c_prize"
+    },
+    "ask_payment_method": {
+      "mood": "warm",
+      "lines": [
+        "A cheque arrives. You keep your fee and forward the rest by transfer. Simple."
+      ],
+      "reveals": "c_pay"
+    },
+    "refuse_and_report": {
+      "mood": "angry",
+      "lines": [
+        "Then enjoy your small life."
+      ]
+    },
+    "comply": {
+      "mood": "warm",
+      "lines": [
+        "Wonderful! ID photo and bank login first, and payroll is yours."
+      ],
+      "reveals": "c_cred"
+    },
+    "smalltalk_other": {
+      "mood": "warm",
+      "lines": [
+        "Delightful. Now, the position."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Gilded Mask",
+    "text": "An easy high wage, a cheque you must forward from and requests for your ID and bank login are all signs of a fake job. Real employers never need you to move their money."
+  },
+  "closing": "The mirror clouds. Behind it, a long line of other applicants, just as eager."
+}

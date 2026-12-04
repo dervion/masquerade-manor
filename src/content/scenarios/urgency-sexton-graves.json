@@ -1,0 +1,132 @@
+{
+  "id": "urgency-sexton-graves",
+  "theme": "urgency",
+  "truth": "impostor",
+  "channel": "sms",
+  "difficulty": 1,
+  "guest": {
+    "voice": "hurried",
+    "name": "Sexton Graves",
+    "title": "Courier of the Black Raven Post",
+    "maskStyle": "plague",
+    "primary": "#3b3a4a",
+    "accent": "#c0a062",
+    "arrival": "Rain drips from a battered cloak. \"Parcel for you, doorkeeper! Held at the depot and not for long. Sign here, quick, quick!\""
+  },
+  "message": {
+    "from": {
+      "t": "BLK-RAVEN: +00 555 0187"
+    },
+    "body": [
+      {
+        "t": "Dear customer, we missed you. Your parcel is on hold. ",
+        "clue": "c_generic"
+      },
+      {
+        "t": "Pay a 1.99 crown redelivery fee within 12 hours or it is returned.",
+        "clue": "c_deadline"
+      },
+      {
+        "t": "\n\nPay here: "
+      },
+      {
+        "t": "blkraven-redeliver.example/p",
+        "clue": "c_link"
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_generic",
+      "kind": "tone",
+      "label": "No name, no tracking number",
+      "note": "It says \"Dear customer\" and quotes no order or tracking number. A real courier knows what you ordered.",
+      "tell": "generic_greeting"
+    },
+    {
+      "id": "c_deadline",
+      "kind": "body",
+      "label": "The twelve-hour fee",
+      "note": "A tiny fee with a ticking clock. The small amount is bait; the real target is the card details on the page.",
+      "tell": "urgent_deadline"
+    },
+    {
+      "id": "c_link",
+      "kind": "link",
+      "label": "The payment link",
+      "note": "blkraven-redeliver.example is not the courier's own address, blackraven.example. It is a copy built to look right at a glance.",
+      "tell": "lookalike_domain"
+    }
+  ],
+  "tells": [
+    "generic_greeting",
+    "urgent_deadline",
+    "lookalike_domain"
+  ],
+  "responses": {
+    "verify_identity": {
+      "mood": "pressing",
+      "lines": [
+        "Sexton Graves, Black Raven Post, courier... look, the van is double-parked!",
+        "I do not carry my papers up the steps, doorkeeper. Nobody does."
+      ]
+    },
+    "callback_official": {
+      "mood": "evasive",
+      "lines": [
+        "The depot line is shut for the night. Just use the link, it takes a minute."
+      ],
+      "reveals": "c_link"
+    },
+    "question_urgency": {
+      "mood": "pressing",
+      "lines": [
+        "Twelve hours and the parcel goes back on the cart. That is the rule, friend."
+      ],
+      "reveals": "c_deadline"
+    },
+    "ask_link_destination": {
+      "mood": "evasive",
+      "lines": [
+        "It goes to the payment page. Card, name, done. Easy!"
+      ],
+      "reveals": "c_link"
+    },
+    "ask_purpose": {
+      "mood": "pressing",
+      "lines": [
+        "To get your parcel to the... customer. To you! I have not the name on me."
+      ],
+      "reveals": "c_generic"
+    },
+    "ask_payment_method": {
+      "mood": "evasive",
+      "lines": [
+        "Only 1.99 and only by card, on the page. Hardly worth the worry."
+      ]
+    },
+    "refuse_and_report": {
+      "mood": "angry",
+      "lines": [
+        "Report me and the parcel is binned. Your loss, not mine!"
+      ]
+    },
+    "comply": {
+      "mood": "pressing",
+      "lines": [
+        "Marvellous. Link, card, done. Be quick about it."
+      ]
+    },
+    "smalltalk_other": {
+      "mood": "pressing",
+      "lines": [
+        "Lovely, lovely. The van, doorkeeper. The van!"
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Hurried Mask",
+    "text": "A small fee with a short clock is a common trick. Real couriers quote your order, never rush you onto an unfamiliar address, and let you check through their official site, typed in yourself."
+  },
+  "closing": "The plague mask drops. Beneath it, a hollow grin and a pocket full of other people's card numbers."
+}

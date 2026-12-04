@@ -1,0 +1,142 @@
+{
+  "id": "honest-mrs-gable",
+  "theme": "honest",
+  "truth": "genuine",
+  "channel": "sms",
+  "difficulty": 2,
+  "guest": {
+    "voice": "elder",
+    "name": "Mr Gable",
+    "title": "your landlord, from a number you have not seen",
+    "maskStyle": "porcelain",
+    "primary": "#6b5b3a",
+    "accent": "#f2e7c0",
+    "arrival": "A soft, formal knock. \"Mr Gable, doorkeeper. I have a new telephone and no idea how to use it. Forgive the strange number.\""
+  },
+  "message": {
+    "from": {
+      "t": "Mr Gable (new phone number)",
+      "clue": "c_newnum"
+    },
+    "body": [
+      {
+        "t": "Hello, it is Mr Gable. I have changed phone and this is my new number. ",
+        "clue": "c_newnum"
+      },
+      {
+        "t": "The boiler engineer comes Thursday between 10 and 12. "
+      },
+      {
+        "t": "Nothing to pay or do, just let him in. ",
+        "clue": "c_nopay"
+      },
+      {
+        "t": "If you would like to confirm, the letting agency (number on your tenancy agreement) has my details. ",
+        "clue": "c_channel"
+      },
+      {
+        "t": "Rent stays exactly as agreed.",
+        "clue": "c_rent"
+      }
+    ]
+  },
+  "clues": [
+    {
+      "id": "c_newnum",
+      "kind": "body",
+      "label": "A new number",
+      "note": "\"New number\" is a typical scam opener. It is also a thing that really happens, so by itself it proves nothing.",
+      "ambiguous": true
+    },
+    {
+      "id": "c_nopay",
+      "kind": "body",
+      "label": "Nothing to pay",
+      "note": "No money, no codes, no secrecy. The message wants only for you to be home.",
+      "reassuring": true
+    },
+    {
+      "id": "c_channel",
+      "kind": "channel",
+      "label": "Check with the letting agency",
+      "note": "He sends you to the number on your own tenancy agreement, not one he gives you.",
+      "reassuring": true
+    },
+    {
+      "id": "c_rent",
+      "kind": "body",
+      "label": "Rent unchanged",
+      "note": "No change of bank details, which is the thing a fraudster would try to change.",
+      "reassuring": true
+    }
+  ],
+  "tells": [],
+  "responses": {
+    "verify_identity": {
+      "mood": "warm",
+      "lines": [
+        "Mr Gable, your landlord, number 14. You may check with the letting agency if you like."
+      ],
+      "reveals": "c_channel"
+    },
+    "callback_official": {
+      "mood": "warm",
+      "lines": [
+        "Do ring the agency, dear. The number is on your tenancy agreement."
+      ],
+      "reveals": "c_channel"
+    },
+    "question_urgency": {
+      "mood": "calm",
+      "lines": [
+        "There is no hurry. Thursday between ten and twelve, that is all."
+      ],
+      "reveals": "c_nopay"
+    },
+    "ask_link_destination": {
+      "mood": "calm",
+      "lines": [
+        "There is no link. I would not know how to send one."
+      ],
+      "reveals": "c_nopay"
+    },
+    "ask_purpose": {
+      "mood": "calm",
+      "lines": [
+        "Only to let the engineer in for the boiler on Thursday."
+      ],
+      "reveals": "c_nopay"
+    },
+    "ask_payment_method": {
+      "mood": "calm",
+      "lines": [
+        "There is nothing to pay. The rent stays as it is."
+      ],
+      "reveals": "c_rent"
+    },
+    "refuse_and_report": {
+      "mood": "calm",
+      "lines": [
+        "Oh dear, I did not mean to alarm you. Do check with the agency."
+      ],
+      "reveals": "c_channel"
+    },
+    "comply": {
+      "mood": "warm",
+      "lines": [
+        "Thank you, dear. Just be home Thursday morning."
+      ]
+    },
+    "smalltalk_other": {
+      "mood": "warm",
+      "lines": [
+        "Lovely weather for a boiler, is it not? Well, I try to be cheerful."
+      ]
+    }
+  },
+  "lesson": {
+    "title": "The Honest Face",
+    "text": "A new number is a fair reason to be careful and not a reason to bar the door. Mr Gable asked for nothing, changed no bank details and pointed to a number you already held."
+  },
+  "closing": "The porcelain mask lifts. A kind, slightly flustered face, and a boiler engineer's card in his hand."
+}
